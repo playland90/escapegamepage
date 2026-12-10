@@ -389,13 +389,24 @@
 
   /* ---------- 이벤트 바인딩 ---------- */
   function bindEvents() {
-    $('gradeTabs').querySelectorAll('.tab').forEach(btn => {
+$('gradeTabs').querySelectorAll('.tab').forEach(btn => {
       btn.onclick = () => {
         state.grade = btn.dataset.grade;
         $('gradeTabs').querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x === btn));
+        if ($('gradeSelect')) $('gradeSelect').value = state.grade;
         renderGrid();
       };
     });
+
+    if ($('gradeSelect')) {
+      $('gradeSelect').onchange = e => {
+        state.grade = e.target.value;
+        $('gradeTabs').querySelectorAll('.tab').forEach(x => {
+          x.classList.toggle('active', x.dataset.grade === state.grade);
+        });
+        renderGrid();
+      };
+    }
 
     $('semTabs').querySelectorAll('.chip').forEach(btn => {
       btn.onclick = () => {
