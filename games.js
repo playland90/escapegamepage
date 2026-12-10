@@ -1,0 +1,144 @@
+window.SITE_CONFIG = {
+  siteTitle: 'PlayLand 초등 수학 방탈출',
+  siteSubtitle: '2022 개정 1~6학년 · 설치와 로그인 없이 바로 시작하는 교실 방탈출 아케이드',
+  creator: '초등교사 놀이대장',
+  blogHome: 'https://playland.kr',
+  email: 'pabr2002@fe.jne.kr',
+  logoImg: './playlandlogo.png',
+  imageBase: './'
+};
+
+window.ESCAPE_GAMES = [
+  {
+    id: 'math11', grade: 1, semester: 1, status: 'soon',
+    title: '초등 1학년 1학기 수학 방탈출',
+    subtitle: '1학년 1학기 전 단원 수학 모험',
+    summary: '1학년 1학기 핵심 수학 개념을 이야기와 그림 단서로 풀어내는 방탈출 게임입니다.',
+    units: ['9까지의 수', '여러 가지 모양', '덧셈과 뺄셈', '비교하기', '50까지의 수'],
+    time: '40분',
+    teacherTip: '1학년 학생은 전체화면(F)으로 실행하고, 글 읽기가 어려운 경우 교사가 도입 일지를 함께 읽어 주면 원활합니다.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math12', grade: 1, semester: 2, status: 'soon',
+    title: '초등 1학년 2학기 수학 방탈출',
+    subtitle: '1학년 2학기 전 단원 수학 모험',
+    summary: '1학년 2학기 수 세기, 덧셈과 뺄셈, 시계 보기와 규칙 찾기를 놀이로 복습하는 방탈출입니다.',
+    units: ['100까지의 수', '덧셈과 뺄셈(1)', '모양과 시각', '덧셈과 뺄셈(2)', '규칙 찾기', '덧셈과 뺄셈(3)'],
+    time: '40분',
+    teacherTip: '학기말 총정리 차시에 모둠 또는 개별 태블릿 활동으로 활용하기 좋습니다.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math21', grade: 2, semester: 1, status: 'soon',
+    title: '초등 2학년 1학기 수학 방탈출',
+    subtitle: '2학년 1학기 전 단원 수학 모험',
+    summary: '세 자리 수와 여러 가지 도형, 길이 재기와 곱셈 기초를 단서 조합으로 풀어내는 방탈출입니다.',
+    units: ['세 자리 수', '여러 가지 도형', '덧셈과 뺄셈', '길이 재기', '분류하기', '곱셈'],
+    time: '40분',
+    teacherTip: '게임 내 계산 연습장 기능을 활용해 받아올림·받아내림을 직접 써 보도록 안내하세요.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math22', grade: 2, semester: 2, status: 'soon',
+    title: '초등 2학년 2학기 수학 방탈출',
+    subtitle: '2학년 2학기 전 단원 수학 모험',
+    summary: '네 자리 수, 곱셈구구, 시각과 시간, 표와 그래프를 체험형 기믹으로 복습하는 방탈출입니다.',
+    units: ['네 자리 수', '곱셈구구', '길이 재기', '시각과 시간', '표와 그래프', '규칙 찾기'],
+    time: '40분',
+    teacherTip: '통과한 구역 자유 이동 바를 활용해 빠뜨린 수학 비법 카드를 찾도록 지도하면 복습 효과가 커집니다.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math31', grade: 3, semester: 1, status: 'soon',
+    title: '초등 3학년 1학기 수학 방탈출',
+    subtitle: '3학년 1학기 전 단원 수학 모험',
+    summary: '평면도형, 나눗셈과 곱셈, 길이와 시간, 분수와 소수까지 3-1 전 단원을 아우르는 방탈출입니다.',
+    units: ['덧셈과 뺄셈', '평면도형', '나눗셈', '곱셈', '길이와 시간', '분수와 소수'],
+    time: '40분',
+    teacherTip: '각 방의 3개 단서를 모두 모아야 봉인이 해제되는 구조이므로 원정대 수첩 활용법을 먼저 안내하세요.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math32', grade: 3, semester: 2, status: 'soon',
+    title: '초등 3학년 2학기 수학 방탈출',
+    subtitle: '3학년 2학기 전 단원 수학 모험',
+    summary: '곱셈과 나눗셈, 원의 성질, 분수, 들이와 무게, 그림그래프를 풀어내는 3-2 수학 방탈출입니다.',
+    units: ['곱셈', '나눗셈', '원', '분수', '들이와 무게', '그림그래프'],
+    time: '40분',
+    teacherTip: '연산 단원에서는 미니 연습장의 가로줄 배경을 켜면 자릿수를 맞춰 세로셈하기 편합니다.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math41', grade: 4, semester: 1, status: 'open',
+    title: '루미몬 원정대: 잠든 5개의 별빛 배지',
+    subtitle: '다섯 친구와 파트너 루미몬의 유적 모험',
+    summary: '불·물·바람·땅·풀 5개의 별빛 배지를 깨우고 6구역 오각별 제단을 공명시키는 4학년 1학기 수학 방탈출입니다. 비법 도감 18장 완주와 마스터 시험 6점 만점 달성 시 환상의 루미몬 진엔딩이 열립니다.',
+    units: ['큰 수', '각도', '곱셈과 나눗셈', '평면도형의 이동', '막대그래프', '규칙 찾기'],
+    time: '40분',
+    teacherTip: '6구역 완료 후 하단 [1~6구역 이동 바]로 돌아가 남은 비법 도감 18장을 모은 뒤 오픈북 마스터 시험에 도전하도록 안내하세요.',
+    playUrl: 'https://script.google.com/macros/s/여기에_4-1_배포ID_입력/exec',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math42', grade: 4, semester: 2, status: 'soon',
+    title: '초등 4학년 2학기 수학 방탈출',
+    subtitle: '4학년 2학기 전 단원 수학 모험',
+    summary: '분수·소수의 덧셈과 뺄셈, 삼각형과 사각형, 꺾은선그래프와 다각형을 탐험하는 방탈출입니다.',
+    units: ['분수의 덧셈과 뺄셈', '삼각형', '소수의 덧셈과 뺄셈', '사각형', '꺾은선그래프', '다각형'],
+    time: '40분',
+    teacherTip: '도형 단원에서는 각도·도형 점판 연습장 배경을 활용해 성질을 정리해 볼 수 있습니다.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math51', grade: 5, semester: 1, status: 'soon',
+    title: '코스모 501',
+    subtitle: '5학년 1학기 전 단원 수학 방탈출',
+    summary: '자연수의 혼합 계산, 약수와 배수, 약분과 통분, 다각형의 둘레와 넓이를 해결하는 5-1 수학 방탈출입니다.',
+    units: ['자연수의 혼합 계산', '약수와 배수', '규칙과 대응', '약분과 통분', '분수의 덧셈과 뺄셈', '다각형의 둘레와 넓이'],
+    time: '40분',
+    teacherTip: '혼합 계산 순서와 통분 과정을 화면 속 검산 메모장에 적어 가며 풀면 오답이 줄어듭니다.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math52', grade: 5, semester: 2, status: 'soon',
+    title: '초등 5학년 2학기 수학 방탈출',
+    subtitle: '5학년 2학기 전 단원 수학 모험',
+    summary: '수의 범위와 어림하기, 분수·소수의 곱셈, 합동과 대칭, 직육면체와 평균을 다루는 방탈출입니다.',
+    units: ['수의 범위와 어림하기', '분수의 곱셈', '합동과 대칭', '소수의 곱셈', '직육면체', '평균과 가능성'],
+    time: '40분',
+    teacherTip: '오픈북 마스터 시험 직전 개념 도감을 서로 비교하며 복습 시간을 가지면 효과적입니다.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math61', grade: 6, semester: 1, status: 'soon',
+    title: '아카이브 601: 마지막 기록',
+    subtitle: '6학년 1학기 전 단원 수학 방탈출',
+    summary: '분수·소수의 나눗셈, 각기둥과 각뿔, 비와 비율, 여러 가지 그래프와 직육면체의 부피·겉넓이를 복원하는 방탈출입니다.',
+    units: ['분수의 나눗셈', '각기둥과 각뿔', '소수의 나눗셈', '비와 비율', '여러 가지 그래프', '직육면체의 부피와 겉넓이'],
+    time: '40분',
+    teacherTip: '비율·백분율과 겉넓이 계산은 단계별 힌트와 계산 연습장을 함께 쓰도록 지도하세요.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  },
+  {
+    id: 'math62', grade: 6, semester: 2, status: 'soon',
+    title: '초등 6학년 2학기 수학 방탈출',
+    subtitle: '6학년 2학기 전 단원 수학 모험',
+    summary: '공간과 입체, 비례식과 비례배분, 원의 넓이, 원기둥·원뿔·구까지 초등 수학을 마무리하는 방탈출입니다.',
+    units: ['분수의 나눗셈', '소수의 나눗셈', '공간과 입체', '비례식과 비례배분', '원의 둘레와 넓이', '원기둥, 원뿔, 구'],
+    time: '40분',
+    teacherTip: '졸업 전 초등 수학 총정리 활동으로 스탬프북 완주 챌린지와 연계해 활용해 보세요.',
+    playUrl: '',
+    blogUrl: 'https://playland.kr'
+  }
+];
