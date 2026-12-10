@@ -1,0 +1,441 @@
+(function () {
+  const $ = id => document.getElementById(id);
+  const CFG = window.SITE_CONFIG || {};
+  const GAMES = Array.isArray(window.ESCAPE_GAMES) ? window.ESCAPE_GAMES : [];
+  const IMAGE_BASE = CFG.imageBase || './';
+  const CREATOR_EMAIL = CFG.email || 'pabr2002@fe.jne.kr';
+
+  const STAMP_KEY = 'playland_escape_stamps_v1';
+  const TEACHER_KEY = 'playland_escape_teacher_v1';
+
+  const state = {
+    grade: 'all',
+    sem: 'all',
+    openOnly: false,
+    query: '',
+    teacherMode: false,
+    stamps: {}
+  };
+
+  /* ---------- 유틸리티 ---------- */
+  function escHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function isPlayable(game) {
+    if (!game || game.status !== 'open') return false;
+    const url = (game.playUrl || '').trim();
+    return /^https?:\/\//i.test(url) && !url.includes('여기에_');
+  }
+
+  function getThumbSrc(game) {
+    return `${IMAGE_BASE}${game.id}.png`;
+  }
+
+  let toastTimer = null;
+  function toast(msg, ms = 3000) {
+    const el = $('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), ms);
+  }
+
+  /* ---------- 3단계 안전 복사 (이메일 & QR URL 공용) ---------- */
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyText(text, successMsg) {
+    const done = () => toast(successMsg);
+    const fail = () => prompt('자동 복사가 지원되지 않는 환경입니다. 아래 내용을 직접 복사해 주세요.', text);
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done).catch(() => (fallbackCopy(text) ? done() : fail()));
+    } else if (fallbackCopy(text)) {
+      done();
+    } else {
+      fail();
+    }
+  }
+
+  /* ---------- 저장소 (스탬프북 & 교사용 보기) ---------- */
+  function loadStorage() {
+    try {
+      const rawStamps = localStorage.getItem(STAMP_KEY);
+      if (rawStamps) state.stamps = JSON.parse(rawStamps) || {};
+      state.teacherMode = localStorage.getItem(TEACHER_KEY) === '1';
+    } catch (e) {}
+  }
+
+  function saveStamps() {
+    try { localStorage.setItem(STAMP_KEY, JSON.stringify(state.stamps)); } catch (e) {}
+  }
+
+  function saveTeacherMode() {
+    try { localStorage.setItem(TEACHER_KEY, state.teacherMode ? '1' : '0'); } catch (e) {}
+  }
+
+  /* ---------- 모달 제어 ---------- */
+  function openModal(id) {
+    const el = $(id);
+    if (!el) return;
+    el.classList.add('show');
+    el.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeModal(id) {
+    const el = $(id);
+    if (!el) return;
+    el.classList.remove('show');
+    el.setAttribute('aria-hidden', 'true');
+  }
+
+  function closeAllModals() {
+    document.querySelectorAll('.overlay.show').forEach(el => closeModal(el.id));
+  }
+
+  /* ---------- 초기 정보 바인딩 ---------- */
+  function initMeta() {
+    if (CFG.siteTitle) $('siteTitle').textContent = CFG.siteTitle;
+    if (CFG.siteSubtitle) $('siteSubtitle').textContent = CFG.siteSubtitle;
+    if (CFG.logoImg) $('brandLogo').src = CFG.logoImg;
+    if (CFG.blogHome) {
+      $('brandLogoLink').href = CFG.blogHome;
+      $('footBlog').href = CFG.blogHome;
+    }
+    if (CFG.creator) $('footCreator').textContent = CFG.creator;
+
+    $('chkTeacherMode').checked = state.teacherMode;
+    document.body.classList.toggle('teacher-mode', state.teacherMode);
+    updateStampCounter();
+  }
+
+  function updateStampCounter() {
+    const doneCnt = GAMES.filter(g => state.stamps[g.id]).length;
+    $('stampCount').textContent = `${doneCnt}/${GAMES.length}`;
+  }
+
+  /* ---------- 필터링 및 게임 카드 렌더링 ---------- */
+  function getFilteredGames() {
+    const q = state.query.trim().toLowerCase();
+    return GAMES.filter(g => {
+      if (state.grade !== 'all' && String(g.grade) !== String(state.grade)) return false;
+      if (state.sem !== 'all' && String(g.semester) !== String(state.sem)) return false;
+      if (state.openOnly && !isPlayable(g)) return false;
+      if (q) {
+        const hay = [
+          g.title,
+          g.subtitle,
+          g.summary,
+          `${g.grade}학년`,
+          `${g.semester}학기`,
+          `${g.grade}-${g.semester}`,
+          ...(g.units || [])
+        ].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function buildFallbackHtml(g) {
+    return `<div class="thumb-fallback">
+      <span>🧭</span>
+      <b>${g.grade}학년 ${g.semester}학기 수학 방탈출</b>
+      <small>${escHtml(g.id)}.png 준비 중</small>
+    </div>`;
+  }
+
+  function renderGrid() {
+    const list = getFilteredGames();
+    const openTotal = GAMES.filter(isPlayable).length;
+    $('resultCount').textContent = `표시 ${list.length}개 · 전체 ${GAMES.length}개 중 ${openTotal}개 플레이 가능`;
+
+    const grid = $('gameGrid');
+    if (list.length === 0) {
+      grid.innerHTML = `<div class="empty-state">조건에 맞는 방탈출 게임이 없습니다. 필터나 검색어를 초기화해 보세요.</div>`;
+      return;
+    }
+
+    grid.innerHTML = list.map(g => {
+      const playable = isPlayable(g);
+      const stamped = !!state.stamps[g.id];
+      const unitsHtml = (g.units || []).map(u => `<span class="unit-tag">${escHtml(u)}</span>`).join('');
+      const hasBlog = g.blogUrl && /^https?:\/\//i.test(g.blogUrl);
+
+      return `<article class="card ${playable ? 'is-open' : 'is-soon'}" data-id="${escHtml(g.id)}">
+        <div class="card-thumb-wrap js-open-detail" data-id="${escHtml(g.id)}">
+          <img class="card-thumb" src="${escHtml(getThumbSrc(g))}" alt="${escHtml(g.title)}" loading="lazy">
+          <div class="card-badges">
+            <span class="grade-pill g${g.grade}">${g.grade}학년 ${g.semester}학기</span>
+            <span class="status-pill ${playable ? 'open' : 'soon'}">${playable ? '플레이 가능' : '출시 예정'}</span>
+          </div>
+          ${stamped ? '<span class="stamp-ribbon">🏆 클리어 완료</span>' : ''}
+        </div>
+
+        <div class="card-body">
+          <h2 class="card-title">${escHtml(g.title)}</h2>
+          <p class="card-sub">${escHtml(g.subtitle)}</p>
+          <div class="card-meta">
+            <span>⏱ 권장 ${escHtml(g.time || '40분')}</span>
+            <span>·</span>
+            <span>📚 ${(g.units || []).length}개 단원</span>
+          </div>
+
+          <div class="teacher-box">
+            <div class="teacher-units">${unitsHtml}</div>
+            <p class="teacher-tip">💡 ${escHtml(g.teacherTip || '수업 정리용 개별·모둠 활동으로 활용할 수 있습니다.')}</p>
+            ${hasBlog ? `<a class="teacher-blog-link" href="${escHtml(g.blogUrl)}" target="_blank" rel="noopener">📝 수업 안내글 보기 (playland.kr) →</a>` : ''}
+          </div>
+
+          <div class="card-actions">
+            ${playable
+              ? `<a class="btn gold grow" href="${escHtml(g.playUrl)}" target="_blank" rel="noopener">🚀 모험 시작</a>`
+              : `<button type="button" class="btn ghost grow js-open-detail" data-id="${escHtml(g.id)}">🔒 준비 중 보기</button>`}
+            <button type="button" class="btn sky js-open-qr" data-id="${escHtml(g.id)}" ${playable ? '' : 'disabled'} title="교실 TV용 QR코드 띄우기">QR</button>
+            <button type="button" class="btn ghost js-open-detail" data-id="${escHtml(g.id)}">정보</button>
+          </div>
+        </div>
+      </article>`;
+    }).join('');
+
+    /* 이미지 로드 실패 시 깨진 아이콘 대신 깔끔한 준비 중 카드 표시 */
+    grid.querySelectorAll('.card-thumb').forEach(img => {
+      img.addEventListener('error', () => {
+        const wrap = img.closest('.card-thumb-wrap');
+        const g = GAMES.find(x => x.id === wrap.dataset.id);
+        img.remove();
+        if (g && !wrap.querySelector('.thumb-fallback')) {
+          wrap.insertAdjacentHTML('afterbegin', buildFallbackHtml(g));
+        }
+      }, { once: true });
+    });
+
+    grid.querySelectorAll('.js-open-detail').forEach(el => {
+      el.addEventListener('click', () => openDetailModal(el.dataset.id));
+    });
+    grid.querySelectorAll('.js-open-qr').forEach(el => {
+      el.addEventListener('click', () => openQrModal(el.dataset.id));
+    });
+  }
+
+  /* ---------- 상세 보기 모달 ---------- */
+  function openDetailModal(id) {
+    const g = GAMES.find(x => x.id === id);
+    if (!g) return;
+    const playable = isPlayable(g);
+    const stamped = !!state.stamps[g.id];
+    const unitsHtml = (g.units || []).map(u => `<span class="unit-tag">${escHtml(u)}</span>`).join('');
+    const hasBlog = g.blogUrl && /^https?:\/\//i.test(g.blogUrl);
+
+    $('detailBody').innerHTML = `
+      <div class="detail-thumb-wrap" id="detailThumbWrap">
+        <img src="${escHtml(getThumbSrc(g))}" alt="${escHtml(g.title)}" id="detailThumbImg">
+      </div>
+      <span class="badge-tag">${g.grade}학년 ${g.semester}학기 · 권장 ${escHtml(g.time || '40분')} · ${playable ? '공개 중' : '출시 예정'}</span>
+      <h2 class="detail-title">${escHtml(g.title)}</h2>
+      <p class="detail-sub">${escHtml(g.subtitle)}</p>
+      <p class="detail-summary">${escHtml(g.summary)}</p>
+      <div class="detail-section-title">📚 포함 학습 단원</div>
+      <div class="detail-units">${unitsHtml}</div>
+      <div class="detail-tip"><b>👩‍🏫 수업 활용 팁:</b> ${escHtml(g.teacherTip || '개별 태블릿 또는 크롬북으로 1차시 안에 완주할 수 있습니다.')}</div>
+      <div class="modal-actions">
+        ${playable
+          ? `<a class="btn gold" href="${escHtml(g.playUrl)}" target="_blank" rel="noopener">🚀 새 탭에서 모험 시작</a>
+             <button type="button" class="btn sky" id="btnDetailQr">📱 교실용 QR 띄우기</button>`
+          : `<button type="button" class="btn ghost" disabled>🔒 공개 준비 중입니다</button>`}
+        ${hasBlog ? `<a class="btn mint" href="${escHtml(g.blogUrl)}" target="_blank" rel="noopener">📝 수업 안내글</a>` : ''}
+        <button type="button" class="btn ghost" id="btnDetailStamp">${stamped ? '🏆 클리어 도장 취소' : '🏅 클리어 도장 찍기'}</button>
+      </div>
+    `;
+
+    const dImg = $('detailThumbImg');
+    if (dImg) {
+      dImg.addEventListener('error', () => {
+        const wrap = $('detailThumbWrap');
+        dImg.remove();
+        if (wrap) wrap.insertAdjacentHTML('afterbegin', buildFallbackHtml(g));
+      }, { once: true });
+    }
+
+    if ($('btnDetailQr')) {
+      $('btnDetailQr').onclick = () => {
+        closeModal('detailModal');
+        openQrModal(g.id);
+      };
+    }
+
+    $('btnDetailStamp').onclick = () => {
+      toggleStamp(g.id);
+      openDetailModal(g.id);
+    };
+
+    openModal('detailModal');
+  }
+
+  /* ---------- 대형 QR코드 모달 ---------- */
+  function openQrModal(id) {
+    const g = GAMES.find(x => x.id === id);
+    if (!g || !isPlayable(g)) {
+      toast('배포 주소가 등록된 공개 게임만 QR코드를 띄울 수 있습니다. (games.js의 playUrl 확인)');
+      return;
+    }
+
+    $('qrGradeTag').textContent = `${g.grade}학년 ${g.semester}학기 수학 방탈출`;
+    $('qrTitle').textContent = g.title;
+    $('qrUrlInput').value = g.playUrl;
+    $('btnQrLaunch').href = g.playUrl;
+
+    const qrBox = $('qrBox');
+    qrBox.innerHTML = '';
+
+    if (typeof window.QRCode === 'function') {
+      new window.QRCode(qrBox, {
+        text: g.playUrl,
+        width: 240,
+        height: 240,
+        colorDark: '#0b1320',
+        colorLight: '#ffffff',
+        correctLevel: window.QRCode.CorrectLevel.M
+      });
+    } else {
+      qrBox.innerHTML = `<div class="qr-fallback">오프라인 환경이거나 QR 라이브러리 로딩이 차단되었습니다.<br><br>아래 [주소 복사] 버튼으로 링크를 공유해 주세요.</div>`;
+    }
+
+    openModal('qrModal');
+  }
+
+  /* ---------- 스탬프북 모달 ---------- */
+  function toggleStamp(id) {
+    const g = GAMES.find(x => x.id === id);
+    if (!g) return;
+    if (state.stamps[id]) {
+      delete state.stamps[id];
+      toast(`${g.grade}학년 ${g.semester}학기 클리어 도장을 해제했습니다.`);
+    } else {
+      state.stamps[id] = true;
+      toast(`🏆 ${g.grade}학년 ${g.semester}학기 방탈출 클리어 도장을 찍었습니다!`);
+    }
+    saveStamps();
+    updateStampCounter();
+    renderGrid();
+    if ($('stampModal').classList.contains('show')) renderStampBook();
+  }
+
+  function renderStampBook() {
+    const total = GAMES.length;
+    const doneCnt = GAMES.filter(g => state.stamps[g.id]).length;
+    const pct = total ? Math.round((doneCnt / total) * 100) : 0;
+    $('stampProgressText').textContent = `${doneCnt} / ${total} 완료 (${pct}%)`;
+    $('stampProgressBar').style.width = `${pct}%`;
+
+    $('stampGrid').innerHTML = GAMES.map(g => {
+      const done = !!state.stamps[g.id];
+      return `<button type="button" class="stamp-item ${done ? 'done' : ''}" data-id="${escHtml(g.id)}">
+        <span class="stamp-mark">${done ? '🏆' : '⬜'}</span>
+        <b>${g.grade}학년 ${g.semester}학기</b>
+        <small>${escHtml(g.title)}</small>
+      </button>`;
+    }).join('');
+
+    $('stampGrid').querySelectorAll('.stamp-item').forEach(btn => {
+      btn.onclick = () => toggleStamp(btn.dataset.id);
+    });
+  }
+
+  /* ---------- 이벤트 바인딩 ---------- */
+  function bindEvents() {
+    $('gradeTabs').querySelectorAll('.tab').forEach(btn => {
+      btn.onclick = () => {
+        state.grade = btn.dataset.grade;
+        $('gradeTabs').querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x === btn));
+        renderGrid();
+      };
+    });
+
+    $('semTabs').querySelectorAll('.chip').forEach(btn => {
+      btn.onclick = () => {
+        state.sem = btn.dataset.sem;
+        $('semTabs').querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x === btn));
+        renderGrid();
+      };
+    });
+
+    $('chkOpenOnly').onchange = e => {
+      state.openOnly = e.target.checked;
+      renderGrid();
+    };
+
+    $('searchInput').oninput = e => {
+      state.query = e.target.value;
+      renderGrid();
+    };
+
+    $('chkTeacherMode').onchange = e => {
+      state.teacherMode = e.target.checked;
+      document.body.classList.toggle('teacher-mode', state.teacherMode);
+      saveTeacherMode();
+      toast(state.teacherMode ? '👩‍🏫 교사용 보기가 켜졌습니다. 단원 정보와 수업 팁이 표시됩니다.' : '학생용 기본 화면으로 전환했습니다.');
+    };
+
+    $('btnStampBook').onclick = () => {
+      renderStampBook();
+      openModal('stampModal');
+    };
+
+    $('btnResetStamps').onclick = () => {
+      if (!confirm('저장된 스탬프 기록을 모두 초기화할까요?')) return;
+      state.stamps = {};
+      saveStamps();
+      updateStampCounter();
+      renderStampBook();
+      renderGrid();
+      toast('스탬프북을 초기화했습니다.');
+    };
+
+    $('btnCredit').onclick = () => openModal('creditModal');
+
+    $('btnCopyQrUrl').onclick = () => {
+      const val = $('qrUrlInput').value;
+      if (val) copyText(val, '방탈출 접속 주소가 복사되었습니다!');
+    };
+
+    document.querySelectorAll('.js-copy-email').forEach(btn => {
+      btn.onclick = () => copyText(CREATOR_EMAIL, `이메일(${CREATOR_EMAIL})이 클립보드에 복사되었습니다!`);
+    });
+
+    document.querySelectorAll('[data-close]').forEach(btn => {
+      btn.onclick = () => closeModal(btn.dataset.close);
+    });
+
+    document.querySelectorAll('.overlay').forEach(ov => {
+      ov.addEventListener('click', e => {
+        if (e.target === ov) closeModal(ov.id);
+      });
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeAllModals();
+    });
+  }
+
+  /* ---------- 실행 ---------- */
+  loadStorage();
+  initMeta();
+  bindEvents();
+  renderGrid();
+})();
