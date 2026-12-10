@@ -1,1 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlayLand 초등 수학 방탈출 · 초등교사 놀이대장</title>
+  <link rel="icon" type="image/png" href="./playlandlogo.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="./games.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <a id="brandLogoLink" class="brand-logo-link" href="https://playland.kr" target="_blank" rel="noopener" title="playland.kr 바로가기">
+          <img id="brandLogo" class="brand-logo" src="./playlandlogo.png" alt="PlayLand 로고">
+        </a>
+        <div class="brand-text">
+          <span class="brand-badge">2022 개정 초등 수학 방탈출 허브</span>
+          <h1 id="siteTitle">PlayLand 초등 수학 방탈출</h1>
+          <p id="siteSubtitle"></p>
+        </div>
+      </div>
 
+      <div class="top-actions">
+        <button type="button" class="pill-btn" id="btnStampBook">
+          🏆 내 스탬프북 <strong id="stampCount">0/12</strong>
+        </button>
+        <label class="toggle-wrap" title="카드에 단원 정보, 수업 팁, 안내글 링크를 함께 표시합니다">
+          <input type="checkbox" id="chkTeacherMode">
+          <span class="toggle-slider"></span>
+          <span class="toggle-label">교사용 보기</span>
+        </label>
+        <button type="button" class="icon-btn" id="btnCredit" title="제작자 정보" aria-label="제작자 정보">©</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="방탈출 검색 및 필터">
+      <div class="grade-tabs" id="gradeTabs" role="tablist">
+        <button type="button" class="tab active" data-grade="all">전체 학년</button>
+        <button type="button" class="tab g1" data-grade="1">1학년</button>
+        <button type="button" class="tab g2" data-grade="2">2학년</button>
+        <button type="button" class="tab g3" data-grade="3">3학년</button>
+        <button type="button" class="tab g4" data-grade="4">4학년</button>
+        <button type="button" class="tab g5" data-grade="5">5학년</button>
+        <button type="button" class="tab g6" data-grade="6">6학년</button>
+      </div>
+
+      <div class="sub-controls">
+        <div class="filter-left">
+          <div class="sem-tabs" id="semTabs">
+            <button type="button" class="chip active" data-sem="all">전체 학기</button>
+            <button type="button" class="chip" data-sem="1">1학기</button>
+            <button type="button" class="chip" data-sem="2">2학기</button>
+          </div>
+          <label class="check-chip">
+            <input type="checkbox" id="chkOpenOnly">
+            <span>플레이 가능만 보기</span>
+          </label>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="게임 제목 또는 단원명 검색 (예: 큰 수, 각도, 분수)">
+        </div>
+      </div>
+
+      <div class="status-bar">
+        <span id="resultCount">총 12개의 방탈출</span>
+        <span class="tip-txt">※ 게임은 새 탭에서 실행됩니다. 교실 TV에서는 카드의 [QR] 버튼으로 학생들을 즉시 입장시키세요.</span>
+      </div>
+    </section>
+
+    <section class="grid" id="gameGrid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>제작: <strong id="footCreator">초등교사 놀이대장</strong></span>
+      <span>·</span>
+      <a id="footBlog" href="https://playland.kr" target="_blank" rel="noopener">playland.kr</a>
+      <span>·</span>
+      <button type="button" class="copy-link js-copy-email">pabr2002@fe.jne.kr</button>
+    </div>
+  </footer>
+
+  <!-- 1. 게임 상세 미리보기 모달 -->
+  <div id="detailModal" class="overlay" aria-hidden="true">
+    <div class="modal-card detail-card">
+      <button type="button" class="close-btn" data-close="detailModal" aria-label="닫기">✕</button>
+      <div id="detailBody"></div>
+    </div>
+  </div>
+
+  <!-- 2. 교실 TV용 대형 QR코드 모달 -->
+  <div id="qrModal" class="overlay" aria-hidden="true">
+    <div class="modal-card qr-card">
+      <button type="button" class="close-btn" data-close="qrModal" aria-label="닫기">✕</button>
+      <span class="badge-tag" id="qrGradeTag"></span>
+      <h2 id="qrTitle"></h2>
+      <p class="qr-guide">태블릿·크롬북 카메라로 QR코드를 비추면 방탈출이 바로 열립니다.</p>
+      <div id="qrBox" class="qr-box"></div>
+      <div class="qr-url-row">
+        <input type="text" id="qrUrlInput" readonly aria-label="방탈출 주소">
+        <button type="button" class="btn sky" id="btnCopyQrUrl">주소 복사</button>
+      </div>
+      <div class="modal-actions">
+        <a id="btnQrLaunch" class="btn gold" href="#" target="_blank" rel="noopener">🚀 새 탭에서 바로 열기</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. 학생용 방탈출 스탬프북 모달 -->
+  <div id="stampModal" class="overlay" aria-hidden="true">
+    <div class="modal-card stamp-card">
+      <button type="button" class="close-btn" data-close="stampModal" aria-label="닫기">✕</button>
+      <h2>🏆 초등 수학 방탈출 스탬프북</h2>
+      <p class="stamp-sub">클리어한 학기 카드를 클릭해 완료 도장을 찍어 보세요. (현재 기기의 브라우저에 자동 저장됩니다)</p>
+      <div class="stamp-progress-wrap">
+        <span id="stampProgressText">0 / 12 완료 (0%)</span>
+        <div class="stamp-progress-track"><i id="stampProgressBar"></i></div>
+      </div>
+      <div class="stamp-grid" id="stampGrid"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="btnResetStamps">스탬프 초기화</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. 제작자 정보 모달 (방탈출 게임과 동일 규격) -->
+  <div id="creditModal" class="overlay" aria-hidden="true">
+    <div class="modal-card credit-card">
+      <button type="button" class="close-btn" data-close="creditModal" aria-label="닫기">✕</button>
+      <h2>© 제작자 정보</h2>
+      <div class="credit-brand">
+        <img src="./playlandlogo.png" alt="PlayLand 로고" class="credit-logo">
+        <div>
+          <p class="credit-p"><b>제작자:</b> 초등교사 놀이대장</p>
+          <p class="credit-p"><b>홈페이지:</b> <a href="https://playland.kr" target="_blank" rel="noopener">https://playland.kr</a></p>
+          <p class="credit-p"><b>이메일:</b> <button type="button" class="copy-link js-copy-email">pabr2002@fe.jne.kr (클릭 시 복사)</button></p>
+        </div>
+      </div>
+      <p class="credit-note">※ 본 페이지의 모든 초등 수학 방탈출 웹앱은 별도 설치나 회원가입 없이 교실 수업에서 자유롭게 활용할 수 있습니다. (단축키: <b>ESC</b> 팝업 닫기)</p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
