@@ -106,7 +106,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '혼합 계산 순서와 통분 과정을 화면 속 검산 메모장에 적어 가며 풀면 오답이 줄어듭니다.',
     playUrl: '5학년1학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%bd%94%ec%8a%a4%eb%aa%a8-501-%ed%91%9c%eb%a5%98%ed%95%98/'
   },
   {
     id: 'math52', grade: 5, semester: 2, status: 'soon',
@@ -117,7 +117,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '오픈북 마스터 시험 직전 개념 도감을 서로 비교하며 복습 시간을 가지면 효과적입니다.',
     playUrl: '52수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%bd%94%ec%8a%a4%eb%aa%a8-502-%ec%b9%a8%eb%ac%b5%ec%9d%98/'
   },
   {
     id: 'math61', grade: 6, semester: 1, status: 'soon',
