@@ -84,7 +84,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '6구역 완료 후 하단 [1~6구역 이동 바]로 돌아가 남은 비법 도감 18장을 모은 뒤 오픈북 마스터 시험에 도전하도록 안내하세요.',
     playUrl: '4학년1학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-4%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%a3%a8%eb%af%b8%eb%aa%ac-%ec%9b%90%ec%a0%95%eb%8c%80-%ec%9e%a0/'
   },
   {
     id: 'math42', grade: 4, semester: 2, status: 'soon',
