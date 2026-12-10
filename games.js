@@ -10,7 +10,7 @@ window.SITE_CONFIG = {
 
 window.ESCAPE_GAMES = [
   {
-    id: 'math11', grade: 1, semester: 1, status: 'soon',
+    id: 'math11', grade: 1, semester: 1, status: 'open',
     title: '초등 1학년 1학기 수학 방탈출',
     subtitle: '1학년 1학기 전 단원 수학 모험',
     summary: '1학년 1학기 핵심 수학 개념을 이야기와 그림 단서로 풀어내는 방탈출 게임입니다.',
