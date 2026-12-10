@@ -526,17 +526,18 @@ body.teacher-mode .teacher-box { display: block; }
   position: absolute;
   right: 14px;
   top: 14px;
+  z-index: 10;
   width: 34px;
   height: 34px;
   border-radius: 50%;
   border: none;
-  background: rgba(148, 163, 184, 0.2);
+  background: rgba(8, 14, 26, 0.78);
   color: #f8fafc;
   font-size: 1rem;
   font-weight: 900;
   cursor: pointer;
 }
-.close-btn:hover { background: rgba(251, 191, 36, 0.3); color: #fef08a; }
+.close-btn:hover { background: rgba(251, 191, 36, 0.35); color: #fef08a; }
 
 /* 상세 모달 */
 .detail-thumb-wrap {
@@ -589,6 +590,21 @@ body.teacher-mode .teacher-box { display: block; }
   justify-content: center;
   flex-wrap: wrap;
   margin-top: 14px;
+}
+
+/* 상세 모달 하단 버튼 2×2 균등 배치 */
+.detail-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+.detail-actions .btn {
+  width: 100%;
+  padding: 11px 12px;
+}
+.detail-actions > :first-child:nth-last-child(odd) {
+  grid-column: 1 / -1;
 }
 
 /* QR 모달 */
@@ -717,4 +733,7 @@ body.teacher-mode .teacher-box { display: block; }
   .brand-logo-link { width: 48px; height: 48px; border-radius: 12px; }
   .brand-text h1 { font-size: 1.15rem; }
   .credit-brand { flex-direction: column; text-align: center; }
+}
+@media (max-width: 480px) {
+  .detail-actions { grid-template-columns: 1fr; }
 }
