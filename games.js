@@ -18,7 +18,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '1학년 학생은 전체화면(F)으로 실행하고, 글 읽기가 어려운 경우 교사가 도입 일지를 함께 읽어 주면 원활합니다.',
     playUrl: 'https://1학년1학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-1%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%9e%a5%eb%82%9c%ea%b0%90-%eb%a7%88%ec%9d%84-%eb%8c%80%eb%aa%a8/'
   },
   {
     id: 'math12', grade: 1, semester: 2, status: 'open',
@@ -29,7 +29,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '학기말 총정리 차시에 모둠 또는 개별 태블릿 활동으로 활용하기 좋습니다.',
     playUrl: 'https://1학년2학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-1%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%8f%84%ed%86%a0%eb%a6%ac-%ec%b4%88%eb%8c%80%ec%9e%a5%ec%9d%84/'
   },
   {
     id: 'math21', grade: 2, semester: 1, status: 'open',
@@ -40,7 +40,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '게임 내 계산 연습장 기능을 활용해 받아올림·받아내림을 직접 써 보도록 안내하세요.',
     playUrl: 'https://2학년1학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-2%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%a7%88%eb%b2%95-%ec%9e%a5%eb%82%9c%ea%b0%90-%ea%b3%b5/'
   },
   {
     id: 'math22', grade: 2, semester: 2, status: 'open',
@@ -51,7 +51,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '통과한 구역 자유 이동 바를 활용해 빠뜨린 수학 비법 카드를 찾도록 지도하면 복습 효과가 커집니다.',
     playUrl: 'https://2학년2학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-2%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%b3%84%eb%b9%9b-%ed%8a%b9%ea%b8%89-%ec%97%b4%ec%b0%a8/'
   },
   {
     id: 'math31', grade: 3, semester: 1, status: 'soon',
@@ -128,7 +128,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '비율·백분율과 겉넓이 계산은 단계별 힌트와 계산 연습장을 함께 쓰도록 지도하세요.',
     playUrl: 'https://6학년1학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-6%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b8%8c-601-%eb%a7%88%ec%a7%80/'
   },
   {
     id: 'math62', grade: 6, semester: 2, status: 'open',
@@ -139,6 +139,6 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '졸업 전 초등 수학 총정리 활동으로 스탬프북 완주 챌린지와 연계해 활용해 보세요.',
     playUrl: 'https://6학년2학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-6%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b8%8c-602-%ec%9e%90%ec%a0%95/'
   }
 ];
