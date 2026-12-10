@@ -21,7 +21,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr'
   },
   {
-    id: 'math12', grade: 1, semester: 2, status: 'soon',
+    id: 'math12', grade: 1, semester: 2, status: 'open',
     title: '초등 1학년 2학기 수학 방탈출',
     subtitle: '1학년 2학기 전 단원 수학 모험',
     summary: '1학년 2학기 수 세기, 덧셈과 뺄셈, 시계 보기와 규칙 찾기를 놀이로 복습하는 방탈출입니다.',
@@ -32,7 +32,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr'
   },
   {
-    id: 'math21', grade: 2, semester: 1, status: 'soon',
+    id: 'math21', grade: 2, semester: 1, status: 'open',
     title: '초등 2학년 1학기 수학 방탈출',
     subtitle: '2학년 1학기 전 단원 수학 모험',
     summary: '세 자리 수와 여러 가지 도형, 길이 재기와 곱셈 기초를 단서 조합으로 풀어내는 방탈출입니다.',
@@ -43,7 +43,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr'
   },
   {
-    id: 'math22', grade: 2, semester: 2, status: 'soon',
+    id: 'math22', grade: 2, semester: 2, status: 'open',
     title: '초등 2학년 2학기 수학 방탈출',
     subtitle: '2학년 2학기 전 단원 수학 모험',
     summary: '네 자리 수, 곱셈구구, 시각과 시간, 표와 그래프를 체험형 기믹으로 복습하는 방탈출입니다.',
@@ -98,7 +98,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr'
   },
   {
-    id: 'math51', grade: 5, semester: 1, status: 'soon',
+    id: 'math51', grade: 5, semester: 1, status: 'open',
     title: '코스모 501',
     subtitle: '5학년 1학기 전 단원 수학 방탈출',
     summary: '자연수의 혼합 계산, 약수와 배수, 약분과 통분, 다각형의 둘레와 넓이를 해결하는 5-1 수학 방탈출입니다.',
@@ -109,7 +109,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%bd%94%ec%8a%a4%eb%aa%a8-501-%ed%91%9c%eb%a5%98%ed%95%98/'
   },
   {
-    id: 'math52', grade: 5, semester: 2, status: 'soon',
+    id: 'math52', grade: 5, semester: 2, status: 'open',
     title: '초등 5학년 2학기 수학 방탈출',
     subtitle: '5학년 2학기 전 단원 수학 모험',
     summary: '수의 범위와 어림하기, 분수·소수의 곱셈, 합동과 대칭, 직육면체와 평균을 다루는 방탈출입니다.',
@@ -120,7 +120,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%bd%94%ec%8a%a4%eb%aa%a8-502-%ec%b9%a8%eb%ac%b5%ec%9d%98/'
   },
   {
-    id: 'math61', grade: 6, semester: 1, status: 'soon',
+    id: 'math61', grade: 6, semester: 1, status: 'open',
     title: '아카이브 601: 마지막 기록',
     subtitle: '6학년 1학기 전 단원 수학 방탈출',
     summary: '분수·소수의 나눗셈, 각기둥과 각뿔, 비와 비율, 여러 가지 그래프와 직육면체의 부피·겉넓이를 복원하는 방탈출입니다.',
@@ -131,7 +131,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr'
   },
   {
-    id: 'math62', grade: 6, semester: 2, status: 'soon',
+    id: 'math62', grade: 6, semester: 2, status: 'open',
     title: '초등 6학년 2학기 수학 방탈출',
     subtitle: '6학년 2학기 전 단원 수학 모험',
     summary: '공간과 입체, 비례식과 비례배분, 원의 넓이, 원기둥·원뿔·구까지 초등 수학을 마무리하는 방탈출입니다.',
