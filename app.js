@@ -37,6 +37,15 @@
     return `${IMAGE_BASE}${game.id}.png`;
   }
 
+  /* 한글 도메인 ASCII(퓨니코드) 자동 변환 */
+  function toAsciiUrl(url) {
+    try {
+      return new URL(url).href;
+    } catch (e) {
+      return url;
+    }
+  }
+
   let toastTimer = null;
   function toast(msg, ms = 3000) {
     const el = $('toast');
@@ -204,7 +213,7 @@
 
           <div class="card-actions">
             ${playable
-              ? `<a class="btn gold grow" href="${escHtml(g.playUrl)}" target="_blank" rel="noopener">🚀 모험 시작</a>`
+              ? `<a class="btn gold grow" href="${escHtml(toAsciiUrl(g.playUrl))}" target="_blank" rel="noopener">🚀 모험 시작</a>`
               : `<button type="button" class="btn ghost grow js-open-detail" data-id="${escHtml(g.id)}">🔒 준비 중 보기</button>`}
             <button type="button" class="btn sky js-open-qr" data-id="${escHtml(g.id)}" ${playable ? '' : 'disabled'} title="교실 TV용 QR코드 띄우기">QR</button>
             <button type="button" class="btn ghost js-open-detail" data-id="${escHtml(g.id)}">정보</button>
@@ -253,9 +262,9 @@
       <div class="detail-section-title">📚 포함 학습 단원</div>
       <div class="detail-units">${unitsHtml}</div>
       <div class="detail-tip"><b>👩‍🏫 수업 활용 팁:</b> ${escHtml(g.teacherTip || '개별 태블릿 또는 크롬북으로 1차시 안에 완주할 수 있습니다.')}</div>
-      <div class="modal-actions">
+      <div class="modal-actions detail-actions">
         ${playable
-          ? `<a class="btn gold" href="${escHtml(g.playUrl)}" target="_blank" rel="noopener">🚀 새 탭에서 모험 시작</a>
+          ? `<a class="btn gold" href="${escHtml(toAsciiUrl(g.playUrl))}" target="_blank" rel="noopener">🚀 새 탭에서 모험 시작</a>
              <button type="button" class="btn sky" id="btnDetailQr">📱 교실용 QR 띄우기</button>`
           : `<button type="button" class="btn ghost" disabled>🔒 공개 준비 중입니다</button>`}
         ${hasBlog ? `<a class="btn mint" href="${escHtml(g.blogUrl)}" target="_blank" rel="noopener">📝 수업 안내글</a>` : ''}
@@ -272,8 +281,7 @@
       }, { once: true });
     }
 
-    if ($('btnDetailQr')) {
-      $('btnDetailQr').onclick = () => {
+    if ($('btnDetailQr')) {$('btnDetailQr').onclick = () => {
         closeModal('detailModal');
         openQrModal(g.id);
       };
@@ -288,6 +296,19 @@
   }
 
   /* ---------- 대형 QR코드 모달 ---------- */
+  function renderQrImageFallback(qrBox, asciiUrl) {
+    const img = document.createElement('img');
+    img.width = 240;
+    img.height = 240;
+    img.alt = '방탈출 접속 QR코드';
+    img.src = `https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=6&data=${encodeURIComponent(asciiUrl)}`;
+    img.onerror = () => {
+      qrBox.innerHTML = `<div class="qr-fallback">QR 이미지를 불러오지 못했습니다.<br><br>아래 [주소 복사] 버튼으로 링크를 공유해 주세요.</div>`;
+    };
+    qrBox.innerHTML = '';
+    qrBox.appendChild(img);
+  }
+
   function openQrModal(id) {
     const g = GAMES.find(x => x.id === id);
     if (!g || !isPlayable(g)) {
@@ -295,28 +316,37 @@
       return;
     }
 
+    const rawUrl = g.playUrl.trim();
+    const asciiUrl = toAsciiUrl(rawUrl);
+
     $('qrGradeTag').textContent = `${g.grade}학년 ${g.semester}학기 수학 방탈출`;
     $('qrTitle').textContent = g.title;
-    $('qrUrlInput').value = g.playUrl;
-    $('btnQrLaunch').href = g.playUrl;
+    $('qrUrlInput').value = rawUrl;
+    $('btnQrLaunch').href = asciiUrl;
 
     const qrBox = $('qrBox');
     qrBox.innerHTML = '';
 
+    /* 모달을 먼저 열어 오류가 나도 화면이 멈추지 않게 처리 */
+    openModal('qrModal');
+
     if (typeof window.QRCode === 'function') {
-      new window.QRCode(qrBox, {
-        text: g.playUrl,
-        width: 240,
-        height: 240,
-        colorDark: '#0b1320',
-        colorLight: '#ffffff',
-        correctLevel: window.QRCode.CorrectLevel.M
-      });
-    } else {
-      qrBox.innerHTML = `<div class="qr-fallback">오프라인 환경이거나 QR 라이브러리 로딩이 차단되었습니다.<br><br>아래 [주소 복사] 버튼으로 링크를 공유해 주세요.</div>`;
+      try {
+        new window.QRCode(qrBox, {
+          text: asciiUrl,
+          width: 240,
+          height: 240,
+          colorDark: '#0b1320',
+          colorLight: '#ffffff',
+          correctLevel: window.QRCode.CorrectLevel.L
+        });
+        return;
+      } catch (e) {
+        console.error('QRCode 생성 오류:', e);
+      }
     }
 
-    openModal('qrModal');
+    renderQrImageFallback(qrBox, asciiUrl);
   }
 
   /* ---------- 스탬프북 모달 ---------- */
