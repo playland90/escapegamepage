@@ -17,7 +17,7 @@ window.ESCAPE_GAMES = [
     units: ['9까지의 수', '여러 가지 모양', '덧셈과 뺄셈', '비교하기', '50까지의 수'],
     time: '40분',
     teacherTip: '1학년 학생은 전체화면(F)으로 실행하고, 글 읽기가 어려운 경우 교사가 도입 일지를 함께 읽어 주면 원활합니다.',
-    playUrl: '1학년1학기수학.enn.kr',
+    playUrl: 'https://1학년1학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   },
   {
@@ -28,7 +28,7 @@ window.ESCAPE_GAMES = [
     units: ['100까지의 수', '덧셈과 뺄셈(1)', '모양과 시각', '덧셈과 뺄셈(2)', '규칙 찾기', '덧셈과 뺄셈(3)'],
     time: '40분',
     teacherTip: '학기말 총정리 차시에 모둠 또는 개별 태블릿 활동으로 활용하기 좋습니다.',
-    playUrl: '1학년2학기수학.enn.kr',
+    playUrl: 'https://1학년2학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   },
   {
@@ -39,7 +39,7 @@ window.ESCAPE_GAMES = [
     units: ['세 자리 수', '여러 가지 도형', '덧셈과 뺄셈', '길이 재기', '분류하기', '곱셈'],
     time: '40분',
     teacherTip: '게임 내 계산 연습장 기능을 활용해 받아올림·받아내림을 직접 써 보도록 안내하세요.',
-    playUrl: '2학년1학기수학.enn.kr',
+    playUrl: 'https://2학년1학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   },
   {
@@ -50,7 +50,7 @@ window.ESCAPE_GAMES = [
     units: ['네 자리 수', '곱셈구구', '길이 재기', '시각과 시간', '표와 그래프', '규칙 찾기'],
     time: '40분',
     teacherTip: '통과한 구역 자유 이동 바를 활용해 빠뜨린 수학 비법 카드를 찾도록 지도하면 복습 효과가 커집니다.',
-    playUrl: '2학년2학기수학.enn.kr',
+    playUrl: 'https://2학년2학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   },
   {
@@ -61,7 +61,7 @@ window.ESCAPE_GAMES = [
     units: ['덧셈과 뺄셈', '평면도형', '나눗셈', '곱셈', '길이와 시간', '분수와 소수'],
     time: '40분',
     teacherTip: '각 방의 3개 단서를 모두 모아야 봉인이 해제되는 구조이므로 원정대 수첩 활용법을 먼저 안내하세요.',
-    playUrl: '3학년1학기수학.enn.kr',
+    playUrl: 'https://3학년1학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   },
   {
@@ -72,7 +72,7 @@ window.ESCAPE_GAMES = [
     units: ['곱셈', '나눗셈', '원', '분수', '들이와 무게', '그림그래프'],
     time: '40분',
     teacherTip: '연산 단원에서는 미니 연습장의 가로줄 배경을 켜면 자릿수를 맞춰 세로셈하기 편합니다.',
-    playUrl: '3학년2학기수학.enn.kr',
+    playUrl: 'https://3학년2학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   },
   {
@@ -83,7 +83,7 @@ window.ESCAPE_GAMES = [
     units: ['큰 수', '각도', '곱셈과 나눗셈', '평면도형의 이동', '막대그래프', '규칙 찾기'],
     time: '40분',
     teacherTip: '6구역 완료 후 하단 [1~6구역 이동 바]로 돌아가 남은 비법 도감 18장을 모은 뒤 오픈북 마스터 시험에 도전하도록 안내하세요.',
-    playUrl: '4학년1학기수학.enn.kr',
+    playUrl: 'https://4학년1학기수학.enn.kr',
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-4%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%a3%a8%eb%af%b8%eb%aa%ac-%ec%9b%90%ec%a0%95%eb%8c%80-%ec%9e%a0/'
   },
   {
@@ -94,7 +94,7 @@ window.ESCAPE_GAMES = [
     units: ['분수의 덧셈과 뺄셈', '삼각형', '소수의 덧셈과 뺄셈', '사각형', '꺾은선그래프', '다각형'],
     time: '40분',
     teacherTip: '도형 단원에서는 각도·도형 점판 연습장 배경을 활용해 성질을 정리해 볼 수 있습니다.',
-    playUrl: '4학년2학기수학.enn.kr',
+    playUrl: 'https://4학년2학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   },
   {
@@ -105,7 +105,7 @@ window.ESCAPE_GAMES = [
     units: ['자연수의 혼합 계산', '약수와 배수', '규칙과 대응', '약분과 통분', '분수의 덧셈과 뺄셈', '다각형의 둘레와 넓이'],
     time: '40분',
     teacherTip: '혼합 계산 순서와 통분 과정을 화면 속 검산 메모장에 적어 가며 풀면 오답이 줄어듭니다.',
-    playUrl: '5학년1학기수학.enn.kr',
+    playUrl: 'https://5학년1학기수학.enn.kr',
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%bd%94%ec%8a%a4%eb%aa%a8-501-%ed%91%9c%eb%a5%98%ed%95%98/'
   },
   {
@@ -116,7 +116,7 @@ window.ESCAPE_GAMES = [
     units: ['수의 범위와 어림하기', '분수의 곱셈', '합동과 대칭', '소수의 곱셈', '직육면체', '평균과 가능성'],
     time: '40분',
     teacherTip: '오픈북 마스터 시험 직전 개념 도감을 서로 비교하며 복습 시간을 가지면 효과적입니다.',
-    playUrl: '52수학.enn.kr',
+    playUrl: 'https://52수학.enn.kr',
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%bd%94%ec%8a%a4%eb%aa%a8-502-%ec%b9%a8%eb%ac%b5%ec%9d%98/'
   },
   {
@@ -127,7 +127,7 @@ window.ESCAPE_GAMES = [
     units: ['분수의 나눗셈', '각기둥과 각뿔', '소수의 나눗셈', '비와 비율', '여러 가지 그래프', '직육면체의 부피와 겉넓이'],
     time: '40분',
     teacherTip: '비율·백분율과 겉넓이 계산은 단계별 힌트와 계산 연습장을 함께 쓰도록 지도하세요.',
-    playUrl: '6학년1학기수학.enn.kr',
+    playUrl: 'https://6학년1학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   },
   {
@@ -138,7 +138,7 @@ window.ESCAPE_GAMES = [
     units: ['분수의 나눗셈', '소수의 나눗셈', '공간과 입체', '비례식과 비례배분', '원의 둘레와 넓이', '원기둥, 원뿔, 구'],
     time: '40분',
     teacherTip: '졸업 전 초등 수학 총정리 활동으로 스탬프북 완주 챌린지와 연계해 활용해 보세요.',
-    playUrl: '6학년2학기수학.enn.kr',
+    playUrl: 'https://6학년2학기수학.enn.kr',
     blogUrl: 'https://playland.kr'
   }
 ];
