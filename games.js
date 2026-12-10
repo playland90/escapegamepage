@@ -1,5 +1,5 @@
 window.SITE_CONFIG = {
-  siteTitle: 'PlayLand 초등 수학 방탈출',
+  siteTitle: 'PlayLand 초등 방탈출',
   siteSubtitle: '2022 개정 1~6학년 · 설치와 로그인 없이 바로 시작하는 교실 방탈출 아케이드',
   creator: '초등교사 놀이대장',
   blogHome: 'https://playland.kr',
