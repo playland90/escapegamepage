@@ -62,7 +62,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '각 방의 3개 단서를 모두 모아야 봉인이 해제되는 구조이므로 원정대 수첩 활용법을 먼저 안내하세요.',
     playUrl: 'https://3학년1학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-3%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%95%84%eb%a5%b4%ec%b9%b4%eb%82%98-%eb%a7%88%eb%b2%95%ed%95%99/'
   },
   {
     id: 'math32', grade: 3, semester: 2, status: 'soon',
