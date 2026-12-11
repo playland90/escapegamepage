@@ -54,7 +54,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-2%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%b3%84%eb%b9%9b-%ed%8a%b9%ea%b8%89-%ec%97%b4%ec%b0%a8/'
   },
   {
-    id: 'math31', grade: 3, semester: 1, status: 'soon',
+    id: 'math31', grade: 3, semester: 1, status: 'open',
     title: '초등 3학년 1학기 수학 방탈출',
     subtitle: '3학년 1학기 전 단원 수학 모험',
     summary: '평면도형, 나눗셈과 곱셈, 길이와 시간, 분수와 소수까지 3-1 전 단원을 아우르는 방탈출입니다.',
