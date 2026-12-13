@@ -65,7 +65,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-3%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%95%84%eb%a5%b4%ec%b9%b4%eb%82%98-%eb%a7%88%eb%b2%95%ed%95%99/'
   },
   {
-    id: 'math32', grade: 3, semester: 2, status: 'soon',
+    id: 'math32', grade: 3, semester: 2, status: 'open',
     title: '초등 3학년 2학기 수학 방탈출',
     subtitle: '3학년 2학기 전 단원 수학 모험',
     summary: '곱셈과 나눗셈, 원의 성질, 분수, 들이와 무게, 그림그래프를 풀어내는 3-2 수학 방탈출입니다.',
