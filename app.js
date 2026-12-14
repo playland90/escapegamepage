@@ -268,7 +268,9 @@
              <button type="button" class="btn sky" id="btnDetailQr">📱 교실용 QR 띄우기</button>`
           : `<button type="button" class="btn ghost" disabled>🔒 공개 준비 중입니다</button>`}
         ${hasBlog ? `<a class="btn mint" href="${escHtml(g.blogUrl)}" target="_blank" rel="noopener">📝 수업 안내글</a>` : ''}
-        <button type="button" class="btn ghost" id="btnDetailStamp">${stamped ? '🏆 클리어 도장 취소' : '🏅 클리어 도장 찍기'}</button>
+        ${(playable || stamped)
+          ? `<button type="button" class="btn ghost" id="btnDetailStamp">${stamped ? '🏆 클리어 도장 취소' : '🏅 클리어 도장 찍기'}</button>`
+          : ''}
       </div>
     `;
 
@@ -287,10 +289,12 @@
       };
     }
 
-    $('btnDetailStamp').onclick = () => {
-      toggleStamp(g.id);
-      openDetailModal(g.id);
-    };
+    if ($('btnDetailStamp')) {
+      $('btnDetailStamp').onclick = () => {
+        toggleStamp(g.id);
+        openDetailModal(g.id);
+      };
+    }
 
     openModal('detailModal');
   }
@@ -356,6 +360,10 @@
     if (state.stamps[id]) {
       delete state.stamps[id];
       toast(`${g.grade}학년 ${g.semester}학기 클리어 도장을 해제했습니다.`);
+    } else if (!isPlayable(g)) {
+      /* 출시 전 게임은 도장을 찍을 수 없음 (기존에 찍힌 도장 해제만 허용) */
+      toast(`🔒 ${g.grade}학년 ${g.semester}학기 방탈출은 아직 공개 준비 중입니다.`);
+      return;
     } else {
       state.stamps[id] = true;
       toast(`🏆 ${g.grade}학년 ${g.semester}학기 방탈출 클리어 도장을 찍었습니다!`);
@@ -375,10 +383,12 @@
 
     $('stampGrid').innerHTML = GAMES.map(g => {
       const done = !!state.stamps[g.id];
-      return `<button type="button" class="stamp-item ${done ? 'done' : ''}" data-id="${escHtml(g.id)}">
-        <span class="stamp-mark">${done ? '🏆' : '⬜'}</span>
+      const locked = !isPlayable(g) && !done;
+      return `<button type="button" class="stamp-item ${done ? 'done' : ''} ${locked ? 'locked' : ''}" data-id="${escHtml(g.id)}" ${locked ? 'disabled title="공개 준비 중인 방탈출입니다"' : ''}>
+        <span class="stamp-mark">${done ? '🏆' : (locked ? '🔒' : '⬜')}</span>
         <b>${g.grade}학년 ${g.semester}학기</b>
         <small>${escHtml(g.title)}</small>
+        ${locked ? '<em class="stamp-soon">출시 예정</em>' : ''}
       </button>`;
     }).join('');
 
@@ -474,9 +484,28 @@ $('gradeTabs').querySelectorAll('.tab').forEach(btn => {
     });
   }
 
+  /* ---------- 모바일 헤더 축소 ----------
+     모바일(640px 이하)에서는 스크롤을 내리면 로고·제목 줄은 위로 밀려 올라가고
+     [스탬프북 · 교사용 보기 · ©] 버튼 줄만 상단에 고정됩니다.
+     sticky의 top 값을 "버튼 줄 위쪽 높이"만큼 음수로 주는 방식이라
+     스크롤 이벤트 없이 동작하고, 화면이 튀는 현상도 없습니다. */
+  function initCompactHeader() {
+    const bar = document.querySelector('.topbar');
+    const actions = document.querySelector('.top-actions');
+    if (!bar || !actions) return;
+    const update = () => {
+      const hide = Math.max(0, actions.offsetTop - 8);
+      bar.style.setProperty('--topbar-hide', `${hide}px`);
+    };
+    update();
+    window.addEventListener('resize', update);
+    if ('ResizeObserver' in window) new ResizeObserver(update).observe(bar);
+  }
+
   /* ---------- 실행 ---------- */
   loadStorage();
   initMeta();
   bindEvents();
   renderGrid();
+  initCompactHeader();
 })();

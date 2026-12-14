@@ -650,10 +650,13 @@ body.teacher-mode .teacher-box { display: block; }
 }
 .stamp-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  /* 화면 폭에 맞춰 열 개수가 자동으로 바뀌어 가로 넘침이 생기지 않음 */
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   gap: 10px;
 }
 .stamp-item {
+  min-width: 0;
+  font: inherit;
   background: #0d1628;
   border: 1px dashed rgba(148, 163, 184, 0.35);
   border-radius: 12px;
@@ -672,8 +675,38 @@ body.teacher-mode .teacher-box { display: block; }
 }
 .stamp-mark { font-size: 1.6rem; display: block; margin-bottom: 4px; }
 .stamp-item b { display: block; font-size: 0.9rem; }
-.stamp-item small { display: block; font-size: 0.74rem; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* 긴 제목은 잘리지 않고 최대 2줄까지 표시 */
+.stamp-item small {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 0.74rem;
+  color: var(--muted);
+  margin-top: 2px;
+  line-height: 1.35;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
 .stamp-item.done small { color: #fde68a; }
+/* 출시 전 게임: 잠금 표시 */
+.stamp-item.locked {
+  cursor: not-allowed;
+  opacity: 0.55;
+  border-style: dashed;
+}
+.stamp-item.locked:hover { border-color: rgba(148, 163, 184, 0.35); }
+.stamp-soon {
+  display: inline-block;
+  margin-top: 5px;
+  font-style: normal;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  border-radius: 999px;
+  padding: 1px 7px;
+}
 
 /* 제작자 정보 모달 */
 .credit-card h2 { font-size: 1.28rem; color: #fef08a; margin-bottom: 14px; }
@@ -765,11 +798,38 @@ body.teacher-mode .teacher-box { display: block; }
     box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.2);
   }
   .grid { grid-template-columns: 1fr; }
-  .stamp-grid { grid-template-columns: repeat(3, 1fr); }
+  .stamp-grid { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+  .stamp-card { padding: 20px 16px; }
   .brand-logo-link { width: 48px; height: 48px; border-radius: 12px; }
+
+  /* 헤더: 스크롤하면 로고·제목 줄은 올라가고 버튼 줄만 남음 (--topbar-hide는 app.js에서 계산) */
+  .topbar { top: calc(-1 * var(--topbar-hide, 0px)); }
+  .topbar-inner { gap: 10px; padding: 10px 0; }
+  .top-actions { gap: 8px; }
+  .pill-btn { padding: 7px 12px; font-size: 0.86rem; }
+  .toggle-wrap { padding: 5px 10px; font-size: 0.84rem; }
+
+  /* 학기 칩 + '플레이 가능만' 체크를 한 줄로 */
+  .hide-sm { display: none; }
+  .sub-controls { gap: 10px; }
+  .filter-left { width: 100%; flex-wrap: nowrap; gap: 6px; }
+  .sem-tabs { gap: 5px; flex-shrink: 0; }
+  .chip { padding: 6px 11px; white-space: nowrap; }
+  .check-chip { padding: 5px 10px; white-space: nowrap; flex-shrink: 0; margin-left: auto; }
+  .search-wrap { min-width: 0; max-width: none; flex-basis: 100%; }
   .brand-text h1 { font-size: 1.15rem; }
   .credit-brand { flex-direction: column; text-align: center; }
 }
 @media (max-width: 480px) {
   .detail-actions { grid-template-columns: 1fr; }
+}
+/* 좁은 폰(360px 등)에서도 버튼 줄이 한 줄을 유지하도록 */
+@media (max-width: 400px) {
+  .top-actions { flex-wrap: nowrap; gap: 6px; }
+  .pill-btn { padding: 6px 10px; font-size: 0.8rem; white-space: nowrap; }
+  .toggle-wrap { padding: 5px 9px; gap: 6px; font-size: 0.8rem; white-space: nowrap; }
+  .toggle-slider { width: 32px; height: 18px; flex-shrink: 0; }
+  .toggle-slider::after { width: 12px; height: 12px; }
+  .toggle-wrap input:checked + .toggle-slider::after { transform: translateX(14px); }
+  .icon-btn { width: 32px; height: 32px; flex-shrink: 0; font-size: 0.95rem; }
 }
