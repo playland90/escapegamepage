@@ -73,7 +73,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '연산 단원에서는 미니 연습장의 가로줄 배경을 켜면 자릿수를 맞춰 세로셈하기 편합니다.',
     playUrl: 'https://3학년2학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-3%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%95%84%eb%a5%b4%ec%b9%b4%eb%82%98-%eb%a7%88%eb%b2%95%ed%95%99/'
   },
   {
     id: 'math41', grade: 4, semester: 1, status: 'open',
