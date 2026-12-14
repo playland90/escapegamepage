@@ -11,8 +11,8 @@ window.SITE_CONFIG = {
 window.ESCAPE_GAMES = [
   {
     id: 'math11', grade: 1, semester: 1, status: 'open',
-    title: '초등 1학년 1학기 수학 방탈출',
-    subtitle: '1학년 1학기 전 단원 수학 모험',
+    title: '장난감 마을 대모험',
+    subtitle: '잠든 오르골을 깨워라!',
     summary: '1학년 1학기 핵심 수학 개념을 이야기와 그림 단서로 풀어내는 방탈출 게임입니다.',
     units: ['9까지의 수', '여러 가지 모양', '덧셈과 뺄셈', '비교하기', '50까지의 수'],
     time: '40분',
@@ -22,8 +22,8 @@ window.ESCAPE_GAMES = [
   },
   {
     id: 'math12', grade: 1, semester: 2, status: 'open',
-    title: '초등 1학년 2학기 수학 방탈출',
-    subtitle: '1학년 2학기 전 단원 수학 모험',
+    title: '숲속 친구들의 비밀 생일 파티',
+    subtitle: '도토리 초대장을 찾아라!',
     summary: '1학년 2학기 수 세기, 덧셈과 뺄셈, 시계 보기와 규칙 찾기를 놀이로 복습하는 방탈출입니다.',
     units: ['100까지의 수', '덧셈과 뺄셈(1)', '모양과 시각', '덧셈과 뺄셈(2)', '규칙 찾기', '덧셈과 뺄셈(3)'],
     time: '40분',
