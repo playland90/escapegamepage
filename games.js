@@ -87,7 +87,7 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-4%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%a3%a8%eb%af%b8%eb%aa%ac-%ec%9b%90%ec%a0%95%eb%8c%80-%ec%9e%a0/'
   },
   {
-    id: 'math42', grade: 4, semester: 2, status: 'soon',
+    id: 'math42', grade: 4, semester: 2, status: 'open',
     title: '루미몬 구출 대작전',
     subtitle: '두 명의 박사와 얼음 마법',
     summary: '분수·소수의 덧셈과 뺄셈, 삼각형과 사각형, 꺾은선그래프와 다각형을 탐험하는 방탈출입니다.',
@@ -95,7 +95,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '도형 단원에서는 각도·도형 점판 연습장 배경을 활용해 성질을 정리해 볼 수 있습니다.',
     playUrl: 'https://4학년2학기수학.enn.kr',
-    blogUrl: 'https://playland.kr'
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-4%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%a3%a8%eb%af%b8%eb%aa%ac-%ea%b5%ac%ec%b6%9c-%eb%8c%80%ec%9e%91/'
   },
   {
     id: 'math51', grade: 5, semester: 1, status: 'open',
