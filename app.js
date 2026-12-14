@@ -297,6 +297,22 @@
     }
 
     openModal('detailModal');
+    fitDetailThumb();
+  }
+
+  /* 정보 창이 화면보다 조금 길면 썸네일을 비율 그대로 줄여 스크롤 없이 한 화면에 담기.
+     (썸네일을 최소 크기까지 줄여도 넘치는 좁은 화면에서는 원래 크기로 두고 스크롤) */
+  const DETAIL_THUMB_MIN_H = 150;
+  function fitDetailThumb() {
+    const card = document.querySelector('#detailModal .modal-card');
+    const wrap = $('detailThumbWrap');
+    if (!card || !wrap || !$('detailModal').classList.contains('show')) return;
+    wrap.style.width = '';
+    const overflow = card.scrollHeight - card.clientHeight;
+    if (overflow <= 0) return;
+    const newH = wrap.getBoundingClientRect().height - overflow - 2;
+    if (newH < DETAIL_THUMB_MIN_H) return;
+    wrap.style.width = `${Math.floor(newH * 16 / 9)}px`;
   }
 
   /* ---------- 대형 QR코드 모달 ---------- */
@@ -482,6 +498,8 @@ $('gradeTabs').querySelectorAll('.tab').forEach(btn => {
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape') closeAllModals();
     });
+
+    window.addEventListener('resize', fitDetailThumb);
   }
 
   /* ---------- 모바일 헤더 축소 ----------

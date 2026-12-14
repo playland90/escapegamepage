@@ -514,10 +514,14 @@ body.teacher-mode .teacher-box { display: block; }
   border-radius: 18px;
   padding: 24px;
   width: min(560px, 100%);
-  max-height: 90vh;
+  max-height: calc(100vh - 36px);
+  max-height: calc(100dvh - 36px);
   overflow-y: auto;
+  /* 팝업 안 스크롤바는 숨김 (아주 작은 화면에서는 휠·터치로 스크롤 가능) */
+  scrollbar-width: none;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.72);
 }
+.modal-card::-webkit-scrollbar { display: none; }
 .detail-card { width: min(640px, 100%); }
 .qr-card { width: min(440px, 100%); text-align: center; }
 .stamp-card { width: min(680px, 100%); }
@@ -545,8 +549,9 @@ body.teacher-mode .teacher-box { display: block; }
   aspect-ratio: 16 / 9;
   border-radius: 12px;
   overflow: hidden;
+  max-width: 100%;
   border: 1px solid var(--line);
-  margin-bottom: 14px;
+  margin: 0 auto 14px;
   position: relative;
   background: #0b1426;
 }
@@ -760,6 +765,19 @@ body.teacher-mode .teacher-box { display: block; }
   display: none;
 }
 
+/* 높이가 낮은 PC 화면(노트북 등): 정보 창 여백을 살짝 줄여 한 화면에 담기 */
+@media (min-width: 641px) and (max-height: 820px) {
+  .detail-card { padding: 18px 20px; }
+  .detail-thumb-wrap { margin-bottom: 10px; }
+  .detail-card .badge-tag { margin-bottom: 5px; }
+  .detail-sub { margin-bottom: 8px; }
+  .detail-summary { padding: 9px 12px; margin-bottom: 10px; }
+  .detail-units { margin-bottom: 10px; }
+  .detail-tip { padding: 8px 12px; margin-bottom: 10px; }
+  .detail-actions { margin-top: 10px; gap: 8px; }
+  .detail-actions .btn { padding: 9px 12px; }
+}
+
 /* 반응형 */
 @media (max-width: 980px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -805,9 +823,16 @@ body.teacher-mode .teacher-box { display: block; }
   /* 헤더: 스크롤하면 로고·제목 줄은 올라가고 버튼 줄만 남음 (--topbar-hide는 app.js에서 계산) */
   .topbar { top: calc(-1 * var(--topbar-hide, 0px)); }
   .topbar-inner { gap: 10px; padding: 10px 0; }
-  .top-actions { gap: 8px; }
-  .pill-btn { padding: 7px 12px; font-size: 0.86rem; }
-  .toggle-wrap { padding: 5px 10px; font-size: 0.84rem; }
+  /* 버튼 줄을 화면 폭에 꽉 채워 오른쪽 빈 공간 없애기 */
+  .top-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 8px;
+  }
+  .pill-btn { padding: 7px 12px; font-size: 0.86rem; text-align: center; }
+  .toggle-wrap { padding: 5px 10px; font-size: 0.84rem; justify-content: center; }
+  .icon-btn { width: 38px; height: 100%; min-height: 34px; }
 
   /* 학기 칩 + '플레이 가능만' 체크를 한 줄로 */
   .hide-sm { display: none; }
@@ -831,5 +856,5 @@ body.teacher-mode .teacher-box { display: block; }
   .toggle-slider { width: 32px; height: 18px; flex-shrink: 0; }
   .toggle-slider::after { width: 12px; height: 12px; }
   .toggle-wrap input:checked + .toggle-slider::after { transform: translateX(14px); }
-  .icon-btn { width: 32px; height: 32px; flex-shrink: 0; font-size: 0.95rem; }
+  .icon-btn { width: 34px; flex-shrink: 0; font-size: 0.95rem; }
 }
