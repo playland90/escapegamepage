@@ -110,7 +110,7 @@ window.ESCAPE_GAMES = [
   },
   {
     id: 'math52', grade: 5, semester: 2, status: 'open',
-    title: '코스모 502출',
+    title: '코스모 502',
     subtitle: '침묵의 달 궤도 기지',
     summary: '수의 범위와 어림하기, 분수·소수의 곱셈, 합동과 대칭, 직육면체와 평균을 다루는 방탈출입니다.',
     units: ['수의 범위와 어림하기', '분수의 곱셈', '합동과 대칭', '소수의 곱셈', '직육면체', '평균과 가능성'],
