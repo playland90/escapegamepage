@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PlayLand 초등 방탈출 · 초등교사 놀이대장</title>
   <link rel="icon" type="image/png" href="./playlandlogo.png">
-  <link rel="stylesheet" href="./style.css?v=4">
+  <link rel="stylesheet" href="./style.css?v=5">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
   <script src="./games.js" defer></script>
-  <script src="./app.js?v=4" defer></script>
+  <script src="./app.js?v=5" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -154,6 +154,26 @@
         </div>
       </div>
       <p class="credit-note">※ 본 페이지의 모든 초등 수학 방탈출 웹앱은 별도 설치나 회원가입 없이 교실 수업에서 자유롭게 활용할 수 있습니다. (단축키: <b>ESC</b> 팝업 닫기)</p>
+    </div>
+  </div>
+
+  <!-- 5. 휴대폰 접속 안내 모달 -->
+  <div id="phoneModal" class="overlay" aria-hidden="true">
+    <div class="modal-card phone-card" role="dialog" aria-labelledby="phoneTitle">
+      <div class="phone-icons" aria-hidden="true">📱 ➜ 💻</div>
+      <h2 id="phoneTitle">큰 화면에서 더 재미있어요!</h2>
+      <p class="phone-lead">PlayLand 방탈출은 <b>태블릿 · 크롬북 · PC</b> 화면에 맞춰 만들어졌어요.</p>
+      <ul class="phone-list">
+        <li>휴대폰에서는 글씨와 버튼이 작거나 화면 일부가 잘려 보일 수 있어요.</li>
+        <li>수업에서는 교실 TV에 <b>[QR]</b>을 띄우고 태블릿·크롬북 카메라로 입장해 보세요.</li>
+      </ul>
+      <label class="phone-skip">
+        <input type="checkbox" id="chkPhoneSkip">
+        <span>이 기기에서 다시 보지 않기</span>
+      </label>
+      <div class="modal-actions">
+        <button type="button" class="btn gold phone-ok" id="btnPhoneOk">확인했어요, 둘러볼게요</button>
+      </div>
     </div>
   </div>
 

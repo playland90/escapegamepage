@@ -520,10 +520,48 @@ $('gradeTabs').querySelectorAll('.tab').forEach(btn => {
     if ('ResizeObserver' in window) new ResizeObserver(update).observe(bar);
   }
 
+  /* ---------- 휴대폰 접속 안내 ----------
+     휴대폰(화면 폭 640px 이하, 또는 짧은 변이 600px 미만인 터치 기기)으로 접속하면
+     큰 화면 권장 안내를 띄웁니다. 태블릿·크롬북·PC에서는 뜨지 않습니다.
+     같은 탭에서는 한 번만, '다시 보지 않기'를 체크하면 그 기기에서는 더 이상 뜨지 않습니다. */
+  const PHONE_SKIP_KEY = 'playland_escape_phone_notice_off_v1';
+  const PHONE_SEEN_KEY = 'playland_escape_phone_notice_seen';
+
+  function isPhone() {
+    const narrow = window.matchMedia('(max-width: 640px)').matches;
+    const coarse = window.matchMedia('(pointer: coarse)').matches;
+    const shortSide = Math.min(window.screen.width, window.screen.height);
+    return narrow || (coarse && shortSide < 600);
+  }
+
+  function initPhoneNotice() {
+    if (!$('phoneModal')) return;
+    let skip = false, seen = false;
+    try { skip = localStorage.getItem(PHONE_SKIP_KEY) === '1'; } catch (e) {}
+    try { seen = sessionStorage.getItem(PHONE_SEEN_KEY) === '1'; } catch (e) {}
+
+    const close = () => {
+      try {
+        if ($('chkPhoneSkip').checked) localStorage.setItem(PHONE_SKIP_KEY, '1');
+        sessionStorage.setItem(PHONE_SEEN_KEY, '1');
+      } catch (e) {}
+      closeModal('phoneModal');
+    };
+    $('btnPhoneOk').onclick = close;
+    /* 바깥 영역 클릭·ESC로 닫혀도 같은 탭에서는 다시 뜨지 않도록 기록 */
+    $('phoneModal').addEventListener('click', e => { if (e.target === $('phoneModal')) close(); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && $('phoneModal').classList.contains('show')) close();
+    }, true);
+
+    if (!skip && !seen && isPhone()) openModal('phoneModal');
+  }
+
   /* ---------- 실행 ---------- */
   loadStorage();
   initMeta();
   bindEvents();
   renderGrid();
   initCompactHeader();
+  initPhoneNotice();
 })();

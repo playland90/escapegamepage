@@ -738,6 +738,44 @@ body.teacher-mode .teacher-box { display: block; }
 .credit-p a { color: #fde047; }
 .credit-note { font-size: 0.84rem; color: var(--muted); line-height: 1.5; }
 
+/* 휴대폰 접속 안내 모달 */
+.phone-card { width: min(400px, 100%); text-align: center; padding: 26px 22px 22px; }
+.phone-icons { font-size: 2rem; letter-spacing: 0.1em; margin-bottom: 8px; }
+.phone-card h2 { font-size: 1.25rem; color: #fef08a; margin-bottom: 8px; }
+.phone-lead { font-size: 0.95rem; color: #e2e8f0; margin-bottom: 12px; word-break: keep-all; }
+.phone-lead b { color: #6ee7b7; }
+.phone-list {
+  list-style: none;
+  text-align: left;
+  background: rgba(19, 32, 56, 0.9);
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+.phone-list li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 0.86rem;
+  color: #cbd5e1;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+.phone-list li + li { margin-top: 6px; }
+.phone-list li::before { content: '•'; position: absolute; left: 2px; color: var(--gold); }
+.phone-list b { color: #bae6fd; }
+.phone-skip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+.phone-skip input { accent-color: var(--mint); }
+.phone-card .modal-actions { margin-top: 12px; }
+.phone-ok { width: 100%; padding: 11px 12px; font-size: 0.95rem; }
+
 /* 토스트 알림 */
 .toast {
   position: fixed;
