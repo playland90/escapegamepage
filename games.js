@@ -84,7 +84,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '태블릿을 가로로 들고 게임보이처럼 조작합니다. 지역을 마칠 때마다 바뀌는 모험 코드를 공책에 적게 하면 다음 차시에 이어서 할 수 있습니다.',
     playUrl: 'https://3학년1학기과학.enn.kr',
-    blogUrl: ''
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-3%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ea%b3%bc%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ed%98%b8%ea%b8%b0%ec%8b%ac-%ed%83%90%ec%82%ac%eb%8c%80-%ea%b9%8c/'
   },
   {
     id: 'math41', grade: 4, semester: 1, status: 'open',
