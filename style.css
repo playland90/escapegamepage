@@ -838,7 +838,7 @@ body.teacher-mode .teacher-box { display: block; }
   .controls {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: "sel sel" "search open" "status status";
+    grid-template-areas: "sel sel" "search open";
     column-gap: 8px;
     row-gap: 10px;
   }
@@ -875,7 +875,8 @@ body.teacher-mode .teacher-box { display: block; }
   .f-select:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.2); }
   .search-wrap { grid-area: search; min-width: 0; max-width: none; }
   .ctl-row2 .check-chip { grid-area: open; margin-left: 0; padding: 7px 10px; }
-  .status-bar { grid-area: status; margin-top: 0; padding-top: 8px; }
+  /* 휴대폰에서는 "표시 N개 · 전체 N개 중 …" 문구 숨김 */
+  .status-bar { display: none; }
   .tip-txt { display: none; }
   .grid { grid-template-columns: 1fr; }
   .stamp-grid { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
