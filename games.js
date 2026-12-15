@@ -120,6 +120,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-4%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%eb%a3%a8%eb%af%b8%eb%aa%ac-%ea%b5%ac%ec%b6%9c-%eb%8c%80%ec%9e%91/'
   },
   {
+    id: 'sci41', grade: 4, semester: 1, subject: 'science', status: 'open',
+    title: '하늘섬 탐험대',
+    subtitle: '가라앉는 하늘섬',
+    summary: '4학년 1학기 과학 네 단원을 성취기준 하나에 방 하나씩 복습하는 도트 탐험 방탈출입니다. 자석 장갑으로 극을 바꿔 발판을 건너고, 온도 다이얼로 호수를 얼리고, 지질 망치로 암석을 가려내고, 축소 광선으로 작아져 미생물을 만나며 멈춘 하늘 엔진을 다시 돌립니다.',
+    units: ['자석의 이용', '물의 상태 변화', '땅의 변화', '다양한 생물과 우리 생활'],
+    time: '40분',
+    teacherTip: '흔들리는 마을과 최종 엔진실에서는 실제 시간이 흐르는 지진 대피 훈련이 나옵니다. 흔들릴 때 책상 아래로, 멈추면 계단으로, 넓은 곳으로 대피하는 순서를 미리 함께 이야기해 두면 좋습니다. 3학년 「호기심 탐사대」 모험 코드를 넣으면 탐험가 이름을 이어받습니다.',
+    playUrl: 'https://4학년1학기과학.enn.kr',
+    blogUrl: ''
+  },
+  {
     id: 'math51', grade: 5, semester: 1, status: 'open',
     title: '코스모 501',
     subtitle: '표류하는 우주 정거장',
