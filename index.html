@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PlayLand 초등 방탈출 · 초등교사 놀이대장</title>
   <link rel="icon" type="image/png" href="./playlandlogo.png">
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=6">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
   <script src="./games.js" defer></script>
-  <script src="./app.js?v=5" defer></script>
+  <script src="./app.js?v=6" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -40,18 +40,9 @@
 
   <main class="container">
     <section class="controls" aria-label="방탈출 검색 및 필터">
-      <div class="grade-tabs" id="gradeTabs" role="tablist">
-        <button type="button" class="tab active" data-grade="all">전체 학년</button>
-        <button type="button" class="tab g1" data-grade="1">1학년</button>
-        <button type="button" class="tab g2" data-grade="2">2학년</button>
-        <button type="button" class="tab g3" data-grade="3">3학년</button>
-        <button type="button" class="tab g4" data-grade="4">4학년</button>
-        <button type="button" class="tab g5" data-grade="5">5학년</button>
-        <button type="button" class="tab g6" data-grade="6">6학년</button>
-      </div>
-<div class="mobile-grade-wrap">
-        <label for="gradeSelect" class="mobile-grade-label">학년 선택</label>
-        <select id="gradeSelect" class="grade-select" aria-label="학년 선택">
+      <!-- 휴대폰: 학년·과목·학기를 드롭다운 3개로 한 줄에 -->
+      <div class="mobile-selects">
+        <select id="gradeSelect" class="f-select" aria-label="학년 선택">
           <option value="all" selected>전체 학년</option>
           <option value="1">1학년</option>
           <option value="2">2학년</option>
@@ -60,27 +51,47 @@
           <option value="5">5학년</option>
           <option value="6">6학년</option>
         </select>
+        <select id="subjSelect" class="f-select" aria-label="과목 선택">
+          <option value="all" selected>전체 과목</option>
+        </select>
+        <select id="semSelect" class="f-select" aria-label="학기 선택">
+          <option value="all" selected>전체 학기</option>
+          <option value="1">1학기</option>
+          <option value="2">2학기</option>
+        </select>
       </div>
-      <div class="sub-controls">
-        <div class="filter-left">
-          <div class="sem-tabs" id="subjTabs" aria-label="과목">
-            <button type="button" class="chip active" data-subj="all">전체<span class="hide-sm"> 과목</span></button>
-            <button type="button" class="chip" data-subj="math">수학</button>
-            <button type="button" class="chip" data-subj="science">과학</button>
-          </div>
-          <div class="sem-tabs" id="semTabs">
-            <button type="button" class="chip active" data-sem="all">전체<span class="hide-sm"> 학기</span></button>
-            <button type="button" class="chip" data-sem="1">1학기</button>
-            <button type="button" class="chip" data-sem="2">2학기</button>
-          </div>
-          <label class="check-chip">
-            <input type="checkbox" id="chkOpenOnly">
-            <span>플레이 가능만<span class="hide-sm"> 보기</span></span>
-          </label>
+
+      <!-- 1줄: 학년 탭 + 검색 -->
+      <div class="ctl-row ctl-row1">
+        <div class="grade-tabs" id="gradeTabs" role="tablist">
+          <button type="button" class="tab active" data-grade="all">전체 학년</button>
+          <button type="button" class="tab g1" data-grade="1">1학년</button>
+          <button type="button" class="tab g2" data-grade="2">2학년</button>
+          <button type="button" class="tab g3" data-grade="3">3학년</button>
+          <button type="button" class="tab g4" data-grade="4">4학년</button>
+          <button type="button" class="tab g5" data-grade="5">5학년</button>
+          <button type="button" class="tab g6" data-grade="6">6학년</button>
         </div>
         <div class="search-wrap">
           <input type="search" id="searchInput" placeholder="게임 제목 또는 단원명 검색 (예: 분수, 각도, 동물의 생활)">
         </div>
+      </div>
+
+      <!-- 2줄: 과목 칩(과목이 늘면 이 줄 안에서 가로 스크롤) + 학기 + 플레이 가능만 -->
+      <div class="ctl-row ctl-row2">
+        <div class="subj-scroll">
+          <div class="sem-tabs" id="subjTabs" aria-label="과목"></div>
+        </div>
+        <span class="ctl-divider" aria-hidden="true"></span>
+        <div class="sem-tabs" id="semTabs" aria-label="학기">
+          <button type="button" class="chip active" data-sem="all">전체 학기</button>
+          <button type="button" class="chip" data-sem="1">1학기</button>
+          <button type="button" class="chip" data-sem="2">2학기</button>
+        </div>
+        <label class="check-chip">
+          <input type="checkbox" id="chkOpenOnly">
+          <span>플레이 가능만<span class="hide-sm"> 보기</span></span>
+        </label>
       </div>
 
       <div class="status-bar">

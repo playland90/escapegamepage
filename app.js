@@ -421,44 +421,53 @@
     });
   }
 
+  /* ---------- 과목 필터 자동 생성 ----------
+     games.js에 실제로 들어 있는 과목만 SUBJECT_NAMES 순서대로 칩·드롭다운에 넣습니다.
+     새 과목을 추가할 때는 SUBJECT_NAMES에 이름만 넣으면 됩니다. */
+  function buildSubjectFilters() {
+    const present = new Set(GAMES.map(subjOf));
+    const subjects = Object.keys(SUBJECT_NAMES).filter(k => present.has(k));
+    present.forEach(k => { if (!subjects.includes(k)) subjects.push(k); });
+
+    $('subjTabs').innerHTML =
+      '<button type="button" class="chip active" data-subj="all">전체 과목</button>' +
+      subjects.map(k => `<button type="button" class="chip" data-subj="${escHtml(k)}">${escHtml(SUBJECT_NAMES[k] || k)}</button>`).join('');
+    $('subjSelect').innerHTML =
+      '<option value="all">전체 과목</option>' +
+      subjects.map(k => `<option value="${escHtml(k)}">${escHtml(SUBJECT_NAMES[k] || k)}</option>`).join('');
+  }
+
+  function syncFilterUI() {
+    $('gradeTabs').querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x.dataset.grade === state.grade));
+    $('subjTabs').querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x.dataset.subj === state.subject));
+    $('semTabs').querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x.dataset.sem === state.sem));
+    $('gradeSelect').value = state.grade;
+    $('subjSelect').value = state.subject;
+    $('semSelect').value = state.sem;
+    ['gradeSelect', 'subjSelect', 'semSelect'].forEach(id => $(id).classList.toggle('is-set', $(id).value !== 'all'));
+  }
+
   /* ---------- 이벤트 바인딩 ---------- */
   function bindEvents() {
-$('gradeTabs').querySelectorAll('.tab').forEach(btn => {
-      btn.onclick = () => {
-        state.grade = btn.dataset.grade;
-        $('gradeTabs').querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x === btn));
-        if ($('gradeSelect')) $('gradeSelect').value = state.grade;
-        renderGrid();
-      };
+/* 학년·과목·학기: PC의 탭/칩과 휴대폰의 드롭다운이 항상 같은 값을 보여 주도록 한곳에서 처리 */
+    const setFilter = (key, value) => {
+      state[key] = String(value);
+      syncFilterUI();
+      renderGrid();
+    };
+    $('gradeTabs').querySelectorAll('.tab').forEach(btn => {
+      btn.onclick = () => setFilter('grade', btn.dataset.grade);
     });
-
-    if ($('gradeSelect')) {
-      $('gradeSelect').onchange = e => {
-        state.grade = e.target.value;
-        $('gradeTabs').querySelectorAll('.tab').forEach(x => {
-          x.classList.toggle('active', x.dataset.grade === state.grade);
-        });
-        renderGrid();
-      };
-    }
-
-    if ($('subjTabs')) {
-      $('subjTabs').querySelectorAll('.chip').forEach(btn => {
-        btn.onclick = () => {
-          state.subject = btn.dataset.subj;
-          $('subjTabs').querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x === btn));
-          renderGrid();
-        };
-      });
-    }
-
+    $('subjTabs').addEventListener('click', e => {
+      const btn = e.target.closest('.chip');
+      if (btn) setFilter('subject', btn.dataset.subj);
+    });
     $('semTabs').querySelectorAll('.chip').forEach(btn => {
-      btn.onclick = () => {
-        state.sem = btn.dataset.sem;
-        $('semTabs').querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x === btn));
-        renderGrid();
-      };
+      btn.onclick = () => setFilter('sem', btn.dataset.sem);
     });
+    $('gradeSelect').onchange = e => setFilter('grade', e.target.value);
+    $('subjSelect').onchange = e => setFilter('subject', e.target.value);
+    $('semSelect').onchange = e => setFilter('sem', e.target.value);
 
     $('chkOpenOnly').onchange = e => {
       state.openOnly = e.target.checked;
@@ -575,11 +584,34 @@ $('gradeTabs').querySelectorAll('.tab').forEach(btn => {
     if (!skip && !seen && isPhone()) openModal('phoneModal');
   }
 
+  /* ---------- 필터 보조 ----------
+     - 휴대폰에서는 검색창 안내 문구를 짧게
+     - PC에서 과목 칩이 넘칠 때 마우스 휠로 가로 스크롤 */
+  function initFilterExtras() {
+    const input = $('searchInput');
+    const fullPh = input.getAttribute('placeholder');
+    const mq = window.matchMedia('(max-width: 640px)');
+    const applyPh = () => input.setAttribute('placeholder', mq.matches ? '제목·단원 검색' : fullPh);
+    applyPh();
+    if (mq.addEventListener) mq.addEventListener('change', applyPh); else mq.addListener(applyPh);
+
+    const sc = document.querySelector('.subj-scroll');
+    if (sc) {
+      sc.addEventListener('wheel', e => {
+        if (sc.scrollWidth <= sc.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+        sc.scrollLeft += e.deltaY;
+        e.preventDefault();
+      }, { passive: false });
+    }
+  }
+
   /* ---------- 실행 ---------- */
   loadStorage();
   initMeta();
+  buildSubjectFilters();
   bindEvents();
   renderGrid();
   initCompactHeader();
+  initFilterExtras();
   initPhoneNotice();
 })();
