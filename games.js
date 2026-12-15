@@ -87,6 +87,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-3%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ea%b3%bc%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ed%98%b8%ea%b8%b0%ec%8b%ac-%ed%83%90%ec%82%ac%eb%8c%80-%ea%b9%8c/'
   },
   {
+    id: 'sci32', grade: 3, semester: 2, subject: 'science', status: 'open',
+    title: '호기심 탐사대',
+    subtitle: '꺼진 등대섬',
+    summary: '3학년 2학기 과학 네 단원을 성취기준 하나에 방 하나씩 복습하는 도트 탐험 방탈출입니다. 고체·액체·기체로 변신하고, 물때를 읽어 갯벌을 건너고, 진짜 소리로 실로폰 자물쇠를 풀고, 감기 퍼짐 모의실험을 하며 꺼진 등대에 다시 불을 켭니다.',
+    units: ['물체와 물질', '지구와 바다', '소리의 성질', '감염병과 건강한 생활'],
+    time: '40분',
+    teacherTip: '울림 동굴은 실제 소리를 들으며 푸는 방이라 이어폰이나 스피커를 켜 두면 좋습니다. 소리를 듣기 어려운 학생도 화면의 물결 그림으로 높낮이와 크기를 비교할 수 있습니다. 1학기 모험 코드를 넣으면 이름과 캐릭터를 이어받습니다.',
+    playUrl: 'https://3학년2학기과학.enn.kr',
+    blogUrl: ''
+  },
+  {
     id: 'math41', grade: 4, semester: 1, status: 'open',
     title: '루미몬 원정대: 잠든 5개의 별빛 배지',
     subtitle: '다섯 친구와 파트너 루미몬의 유적 모험',
