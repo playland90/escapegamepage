@@ -128,7 +128,7 @@ window.ESCAPE_GAMES = [
     time: '40분',
     teacherTip: '흔들리는 마을과 최종 엔진실에서는 실제 시간이 흐르는 지진 대피 훈련이 나옵니다. 흔들릴 때 책상 아래로, 멈추면 계단으로, 넓은 곳으로 대피하는 순서를 미리 함께 이야기해 두면 좋습니다. 3학년 「호기심 탐사대」 모험 코드를 넣으면 탐험가 이름을 이어받습니다.',
     playUrl: 'https://4학년1학기과학.enn.kr',
-    blogUrl: ''
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-4%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ea%b3%bc%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ed%95%98%eb%8a%98%ec%84%ac-%ed%83%90%ed%97%98%eb%8c%80-%ea%b0%80/'
   },
   {
     id: 'math51', grade: 5, semester: 1, status: 'open',
