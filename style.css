@@ -879,6 +879,9 @@ body.teacher-mode .teacher-box { display: block; }
   .sem-tabs { gap: 5px; flex-shrink: 0; }
   .chip { padding: 6px 11px; white-space: nowrap; }
   .check-chip { padding: 5px 10px; white-space: nowrap; flex-shrink: 0; margin-left: auto; }
+  /* 과목 칩은 윗줄 한 줄을 따로 쓰고, 학기 칩 + '플레이 가능만'은 아랫줄에 */
+  .filter-left { flex-wrap: wrap; row-gap: 8px; }
+  #subjTabs { flex-basis: 100%; }
   .search-wrap { min-width: 0; max-width: none; flex-basis: 100%; }
   .brand-text h1 { font-size: 1.15rem; }
   .credit-brand { flex-direction: column; text-align: center; }

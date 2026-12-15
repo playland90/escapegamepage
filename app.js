@@ -8,7 +8,13 @@
   const STAMP_KEY = 'playland_escape_stamps_v1';
   const TEACHER_KEY = 'playland_escape_teacher_v1';
 
+  /* 과목: subject가 없는 게임은 수학으로 봅니다. */
+  const SUBJECT_NAMES = { math: '수학', science: '과학' };
+  const subjOf = g => (g && g.subject) || 'math';
+  const subjName = g => SUBJECT_NAMES[subjOf(g)] || '수학';
+
   const state = {
+    subject: 'all',
     grade: 'all',
     sem: 'all',
     openOnly: false,
@@ -142,6 +148,7 @@
   function getFilteredGames() {
     const q = state.query.trim().toLowerCase();
     return GAMES.filter(g => {
+      if (state.subject !== 'all' && subjOf(g) !== state.subject) return false;
       if (state.grade !== 'all' && String(g.grade) !== String(state.grade)) return false;
       if (state.sem !== 'all' && String(g.semester) !== String(state.sem)) return false;
       if (state.openOnly && !isPlayable(g)) return false;
@@ -150,6 +157,7 @@
           g.title,
           g.subtitle,
           g.summary,
+          subjName(g),
           `${g.grade}학년`,
           `${g.semester}학기`,
           `${g.grade}-${g.semester}`,
@@ -164,7 +172,7 @@
   function buildFallbackHtml(g) {
     return `<div class="thumb-fallback">
       <span>🧭</span>
-      <b>${g.grade}학년 ${g.semester}학기 수학 방탈출</b>
+      <b>${g.grade}학년 ${g.semester}학기 ${subjName(g)} 방탈출</b>
       <small>${escHtml(g.id)}.png 준비 중</small>
     </div>`;
   }
@@ -190,7 +198,7 @@
         <div class="card-thumb-wrap js-open-detail" data-id="${escHtml(g.id)}">
           <img class="card-thumb" src="${escHtml(getThumbSrc(g))}" alt="${escHtml(g.title)}" loading="lazy">
           <div class="card-badges">
-            <span class="grade-pill g${g.grade}">${g.grade}학년 ${g.semester}학기</span>
+            <span class="grade-pill g${g.grade}">${g.grade}학년 ${g.semester}학기 ${subjName(g)}</span>
             <span class="status-pill ${playable ? 'open' : 'soon'}">${playable ? '플레이 가능' : '출시 예정'}</span>
           </div>
           ${stamped ? '<span class="stamp-ribbon">🏆 클리어 완료</span>' : ''}
@@ -255,7 +263,7 @@
       <div class="detail-thumb-wrap" id="detailThumbWrap">
         <img src="${escHtml(getThumbSrc(g))}" alt="${escHtml(g.title)}" id="detailThumbImg">
       </div>
-      <span class="badge-tag">${g.grade}학년 ${g.semester}학기 · 권장 ${escHtml(g.time || '40분')} · ${playable ? '공개 중' : '출시 예정'}</span>
+      <span class="badge-tag">${g.grade}학년 ${g.semester}학기 ${subjName(g)} · 권장 ${escHtml(g.time || '40분')} · ${playable ? '공개 중' : '출시 예정'}</span>
       <h2 class="detail-title">${escHtml(g.title)}</h2>
       <p class="detail-sub">${escHtml(g.subtitle)}</p>
       <p class="detail-summary">${escHtml(g.summary)}</p>
@@ -339,7 +347,7 @@
     const rawUrl = g.playUrl.trim();
     const asciiUrl = toAsciiUrl(rawUrl);
 
-    $('qrGradeTag').textContent = `${g.grade}학년 ${g.semester}학기 수학 방탈출`;
+    $('qrGradeTag').textContent = `${g.grade}학년 ${g.semester}학기 ${subjName(g)} 방탈출`;
     $('qrTitle').textContent = g.title;
     $('qrUrlInput').value = rawUrl;
     $('btnQrLaunch').href = asciiUrl;
@@ -375,14 +383,14 @@
     if (!g) return;
     if (state.stamps[id]) {
       delete state.stamps[id];
-      toast(`${g.grade}학년 ${g.semester}학기 클리어 도장을 해제했습니다.`);
+      toast(`${g.grade}학년 ${g.semester}학기 ${subjName(g)} 클리어 도장을 해제했습니다.`);
     } else if (!isPlayable(g)) {
       /* 출시 전 게임은 도장을 찍을 수 없음 (기존에 찍힌 도장 해제만 허용) */
-      toast(`🔒 ${g.grade}학년 ${g.semester}학기 방탈출은 아직 공개 준비 중입니다.`);
+      toast(`🔒 ${g.grade}학년 ${g.semester}학기 ${subjName(g)} 방탈출은 아직 공개 준비 중입니다.`);
       return;
     } else {
       state.stamps[id] = true;
-      toast(`🏆 ${g.grade}학년 ${g.semester}학기 방탈출 클리어 도장을 찍었습니다!`);
+      toast(`🏆 ${g.grade}학년 ${g.semester}학기 ${subjName(g)} 방탈출 클리어 도장을 찍었습니다!`);
     }
     saveStamps();
     updateStampCounter();
@@ -402,7 +410,7 @@
       const locked = !isPlayable(g) && !done;
       return `<button type="button" class="stamp-item ${done ? 'done' : ''} ${locked ? 'locked' : ''}" data-id="${escHtml(g.id)}" ${locked ? 'disabled title="공개 준비 중인 방탈출입니다"' : ''}>
         <span class="stamp-mark">${done ? '🏆' : (locked ? '🔒' : '⬜')}</span>
-        <b>${g.grade}학년 ${g.semester}학기</b>
+        <b>${g.grade}학년 ${g.semester}학기 ${subjName(g)}</b>
         <small>${escHtml(g.title)}</small>
         ${locked ? '<em class="stamp-soon">출시 예정</em>' : ''}
       </button>`;
@@ -432,6 +440,16 @@ $('gradeTabs').querySelectorAll('.tab').forEach(btn => {
         });
         renderGrid();
       };
+    }
+
+    if ($('subjTabs')) {
+      $('subjTabs').querySelectorAll('.chip').forEach(btn => {
+        btn.onclick = () => {
+          state.subject = btn.dataset.subj;
+          $('subjTabs').querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x === btn));
+          renderGrid();
+        };
+      });
     }
 
     $('semTabs').querySelectorAll('.chip').forEach(btn => {

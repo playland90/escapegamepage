@@ -76,6 +76,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-3%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%95%84%eb%a5%b4%ec%b9%b4%eb%82%98-%eb%a7%88%eb%b2%95%ed%95%99/'
   },
   {
+    id: 'sci31', grade: 3, semester: 1, subject: 'science', status: 'open',
+    title: '호기심 탐사대',
+    subtitle: '까먹 안개와 네 개의 수호석',
+    summary: '3학년 1학기 과학 네 단원을 성취기준 하나에 방 하나씩, 직접 밀고 재고 관찰하며 복습하는 도트 탐험 방탈출입니다.',
+    units: ['힘과 우리 생활', '동물의 생활', '식물의 생활', '생물의 한살이'],
+    time: '40분',
+    teacherTip: '태블릿을 가로로 들고 게임보이처럼 조작합니다. 지역을 마칠 때마다 바뀌는 모험 코드를 공책에 적게 하면 다음 차시에 이어서 할 수 있습니다.',
+    playUrl: 'https://3학년1학기과학.enn.kr',
+    blogUrl: ''
+  },
+  {
     id: 'math41', grade: 4, semester: 1, status: 'open',
     title: '루미몬 원정대: 잠든 5개의 별빛 배지',
     subtitle: '다섯 친구와 파트너 루미몬의 유적 모험',
