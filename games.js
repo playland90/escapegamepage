@@ -170,7 +170,8 @@ window.ESCAPE_GAMES = [
     units: ['지층과 화석', '빛의 성질', '용해와 용액', '우리 몸의 구조와 기능'],
     time: '80분(2차시)',
     teacherTip: '네 구역은 어느 순서로 열어도 됩니다. 학생들에게 어느 구역부터 갈지 선생님께 물어보라는 안내가 나오니, 수업 진도에 맞춰 정해 주세요. 두 구역을 마치면 쉬어 가기 화면에서 모험 코드를 공책에 적도록 안내하고, 다음 시간에 그 코드로 이어서 합니다. 4학년 「하늘섬 탐험대」 모험 코드를 넣으면 이름과 캐릭터를 그대로 이어받습니다.',
-    playUrl: 'https://5학년1학기과학.enn.kr'
+    playUrl: 'https://5학년1학기과학.enn.kr',
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-1%ed%95%99%ea%b8%b0-%ea%b3%bc%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%8b%9c%ea%b0%84-%ed%98%91%ea%b3%a1-%ec%9b%90%ec%a0%95%eb%8c%80/'
   },
   {
     id: 'sci52', grade: 5, semester: 2, subject: 'science', status: 'open',
