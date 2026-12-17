@@ -28,7 +28,7 @@ const name = g => `${g.title}${g.subtitle ? ' – ' + g.subtitle : ''}`;
 
 /* 1) 게임 목록 HTML */
 const list = [
-  '      <h2>초등 수학·과학 방탈출 게임 전체 목록</h2>',
+  '      <h2>초등 방탈출 게임 전체 목록</h2>',
   `      <p>${esc(CFG.creator || '초등교사 놀이대장')}이 만든 2022 개정 교육과정 초등 방탈출 게임 ${GAMES.length}개입니다. 설치·로그인·광고 없이 태블릿, 크롬북, PC에서 바로 실행할 수 있습니다.</p>`,
   '      <ul>',
   ...GAMES.map(g => [
@@ -58,7 +58,7 @@ const ld = {
     },
     {
       '@type': 'ItemList',
-      name: '초등 수학·과학 방탈출 게임 목록',
+      name: '초등 방탈출 게임 목록',
       numberOfItems: GAMES.length,
       itemListElement: GAMES.map((g, i) => ({
         '@type': 'ListItem',
