@@ -1,0 +1,6 @@
+3D models: KayKit Medieval Hexagon, Adventurers, Skeletons by Kay Lousberg (www.kaylousberg.com), CC0
+3D library: three.js (MIT)
+Pictures: Noto Emoji (Google, Apache 2.0 / OFL)
+Voices: Kokoro-82M (Apache 2.0)
+Instruments: GeneralUser GS (S. Christian Collins)
+Font: Jua (Woowahan Brothers, OFL)

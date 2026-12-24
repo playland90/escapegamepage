@@ -1,0 +1,13 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #101a33; }
+#game { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; opacity: 0; transition: opacity .25s; }
+#game.on { opacity: 1; }
+#wait { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; text-align: center; color: #fff; font: 700 17px/1.6 "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; word-break: keep-all; }
+#wait img { width: min(520px, 88vw, 100vh); aspect-ratio: 2 / 1; border-radius: 14px; }
+#wait i { width: 30px; height: 30px; border-radius: 50%; border: 4px solid #33446e; border-top-color: #ffd76a; animation: r 1s linear infinite; }
+#wait button { font: inherit; font-size: 16px; padding: 10px 22px; border-radius: 12px; border: 2px solid #ffd76a; background: #24365f; color: #fff; cursor: pointer; }
+#wait button, #wait .b, #wait.slow .a, #wait.slow i { display: none; }
+#wait.slow button { display: inline-block; }
+#wait.slow .b { display: block; }
+@keyframes r { to { transform: rotate(360deg); } }
+@media (max-height: 420px) { #wait { gap: 8px; padding: 10px; } #wait img { width: min(300px, 88vw); } }
+@media (prefers-reduced-motion: reduce) { #wait i { animation-duration: 3s; } }
