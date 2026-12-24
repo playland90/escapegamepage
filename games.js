@@ -62,7 +62,8 @@ window.ESCAPE_GAMES = [
     units: ['4-1 지도로 만나는 우리 지역'],
     time: '한 섬 15분부터',
     teacherTip: '짝끼리 두 기기에 같은 섬 번호 네 자리를 넣고, 서로 화면이 보이지 않게 마주 앉게 해 주세요. 한 섬을 마치면 역할을 바꿔 다음 섬으로 갑니다. TV에 본부를 띄우고 반 전체가 대원 한 명을 이끌어도 됩니다. 지도의 요소 가운데 방위를 다루며, 섬과 인물은 지어낸 것이고 건물 그림은 실제 지도 기호가 아닙니다. 가입이나 이름 입력은 없습니다.',
-    playUrl: 'https://사회구조대.enn.kr'
+    playUrl: 'https://사회구조대.enn.kr',
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ec%82%ac%ed%9a%8c%ea%b2%8c%ec%9e%84-%eb%a7%90%eb%a1%9c-%ec%9d%b4%eb%81%84%eb%8a%94-%ea%b5%ac%ec%a1%b0%eb%8c%80-%ec%a7%9d%ec%97%90%ea%b2%8c-%eb%a7%90%eb%a1%9c-%ea%b8%b8/'
   },
   {
     id: 'imjin', kind: 'story', label: '5~6학년 사회 역사', grades: [5, 6], subject: 'social', status: 'open',
