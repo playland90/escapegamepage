@@ -31,7 +31,7 @@ window.ESCAPE_GAMES = [
     teacherTip: '교사 회원가입을 하면 학급 코드가 나옵니다. 학생이 [우리 반]에 코드를 넣으면 과제 진행과 단원별 정답률을 볼 수 있습니다. 수업 마무리 10분이나 아침 활동에 쓰기 좋습니다.',
     playUrl: 'https://초등수학rpg.enn.kr',
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ec%88%98%ed%95%99%ea%b2%8c%ec%9e%84-%ec%88%98%ed%95%99-rpg-%ec%96%b4%eb%93%9c%eb%b2%a4%ec%b2%98-2-0%eb%ac%b4%eb%a3%8c-%ea%b4%91%ea%b3%a0x/',
-    guideUrl: 'https://raw.githubusercontent.com/playland90/mathrpg/main/assets/guide/teacher_guide.webp?v=2'
+    guideUrl: 'https://playland90.github.io/mathrpg/guide/'
   },
   {
     id: 'geomgaek', kind: 'action', label: '1~6학년 맞춤법', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', status: 'open',
