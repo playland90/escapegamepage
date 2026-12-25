@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
      grades   : 여러 학년에 해당할 때 학년 목록 (학기는 전체로 봅니다)
      access   : 접속할 때 필요한 것
      guideUrl : 선생님용 사용방법 그림 주소 */
-/* 카드는 아래 적힌 순서대로 나옵니다. 시작 학년 순서로 놓고, 같은 학년 안에서는 수학, 사회, 과학, 영어 순서입니다. */
+/* 카드는 아래 적힌 순서대로 나옵니다. 시작 학년 순서로 놓고, 같은 학년 안에서는 수학, 국어, 사회, 과학, 영어 순서입니다. */
 window.ESCAPE_GAMES = [
   {
     id: 'mathrpg', kind: 'rpg', label: '1~6학년 수학 RPG', grades: [1, 2, 3, 4, 5, 6], status: 'open',
@@ -230,6 +230,17 @@ window.ESCAPE_GAMES = [
     teacherTip: '오픈북 마스터 시험 직전 개념 도감을 서로 비교하며 복습 시간을 가지면 효과적입니다.',
     playUrl: 'https://52수학.enn.kr',
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%bd%94%ec%8a%a4%eb%aa%a8-502-%ec%b9%a8%eb%ac%b5%ec%9d%98/'
+  },
+  {
+    id: 'news', kind: 'news', label: '5학년 국어 매체', grades: [5], subject: 'korean', status: 'open',
+    title: '깐깐 신문사',
+    subtitle: '이 소식, 믿어도 될까?',
+    summary: '새내기 병아리 기자가 되어 마을에 들어온 제보를 신문에 실을지 정하는 매체 읽기 게임입니다. 구겨진 종이, 전달된 쪽지, 영상, 광고 전단, 포스터까지 열여섯 제보를 누가, 언제, 왜, 무엇을 보고 만들었는지 확인하고 싣는다, 고쳐 싣는다, 싣지 않는다 가운데 하나를 고릅니다. 판단에 따라 마을에 벌어지는 일이 만화로 나옵니다. 마지막 호에서는 까닭을 들어 내 의견을 쓰고 특별호로 인쇄합니다.',
+    units: ['5-2 국어 매체 단원'],
+    time: '5차시(한 차시에 한 호)',
+    teacherTip: '둘이 한 기기를 쓰며 한 명은 누르고 한 명은 무엇을 왜 확인할지 말하게 해 보세요. [설정]의 선생님용에서 모든 호를 열면 수업 차시에 맞춰 바로 들어갈 수 있습니다. 차시 끝에 나오는 취재 기록에서 처음 판단과 까닭을 살펴볼 수 있습니다. 기록은 사용한 기기에만 저장되니, 다른 기기에서 이어서 하려면 이어하기 번호를 공책에 적게 해 주세요. 쓴 글은 번호로 옮겨지지 않습니다. 가입이나 이름 입력은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/news/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/news/guide/'
   },
   {
     id: 'imjin', kind: 'story', label: '5~6학년 사회 역사', grades: [5, 6], subject: 'social', status: 'open',

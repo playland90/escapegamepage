@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>깐깐 신문사 선생님용 사용 설명서</title>
+<meta name="description" content="초등 5학년 국어 매체 단원 게임 「깐깐 신문사」를 다섯 차시 수업에 쓰는 방법">
+<meta name="theme-color" content="#323e7d">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://playland90.github.io/escapegamepage/play/news/guide/">
+<meta property="og:title" content="깐깐 신문사 선생님용 사용 설명서">
+<meta property="og:description" content="초등 5학년 국어 매체 단원 게임을 다섯 차시 수업에 쓰는 방법">
+<meta property="og:image" content="https://playland90.github.io/escapegamepage/play/news/share.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../playlandlogo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Gothic+A1:wght@500;700;800&family=Nanum+Myeongjo:wght@800&display=swap">
+<style>
+:root{--ink:#2c335f;--soft:#59618d;--news:#f7f3e8;--rule:#2c335f;--coral:#d24632;--yellow:#ffc942;--mint:#2b8f68;--blue:#3f68cf;--hd:"Jua","Apple SD Gothic Neo",sans-serif;--mast:"Black Han Sans","Apple SD Gothic Neo",sans-serif;--my:"Nanum Myeongjo",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--news);color:var(--ink);font:500 18px/1.7 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h4,h5,p,ol,ul,figure,dl,dd{margin:0;padding:0}ol,ul{list-style:none}img{display:block;max-width:100%;height:auto}a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin:0 auto}
+section{padding:72px 0}
+h4{font:400 2.35em/1.25 var(--hd)}h5{font:400 1.35em/1.35 var(--hd)}.lead{font-size:1.08em;margin-top:10px;max-width:44em}b{font-weight:800}
+.shot{border-radius:16px;border:5px solid #fff;box-shadow:0 12px 30px rgba(44,51,95,.24);width:100%}
+/* 신문 머리 */
+.mast{padding:34px 0 0;text-align:center}.mast h1{font:400 clamp(3.1rem,9.4vw,7rem)/1 var(--mast);letter-spacing:.03em}
+.dl{display:flex;justify-content:space-between;gap:14px;border-top:6px double var(--rule);border-bottom:2px solid var(--rule);margin-top:20px;padding:8px 4px;font-weight:800;font-size:.95em}
+.front{display:grid;grid-template-columns:1fr 268px;gap:34px;margin-top:28px}.front h2{font:800 clamp(1.75rem,4.2vw,3rem)/1.3 var(--my);margin-bottom:18px;text-align:left}
+.front figure img{width:100%}.front figcaption{font-size:.86em;color:var(--soft);margin-top:8px}.side{border-left:2px solid var(--rule);padding-left:28px;display:flex;flex-direction:column;gap:20px}
+.qr{text-align:center}.qr img{width:100%;max-width:216px;margin:0 auto 14px;background:#fff;padding:14px;border-radius:10px}.qr a{display:inline-block;font:400 1.15em var(--hd);background:var(--coral);color:#fff;text-decoration:none;border-radius:14px;padding:9px 20px;box-shadow:0 4px 0 #a5301f}
+.facts{border-top:2px solid var(--rule)}.facts div{border-bottom:1px solid #b9bdd2;padding:9px 0}.facts dt{font:400 1.25em/1.3 var(--hd)}.facts dd{font-size:.88em;line-height:1.5;color:var(--soft)}
+.story{columns:3;column-gap:34px;column-rule:1px solid #b9bdd2;margin-top:28px;padding-bottom:64px}.story p{break-inside:avoid;margin-bottom:12px}
+/* 한 제보 */
+.flow{background:#fff}.steps{display:grid;grid-template-columns:1fr 1fr;gap:44px 40px;margin-top:36px}.steps li{position:relative}.steps h5{display:flex;align-items:center;gap:10px;margin:18px 0 4px;font-size:1.55em}.steps h5 i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;font-size:.85em;flex:none}.steps .shot{border-color:#e7ebf6}
+/* 다섯 가지 확인 */
+.five{background:#323e7d;color:#fff}.five ul{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:34px}.five li{background:#fff;color:var(--ink);border-radius:20px;padding:18px 16px 20px;text-align:center}.five img{width:92px;margin:0 auto 6px}.five small{display:inline-block;background:var(--yellow);border-radius:20px;padding:1px 14px;font-weight:800;font-size:.86em}.five p{font-size:.94em;line-height:1.55;margin-top:9px}.five .lead,.five .note{color:#e3e7fb}.note{margin-top:22px}
+/* 준비 */
+.prep{display:grid;grid-template-columns:repeat(3,1fr);margin-top:34px;border-top:4px solid var(--rule)}.prep li{padding:20px 26px 6px 0}.prep li+li{border-left:1px solid #b9bdd2;padding-left:26px}.prep h5{color:var(--coral);margin-bottom:6px}
+.code{display:grid;grid-template-columns:1.15fr 1fr;gap:36px;align-items:center;margin-top:40px}.code ol{counter-reset:c;display:grid;gap:12px}.code ol li{counter-increment:c;padding-left:44px;position:relative}.code ol li:before{content:counter(c);position:absolute;left:0;top:1px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font:400 1em/30px var(--hd);text-align:center}
+/* 다섯 차시 */
+.weeks{background:#caa37c url(img/desk.webp) center top/1200px auto;}.weeks .hd{background:#fbfaf4;padding:22px 28px 24px;box-shadow:0 14px 30px rgba(70,40,15,.34);width:fit-content;max-width:100%}.iss{display:grid;gap:30px;margin-top:38px}.iss>li{background:#fbfaf4;box-shadow:0 14px 30px rgba(70,40,15,.34);padding:24px 28px 26px;display:grid;grid-template-columns:330px 1fr;gap:28px}.iss>li:nth-child(odd){transform:rotate(-.5deg)}.iss>li:nth-child(even){transform:rotate(.45deg)}
+.iss figure img{width:100%;border-radius:6px}.iss header{display:flex;align-items:baseline;gap:14px;border-bottom:5px double var(--rule);padding-bottom:7px;margin-bottom:12px;flex-wrap:wrap}.iss header b{font:400 1.7em/1 var(--mast);color:var(--coral)}.iss header h5{font:800 1.45em/1.3 var(--my)}.iss dl{display:grid;grid-template-columns:auto 1fr;gap:7px 18px}.iss dt{font:400 1.08em/1.6 var(--hd);color:var(--blue)}.tip{display:inline-block;background:#fff0c4;padding:0 8px;border-radius:6px}
+.ask{grid-column:1/-1;background:#e8f5ee;border-radius:14px;padding:10px 16px;margin-top:14px}.ask b{color:#1f7355;font-family:var(--hd);font-weight:400;font-size:1.1em;margin-right:8px}
+/* 짝 */
+.pair{background:#d9edfd}.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px}.duo>div{display:grid;grid-template-columns:130px 1fr;gap:14px;align-items:end}.bub{background:#fff;border-radius:22px 22px 22px 4px;padding:18px 22px;box-shadow:0 8px 20px rgba(44,80,130,.14)}.bub h5{margin-bottom:4px}
+/* 배움 확인 */
+.look{display:grid;grid-template-columns:1fr 1fr;gap:42px;margin-top:34px;align-items:start}.look ul{display:grid;gap:16px}.look li{border-top:2px solid var(--rule);padding-top:12px}
+.last{margin-top:52px}
+/* 밤 */
+.night{background:#1b2458;color:#eef0ff;background-image:radial-gradient(#fff3c4 1.6px,transparent 2px),radial-gradient(#fff3c4 1px,transparent 1.4px);background-size:170px 60px,230px 48px;background-repeat:repeat-x;background-position:20px 0,90px 14px}.night .shot{border-color:#ffe29a;box-shadow:0 0 44px rgba(255,214,120,.38)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:34px}.three h5{margin:16px 0 3px;color:#ffd977}
+/* 알아 두기 */
+.know{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin-top:30px}.know li{border-top:1px solid #b9bdd2;padding:16px 0 20px}.std{background:#fff;border-radius:18px;padding:22px 26px;margin-top:30px}.std p+p{margin-top:8px}
+footer{background:#323e7d;color:#fff;padding:36px 0}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer a{display:inline-block;padding:8px 0;margin-right:22px;font-weight:700}
+@media(max-width:860px){body{font-size:17px}section{padding:54px 0}h4{font-size:1.9em}.front,.steps,.code,.iss>li,.duo,.look,.three,.know{grid-template-columns:1fr}.side{border-left:0;border-top:2px solid var(--rule);padding:22px 0 0}.story{columns:1;padding-bottom:40px}.five ul{grid-template-columns:1fr 1fr}.five li:last-child{grid-column:1/-1}.prep{grid-template-columns:1fr}.prep li,.prep li+li{border-left:0;padding:16px 0;border-bottom:1px solid #b9bdd2}.iss>li{padding:18px;gap:14px}.dl{font-size:.8em}.weeks{background-size:900px auto}.duo>div{grid-template-columns:96px 1fr}.steps{gap:34px}.dl span:nth-child(2){display:none}}
+@media(max-width:480px){.iss dl{grid-template-columns:1fr;gap:0}.iss dd{margin-bottom:8px}}
+@media print{section,.iss>li,.steps li{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="w mast">
+  <h1>깐깐 신문</h1>
+  <p class="dl"><span>선생님판</span><span>초등 5학년 국어 · 매체 단원</span><span>다섯 차시</span></p>
+  <div class="front">
+    <div><h2>병아리 기자와 함께 “이 소식, 믿어도 될까?”를 묻는 다섯 시간</h2>
+      <figure><img src="img/hero.webp" width="1440" height="720" alt="깐깐 신문사 앞에 선 병아리 기자와 고슴도치 편집장, 오리 배달부"><figcaption>「깐깐 신문사」 선생님용 사용 설명서</figcaption></figure></div>
+    <div class="side">
+      <div class="qr"><img src="img/qr.svg" alt="게임으로 바로 가는 QR 코드"><a href="../">게임 열기</a></div>
+      <dl class="facts"><div><dt>한 차시에 한 호</dt><dd>신문 다섯 호를 만들면 끝나요</dd></div><div><dt>설치와 가입 없음</dt><dd>이름도 묻지 않아요</dd></div><div><dt>번호로 이어하기</dt><dd>다음 시간, 다른 기기에서도 이어져요</dd></div></dl>
+    </div>
+  </div>
+  <div class="story" style="text-align:left"><p>새벽골 신문사에 제보가 들어옵니다. 구겨진 종이, 전달된 쪽지, 조회수 높은 영상, 그럴듯한 포스터까지 모두 진짜 같습니다.</p><p>학생은 새내기 기자가 되어 누가, 언제, 왜, 무엇을 보고 한 말인지 확인하고 <b>싣는다, 고쳐 싣는다, 싣지 않는다</b> 가운데 하나를 고릅니다.</p><p>신문이 나가면 마을이 그 판단대로 움직입니다. 결과는 만화 두 칸으로 나오고, 반대로 했을 때의 모습도 볼 수 있습니다.</p></div>
+</header>
+
+<section class="flow"><div class="w">
+  <h4>제보 하나를 이렇게 풀어요</h4>
+  <ol class="steps">
+    <li><img class="shot" src="img/s1.webp" width="1180" height="820" loading="lazy" alt="구겨진 종이 제보와 믿음 다섯 단계를 고르는 화면"><h5><i>1</i>읽기</h5><p>제보를 읽고 얼마나 믿음이 가는지 먼저 고릅니다. 맞고 틀린 답은 없고, 나중에 생각이 어떻게 바뀌었는지 견주는 데 씁니다.</p></li>
+    <li><img class="shot" src="img/s2.webp" width="1180" height="820" loading="lazy" alt="말을 전해 준 이를 거꾸로 따라가는 조사 화면"><h5><i>2</i>조사</h5><p>확인은 세 번 하고, 마감을 늦추면 하나 더 할 수 있습니다. 구겨진 곳을 펴고, 잘린 사진을 넓히고, 말이 전해진 길을 되짚으며 쪽지를 모읍니다.</p></li>
+    <li><img class="shot" src="img/s3.webp" width="1180" height="820" loading="lazy" alt="모은 쪽지를 보고 도장을 고르는 화면"><h5><i>3</i>판단</h5><p>모은 쪽지를 보고 믿음을 다시 고른 뒤 도장을 찍습니다. 찍기 전에 짝에게 “나는 ○○ 때문에”라고 말하게 해 주세요.</p></li>
+    <li><img class="shot" src="img/s4.webp" width="1180" height="820" loading="lazy" alt="판단의 까닭이 되는 쪽지 두 장을 고르는 화면"><h5><i>4</i>까닭</h5><p>독자를 설득할 쪽지 두 장을 고릅니다. 판단이 맞아도 까닭이 어긋나면 편집장이 다시 묻습니다.</p></li>
+  </ol>
+</div></section>
+
+<section class="five"><div class="w">
+  <h4>기자가 쓰는 다섯 가지 확인</h4>
+  <p class="lead">칠판 한쪽에 다섯 물음을 적어 두면 게임이 끝난 뒤에도 뉴스나 영상을 볼 때 다시 쓸 수 있습니다.</p>
+  <ul>
+    <li><img src="img/ic_who.webp" alt=""><h5>누가</h5><small>출처</small><p>이 일을 잘 아는 이가 한 말일까?</p></li>
+    <li><img src="img/ic_when.webp" alt=""><h5>언제</h5><small>최신</small><p>지금도 맞는 이야기일까?</p></li>
+    <li><img src="img/ic_why.webp" alt=""><h5>왜</h5><small>목적</small><p>알리려고 만들었을까, 팔려고 만들었을까?</p></li>
+    <li><img src="img/ic_base.webp" alt=""><h5>무엇을 보고</h5><small>근거</small><p>그 근거가 맞을까?</p></li>
+    <li><img src="img/ic_pair.webp" alt=""><h5>견주기</h5><small>다른 자료</small><p>다른 자료도 같은 말을 할까?</p></li>
+  </ul>
+</div></section>
+
+<section><div class="w">
+  <h4>수업 전에 할 일</h4>
+  <ol class="prep">
+    <li><h5>QR 띄우기</h5><p>게임 모음 페이지의 「깐깐 신문사」 카드에서 [QR]을 눌러 TV에 띄웁니다. 위의 QR을 써도 됩니다.</p></li>
+    <li><h5>한 호 먼저 해 보기</h5><p>오늘 할 호를 미리 해 보면 학생들이 어디에서 갈릴지 보입니다.</p></li>
+    <li><h5>공책 준비</h5><p>기록은 쓰던 기기에만 남습니다. 차시 끝에 나오는 이어하기 번호를 공책에 적게 해 주세요.</p></li>
+  </ol>
+  <div class="code">
+    <img class="shot" src="img/teach.webp" width="1180" height="820" loading="lazy" alt="선생님용 수업 안내 화면">
+    <div><h5 style="font-size:1.6em;margin-bottom:14px">선생님용 화면 여는 법</h5>
+    <ol><li>[설정]에서 [선생님용]을 누릅니다.</li><li>선생님 번호는 <b>5호 「축제 특별호」의 날짜 네 자리</b>입니다. 월과 일을 붙여 넣으세요.</li><li>[모든 호 열기]를 켜면 순서와 상관없이 오늘 차시로 바로 들어갑니다. 이 설정은 켠 기기에만 적용됩니다.</li><li>[제보별 정답과 물어볼 말]에 열여섯 제보의 답과 까닭이 모여 있습니다.</li></ol></div>
+  </div>
+</div></section>
+
+<section class="weeks"><div class="w">
+  <div class="hd"><h4>다섯 차시, 신문 다섯 호</h4>
+  <p class="lead">1호부터 3호까지는 꼭 볼 제보가 셋이고 덤이 하나 있습니다. 덤은 건너뛰어도 신문이 나오니 시간에 맞춰 쓰세요.</p></div>
+  <ol class="iss">
+    <li><figure><img src="img/i1.webp" width="640" height="440" loading="lazy" alt="물을 받아 둔 여우와 토끼"></figure><div><header><b>1호</b><h5>비 갠 월요일</h5></header><dl><dt>제보</dt><dd>구겨진 종이, 이름 없는 쪽지, 도서관 소식 <span class="tip">덤: 방금 받은 사진</span></dd><dt>배우는 것</dt><dd>처음 말한 이가 누구인지, 언제 이야기인지 따집니다.</dd></dl><p class="ask"><b>물어볼 말</b>말이 전해지면서 어떤 낱말이 사라졌나요?</p></div></li>
+    <li><figure><img src="img/i2.webp" width="640" height="440" loading="lazy" alt="손님이 북적이는 장터"></figure><div><header><b>2호</b><h5>시끌벅적 화요일</h5></header><dl><dt>제보</dt><dd>번개 가루 체험기, 새 빵집 전단, 옆골 신문 기사 <span class="tip">덤: 거대 감자 사진</span></dd><dt>배우는 것</dt><dd>왜 만든 자료인지, 무엇을 보고 한 말인지 따져 부풀린 말을 가려냅니다.</dd></dl><p class="ask"><b>물어볼 말</b>전단에서 확인할 수 있는 말과 없는 말을 나눠 볼까요?</p></div></li>
+    <li><figure><img src="img/i3.webp" width="640" height="440" loading="lazy" alt="등불이 켜진 밤의 시냇가"></figure><div><header><b>3호</b><h5>소문난 수요일</h5></header><dl><dt>제보</dt><dd>초록 시냇물 영상, 토끼 남매의 편지, 한밤중 종소리 <span class="tip">덤: 뒤뚱의 산책 블로그</span></dd><dt>배우는 것</dt><dd>서로 다른 자료 둘을 견주어 봅니다.</dd></dl><p class="ask"><b>물어볼 말</b>소리를 들은 것과 까닭을 아는 것은 어떻게 다른가요?</p></div></li>
+    <li><figure><img src="img/i4.webp" width="640" height="440" loading="lazy" alt="비 오는 날 우산을 쓴 개구리"></figure><div><header><b>4호</b><h5>축제 전날</h5></header><dl><dt>제보</dt><dd>도서관의 새 알림, 비가 온대요, 마을 누리집 안내</dd><dt>배우는 것</dt><dd>맞던 소식도 사정이 바뀌면 새로 알려야 합니다. 마지막에 확인한 때를 봅니다.</dd></dl><p class="ask"><b>물어볼 말</b>구독자가 많으면 더 믿을 만할까요?</p></div></li>
+    <li><figure><img src="img/i5.webp" width="640" height="440" loading="lazy" alt="감자 축제 무대에서 북을 치는 오리"></figure><div><header><b>5호</b><h5>축제 특별호</h5></header><dl><dt>제보</dt><dd>깜짝 손님 포스터 하나와 의견 쓰기</dd><dt>배우는 것</dt><dd>여러 기준으로 따져 보고 까닭을 들어 내 의견을 글로 씁니다.</dd></dl><p class="ask"><b>물어볼 말</b>그림이 진짜 같을 때 무엇을 확인하면 좋을까요?</p></div></li>
+  </ol>
+</div></section>
+
+<section class="pair"><div class="w">
+  <h4>한 기기를 둘이 쓰면 더 좋아요</h4>
+  <p class="lead">역할을 나누면 혼자 누르고 넘어가는 일이 줄어듭니다. 제보가 바뀔 때마다 역할도 바꿔 주세요.</p>
+  <div class="duo"><div><img src="img/c_chick.webp" width="260" height="334" alt=""><div class="bub"><h5>기자</h5><p>화면을 누르고 제보를 소리 내어 읽습니다.</p></div></div><div><img src="img/c_owl.webp" width="260" height="334" alt=""><div class="bub"><h5>확인 담당</h5><p>무엇을 왜 확인할지 말합니다. 기자는 그 말을 듣고 누릅니다.</p></div></div></div>
+</div></section>
+
+<section><div class="w">
+  <h4>얼마나 배웠는지 살펴보기</h4>
+  <p class="lead">선생님 화면으로 결과가 모이지 않습니다. 학생 화면에서 바로 확인해 주세요.</p>
+  <div class="look"><img class="shot" src="img/log.webp" width="1180" height="820" loading="lazy" alt="호마다 나오는 취재 기록 화면">
+    <ul><li><h5>취재 기록</h5><p>차시 끝마다 처음 믿음, 조사 뒤 믿음, 처음 판단과 까닭이 한 장에 모입니다.</p></li><li><h5>눈여겨볼 학생</h5><p>제보마다 같은 도장만 고른 학생, 판단은 맞는데 까닭이 어긋난 학생을 먼저 살펴보세요.</p></li><li><h5>오늘의 한 줄</h5><p>“나는 이 소식을 믿었어요(믿지 않았어요). 왜냐하면…”을 발표나 공책 정리로 이어 가기 좋습니다.</p></li></ul></div>
+  <div class="look last"><ul><li><h5>5호의 의견 쓰기</h5><p>풀이를 보기 전에 의견을 먼저 쓰고, 풀이를 본 뒤 고칠 수 있습니다. 처음 글과 고친 글이 함께 남습니다.</p></li><li><h5>점수는 매기지 않아요</h5><p>쓴 글은 게임이 채점하지 않으니 선생님이 읽어 주세요.</p></li><li><h5>종이로 남기기</h5><p>[종이로 인쇄하기]를 누르면 의견과 다짐이 실린 특별호가 A4 한 쪽으로 나옵니다. 인쇄 창이 뜨지 않는 기기도 있습니다. 쓴 글은 이어하기 번호로 옮겨지지 않으니 그 시간에 인쇄하거나 화면을 찍어 두세요.</p></li></ul><img class="shot" src="img/last.webp" width="1180" height="820" loading="lazy" alt="의견이 실린 축제 특별호"></div>
+</div></section>
+
+<section class="night"><div class="w">
+  <h4>먼저 끝낸 학생에게</h4>
+  <div class="three">
+    <div><img class="shot" src="img/daily.webp" width="660" height="500" loading="lazy" alt="오늘의 제보함 화면"><h5>오늘의 제보함</h5><p>날마다 새 문제 다섯 장이 나옵니다. 반 전체가 같은 문제라 아침 활동으로 하고 답을 견주기 좋습니다.</p></div>
+    <div><img class="shot" src="img/night.webp" width="660" height="500" loading="lazy" alt="야간 당직 화면"><h5>야간 당직</h5><p>끝없이 나오는 소식 카드에서 흠을 찾습니다. 세 번 틀리면 끝나고, 갈수록 규칙이 늘어납니다.</p></div>
+    <div><img class="shot" src="img/album.webp" width="660" height="500" loading="lazy" alt="만화 칸을 모은 소동 사진첩"><h5>소동 사진첩</h5><p>제보를 마친 뒤 [반대로 했다면?]을 누르면 다른 결과의 만화가 모입니다. 모두 64칸입니다.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h4>미리 알아 두면 좋아요</h4>
+  <ul class="know">
+    <li><h5>여러 반이 함께 쓰는 기기</h5><p>번호를 적은 뒤 첫 화면의 [다른 기자가 하기]를 누르고 다음 반에 넘깁니다. 이 기기의 기록은 지워집니다.</p></li>
+    <li><h5>그림이 늦게 뜰 때</h5><p>처음 열면 그림이 차례로 나타납니다. 시작 전에 미리 열어 두면 편합니다. 느린 기기는 [설정]에서 [가볍게 하기]를 켜세요.</p></li>
+    <li><h5>글 읽기가 어려운 학생</h5><p>[설정]에서 [글자 크게]를 켜거나 위쪽 [읽기]를 누릅니다. 한국어 음성이 없는 기기에는 [읽기]가 나오지 않습니다.</p></li>
+    <li><h5>다음 활동으로</h5><p>모둠이 직접 뉴스를 만들고 서로 평가하는 활동의 앞 단계로 쓰기 좋습니다.</p></li>
+  </ul>
+  <div class="std"><h5>2022 개정 교육과정 성취기준</h5><p><b>[6국06-02]</b> 뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.</p><p><b>[6국02-03]</b> 글이나 자료를 읽고 내용의 타당성과 표현의 적절성을 평가한다.</p><p>그래프 눈금을 움직여 보는 놀이는 성취기준에 없는 보조 활동입니다.</p></div>
+</div></section>
+
+<footer><div class="w"><p>만든 사람 초등교사 놀이대장</p><p><a href="../">게임 열기</a><a href="../../../">다른 게임 보기</a><a href="teacher_guide.webp" download>설명서를 그림으로 받기</a></p></div></footer>
+</body>
+</html>
