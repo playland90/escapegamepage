@@ -77,6 +77,16 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ec%97%ad%ec%82%ac%ea%b2%8c%ec%9e%84-%ec%9e%84%ec%a7%84%ec%99%9c%eb%9e%80-%eb%84%a4-%ec%82%ac%eb%9e%8c%ec%9d%98-7%eb%85%84-%eb%88%84%ea%b5%ac%ec%9d%98-%eb%88%88%ec%9c%bc/'
   },
   {
+    id: 'light', kind: 'puzzle', label: '5학년 과학 빛', grades: [5], subject: 'science', status: 'open',
+    title: '깜깜섬의 빛길',
+    subtitle: '빛의 길을 이어 섬을 밝혀라!',
+    summary: '등대 불이 꺼져 깜깜해진 섬 열 곳을 빛으로 밝히는 과학 퍼즐 게임입니다. 거울과 물, 볼록 렌즈로 빛의 길을 만드는데, 빛이 갈 길을 먼저 예상해 보고 불을 켜서 확인한 뒤 직진, 반사, 굴절 이름표를 붙입니다. 네 단원을 두루 도는 방탈출 「시간 협곡 원정대」와 달리 빛의 성질 한 단원을 다섯 차시에 걸쳐 깊이 다룹니다. 날마다 새로 나오는 [오늘의 빛길]과 [끝없는 밤]으로 더 연습할 수 있습니다.',
+    units: ['5-1 빛의 성질'],
+    time: '5차시(나누어 하기)',
+    teacherTip: '열 곳이 다섯 차시로 나뉘어 있습니다. [설정]의 선생님용에서 모든 밤을 열면 수업 차시에 맞춰 바로 들어갈 수 있고, [함께 보기]를 켜면 3번째와 6번째 밤의 예상을 반 전체가 손을 들어 고를 수 있습니다. 기록은 사용한 기기에만 저장되니, 다른 기기에서 이어서 하려면 이어하기 번호를 공책에 적게 해 주세요. 가입이나 이름 입력은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/light/'
+  },
+  {
     id: 'wordtower', kind: 'defense', label: '3~6학년 영어 단어', grades: [3, 4, 5, 6], subject: 'english', status: 'open',
     title: '영단어 타워 디펜스',
     subtitle: '단어를 맞혀 성을 지켜라!',
