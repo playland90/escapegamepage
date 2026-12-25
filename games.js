@@ -273,7 +273,7 @@ window.ESCAPE_GAMES = [
     time: '5차시(나누어 하기)',
     teacherTip: '열 곳이 다섯 차시로 나뉘어 있습니다. [설정]의 선생님용에서 모든 밤을 열면 수업 차시에 맞춰 바로 들어갈 수 있고, [함께 보기]를 켜면 3번째와 6번째 밤의 예상을 반 전체가 손을 들어 고를 수 있습니다. 기록은 사용한 기기에만 저장되니, 다른 기기에서 이어서 하려면 이어하기 번호를 공책에 적게 해 주세요. 가입이나 이름 입력은 없습니다.',
     playUrl: 'https://playland90.github.io/escapegamepage/play/light/',
-    guideUrl: 'https://playland90.github.io/escapegamepage/play/light/teacher_guide.webp'
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/light/guide/'
   },
   {
     id: 'math61', grade: 6, semester: 1, status: 'open',
