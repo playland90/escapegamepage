@@ -8,11 +8,6 @@
     <priority>1.0</priority>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/mathrpg.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/geomgaek.png</image:loc></image:image>
-    <image:image><image:loc>https://playland90.github.io/escapegamepage/boss.png</image:loc></image:image>
-    <image:image><image:loc>https://playland90.github.io/escapegamepage/rescue.png</image:loc></image:image>
-    <image:image><image:loc>https://playland90.github.io/escapegamepage/imjin.png</image:loc></image:image>
-    <image:image><image:loc>https://playland90.github.io/escapegamepage/light.png</image:loc></image:image>
-    <image:image><image:loc>https://playland90.github.io/escapegamepage/wordtower.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math11.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math12.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math21.png</image:loc></image:image>
@@ -21,14 +16,19 @@
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math32.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/sci31.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/sci32.png</image:loc></image:image>
+    <image:image><image:loc>https://playland90.github.io/escapegamepage/wordtower.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math41.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math42.png</image:loc></image:image>
+    <image:image><image:loc>https://playland90.github.io/escapegamepage/boss.png</image:loc></image:image>
+    <image:image><image:loc>https://playland90.github.io/escapegamepage/rescue.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/sci41.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/sci42.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math51.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math52.png</image:loc></image:image>
+    <image:image><image:loc>https://playland90.github.io/escapegamepage/imjin.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/sci51.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/sci52.png</image:loc></image:image>
+    <image:image><image:loc>https://playland90.github.io/escapegamepage/light.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math61.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/math62.png</image:loc></image:image>
     <image:image><image:loc>https://playland90.github.io/escapegamepage/sci61.png</image:loc></image:image>
