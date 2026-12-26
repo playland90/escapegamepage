@@ -277,6 +277,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-5%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%bd%94%ec%8a%a4%eb%aa%a8-502-%ec%b9%a8%eb%ac%b5%ec%9d%98/'
   },
   {
+    id: 'jeopgi', kind: 'fold', label: '5~6학년 수학 합동과 대칭', grades: [5, 6], status: 'open',
+    title: '접으면 깨어난다',
+    subtitle: '반쪽만 남은 그림을 접고 돌려 깨우자!',
+    summary: '비에 젖어 반쪽만 남은 먹그림의 나머지를 대칭으로 그려 깨우는 게임입니다. 대응점을 찍고 종이를 접거나 180° 돌려 꼭 겹치면 나비와 용이 깨어나고, 어긋나면 그 자리가 붉게 남아 까닭을 알려 줍니다. 찢어진 조각을 포개며 합동을 배우고, 문살과 글자에서 생활 속 대칭도 찾습니다. 날마다 새 도형이 나오는 「오늘의 반쪽」은 우리 반이 모두 같은 문제를 풀고, 내가 그린 대칭 그림은 우리 반 두루마리에서 함께 움직입니다.',
+    units: ['합동', '선대칭도형', '점대칭도형', '5-2 합동과 대칭'],
+    time: '120분(3차시)',
+    teacherTip: '처음 화면의 [수업하기]에 40분씩 세 차시 순서가 들어 있고, 여기서 연 먹구름 걷기에는 시간 제한이 없습니다. [우리 반 두루마리]에서 [선생님으로 펴기]를 누르면 네 자리 번호가 나오고, 학생이 보낸 그림은 선생님이 보고 나서 띄울 수 있습니다. 자주 헷갈린 까닭은 [나의 기록]에서 살펴보세요. 가입이나 이름 입력은 없고, 기록은 사용한 기기에만 남습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/jeopgi/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/jeopgi/guide/'
+  },
+  {
     id: 'news', kind: 'news', label: '5학년 국어 매체', grades: [5], subject: 'korean', status: 'open',
     title: '깐깐 신문사',
     subtitle: '이 소식, 믿어도 될까?',
