@@ -159,6 +159,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-3%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ea%b3%bc%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ed%98%b8%ea%b8%b0%ec%8b%ac-%ed%83%90%ec%82%ac%eb%8c%80-%ea%ba%bc/'
   },
   {
+    id: 'chameleon', kind: 'color', label: '3~6학년 미술 색', grades: [3, 4, 5, 6], subject: 'art', status: 'open',
+    title: '숨어라, 카멜레온',
+    subtitle: '배경과 똑같은 색을 만들 수 있을까?',
+    summary: '물감을 방울방울 섞어 카멜레온 리온을 배경과 같은 색으로 칠하고 부엉이 관장님을 피해 숨는 색 게임입니다. 파랑과 노랑을 섞으면 초록이 되는 물감 섞기 방식이고, 들키는지는 두 색이 얼마나 다른지 계산해서 정합니다. 두 색 섞기에서 밝기와 맑기, 무늬, 눈에 띄는 색, 같은 색이 달라 보이는 눈속임까지 그림 일곱 점을 다닙니다. 리온을 숨기고 번호를 친구에게 주어 찾게 하는 대결도 있습니다.',
+    units: ['물감 섞기와 색상', '명도와 채도', '무늬와 색의 대비'],
+    time: '80분(2차시)',
+    teacherTip: '첫 자리는 큰 화면으로 함께 하며 “무엇을 몇 방울 넣을까?”를 먼저 말하게 해 보세요. 첫 화면의 [설정]에서 [모든 그림 열기]를 켜면 원하는 그림부터 할 수 있고, 색을 구별하기 어려운 학생에게는 [색을 말로 알려 주기]를 켜 주세요. 숨바꼭질 대결 번호를 칠판에 적으면 반 전체가 함께 찾을 수 있습니다. 기록은 사용한 기기에만 저장되고, 가입이나 이름 입력은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/chameleon/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/chameleon/guide/'
+  },
+  {
     id: 'wordtower', kind: 'defense', label: '3~6학년 영어 단어', grades: [3, 4, 5, 6], subject: 'english', status: 'open',
     title: '영단어 타워 디펜스',
     subtitle: '단어를 맞혀 성을 지켜라!',

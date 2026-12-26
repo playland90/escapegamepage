@@ -8,7 +8,7 @@
   const TEACHER_KEY = 'playland_escape_teacher_v1';
 
   /* 과목: subject가 없는 게임은 수학으로 봅니다. */
-  const SUBJECT_NAMES = { korean: '국어', math: '수학', social: '사회', science: '과학', practical: '실과', music: '음악', english: '영어' };
+  const SUBJECT_NAMES = { korean: '국어', math: '수학', social: '사회', science: '과학', practical: '실과', music: '음악', art: '미술', english: '영어' };
   const subjOf = g => (g && g.subject) || 'math';
   const subjName = g => SUBJECT_NAMES[subjOf(g)] || '수학';
 
