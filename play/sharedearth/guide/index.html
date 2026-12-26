@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쉐어드 어스 선생님용 사용 설명서</title>
+<meta name="description" content="초등 4~6학년 기후위기 카드 게임 「쉐어드 어스」를 수업에 쓰는 방법">
+<meta name="theme-color" content="#0d2a31">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://playland90.github.io/escapegamepage/play/sharedearth/guide/">
+<meta property="og:title" content="쉐어드 어스 선생님용 사용 설명서">
+<meta property="og:description" content="초등 4~6학년 기후위기 카드 게임을 수업에 쓰는 방법">
+<meta property="og:image" content="https://playland90.github.io/escapegamepage/play/sharedearth/share.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../playlandlogo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700;800&display=swap">
+<style>
+@font-face{font-family:CookieRun;src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/CookieRun-Regular.woff) format("woff");font-display:swap}
+:root{--ink:#0d2a31;--soft:#46626a;--bg:#eef4f1;--mist:#dbe9e4;--sea:#12424d;--brass:#e8ad42;--hot:#c9401f;--leaf:#2f7a3a;--hd:CookieRun,"Gothic A1",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.7 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;font-synthesis-weight:none}
+h1,h4,h5,p,ol,ul,dl,dd,figure{margin:0;padding:0}ol,ul{list-style:none}img{display:block;max-width:100%;height:auto}a{color:inherit}b{font-weight:800}
+.w{width:min(1140px,100% - 40px);margin:0 auto}section{padding:76px 0}h1,h4,h5{font-family:var(--hd);font-weight:400;text-wrap:balance}h1{font-size:clamp(3.6rem,9vw,6.6rem);line-height:1.02;color:#fff6dc}h4{font-size:2.4em;line-height:1.2}h5{font-size:1.42em;line-height:1.3}.lead{font-size:1.08em;margin-top:12px;max-width:42em}
+.sc{width:100%;border-radius:14px;box-shadow:0 10px 26px rgba(8,34,42,.28)}
+.top{background:var(--ink);color:#eaf4ef}.tt{display:grid;grid-template-columns:1fr 232px;gap:40px;align-items:center;padding:48px 0 34px}.k{font-weight:800;color:#f3c568;display:block;margin-bottom:12px}.qr{background:#fff;padding:20px;border-radius:14px}.qr img{width:100%}.btn{display:block;font:400 1.35em/1.2 var(--hd);background:var(--brass);color:#2c1c02;text-decoration:none;text-align:center;padding:14px 10px 12px;margin-top:16px;border-radius:9px}
+.hero{width:100%;max-height:640px;object-fit:cover}
+.facts{background:var(--sea);color:#fff}.facts ul{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:26px 0}.facts b{display:block;font:400 1.36em/1.3 var(--hd);color:#f8cf78}.facts span{font-size:.94em;line-height:1.5;display:block}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:38px}.how h5{margin:22px 0 6px}.half{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;margin-top:40px}.half.r{grid-template-columns:1fr 1.2fr}.stack{display:grid;gap:22px}
+.mist{background:var(--mist)}.real{display:grid;gap:0;margin-top:30px}.real li{display:grid;grid-template-columns:1fr 1.5fr;gap:34px;padding:20px 0;border-top:2px solid #b9d2ca}.real li:last-child{border-bottom:2px solid #b9d2ca}.real h5 em{font-style:normal;color:var(--hot)}.real h5 i{font-style:normal;color:var(--leaf)}
+.diff{background:var(--ink);color:#fff;border-radius:16px;padding:28px 32px;margin-top:34px}.diff h5{color:#f8cf78;margin-bottom:6px}
+.bs{display:grid;grid-template-columns:repeat(5,1fr);gap:34px 22px;margin-top:36px}.ba{display:grid;grid-template-columns:1fr 1fr;border-radius:11px;overflow:hidden;margin-bottom:12px}.ba img{width:100%;aspect-ratio:3/4;object-fit:cover}.bs h5{font-size:1.18em}.to{color:var(--leaf);font-weight:800;font-size:.9em;margin:2px 0 6px}.bs p{line-height:1.55;font-size:.97em}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:34px}.plan li{background:#fff;padding:24px 24px 26px;border-radius:14px;border-top:7px solid var(--brass)}.plan p{margin-top:8px}
+.day{background:var(--sea);color:#fff}.day h5{color:#f8cf78}
+.know ul{display:grid;grid-template-columns:1fr 1fr;gap:28px 50px;margin-top:32px}.know h5{color:#14606e}
+.std ul{margin-top:20px}.std li{padding:15px 0;border-bottom:2px solid #cfe0da}.std h5{margin-top:34px}.std a{color:#14606e}
+footer{background:var(--ink);color:#fff;padding:34px 0}footer .w{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}footer a{display:inline-block;padding:8px 0;margin-right:22px;font-weight:800}
+@media(max-width:860px){body{font-size:17px}section{padding:54px 0}h4{font-size:1.95em}.tt,.how,.half,.half.r,.plan,.know ul,.real li{grid-template-columns:1fr}.real li{gap:4px}.half,.half.r{gap:28px}.qr{max-width:232px}.facts ul,.bs{grid-template-columns:1fr 1fr}.hero{min-height:230px}.diff{padding:24px 22px}}
+@media print{.plan li,.bs li,.real li{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w tt"><div><span class="k">선생님용 사용 설명서</span><h1>쉐어드 어스</h1><p class="lead">카드를 이어 내어 오염원 보스를 물리치고, 지구 온도를 <b>2.0도 아래</b>로 지키는 카드 게임입니다. 이기면 망가졌던 곳이 되살아납니다.</p></div><div class="qr"><img src="img/qr.svg" width="192" height="192" alt="게임으로 바로 가는 QR 코드"><a class="btn" href="../">게임 열기</a></div></div>
+<img class="hero" src="img/hero.webp" width="1440" height="720" alt="초강력 태풍과 싸우는 화면. 왼쪽에 지구 온도, 아래에 손에 든 카드가 있다"></header>
+<div class="facts"><ul class="w"><li><b>4~6학년</b><span>과학 기후변화 단원, 도덕, 사회</span></li><li><b>40분부터</b><span>훈련 한 판과 첫 보스까지</span></li><li><b>아이디로 가입</b><span>다른 기기에서도 이어서 합니다</span></li><li><b>카드 60장, 문제 60개</b><span>카드마다 환경 지식과 문제가 있습니다</span></li></ul></div>
+
+<section><div class="w"><h4>한 판은 이렇게 해요</h4><p class="lead">보스의 체력을 0으로 만들면 이깁니다. 내 체력이 바닥나거나 지구 온도가 2.0도에 닿으면 집니다.</p>
+<ol class="how"><li><img class="sc" src="img/plan.webp" width="1100" height="740" loading="lazy" alt="보스 이름 아래에 다음 행동이 표시된 화면"><h5>보스의 다음 행동 보기</h5><p>보스가 무엇을 할지 늘 먼저 보여 줍니다. 공격이 크면 방패를, 힘을 모으면 다음 턴을 준비합니다.</p></li><li><img class="sc" src="img/card.webp" width="1100" height="740" loading="lazy" alt="카드를 고르자 보스 체력과 온도가 얼마나 바뀌는지 나온 화면"><h5>카드를 골라 내기</h5><p>한 번 누르면 결과를 미리 보여 주고, [쓰기]를 누르면 냅니다. 왼쪽 위는 드는 파워, 오른쪽 위는 온도 변화입니다.</p></li><li><img class="sc" src="img/chain.webp" width="1100" height="740" loading="lazy" alt="시민 카드를 세 장 이어 내어 여론의 힘이 나온 화면"><h5>같은 갈래로 이어 내기</h5><p>해양, 대기, 생물, 시민, 기술 가운데 같은 갈래를 이어 내면 점점 세집니다. 세 장째와 네 장째에는 특별한 효과가 나옵니다.</p></li></ol></div></section>
+
+<section class="mist"><div class="w"><h4>게임 규칙과 진짜 지구</h4><p class="lead">규칙 하나하나가 이야깃거리입니다. 싸움이 끝난 뒤 “왜 이런 규칙일까?”를 물어보세요.</p>
+<ul class="real"><li><h5><em>위기 카드</em>는 세지만 온도를 올려요</h5><p>오염이 저지른 일을 세상에 알려 보스에게 되돌려 준다는 뜻입니다. 오염을 일으키면 이긴다는 뜻으로 받아들이지 않도록 한 번 짚어 주세요.</p></li>
+<li><h5><i>실천 카드와 자연 카드</i>는 지구를 식혀요</h5><p>텀블러 쓰기처럼 혼자 하는 일은 효과가 작고, 파리기후변화협약처럼 함께 정한 일은 효과가 큽니다. 둘이 어떻게 이어지는지 이야기해 볼 만합니다.</p></li>
+<li><h5>1.0도, 1.5도를 넘으면 보스가 세져요</h5><p>실제로도 기온이 오를수록 폭염과 폭우 같은 재난이 심해집니다. 1.5도와 2도는 파리협정에 나오는 숫자입니다.</p></li>
+<li><h5>가만히 있어도 턴마다 0.1도 올라요</h5><p>아무것도 하지 않으면 나빠진다는 것을 몸으로 느끼게 하는 규칙입니다.</p></li></ul>
+<div class="diff"><h5>꼭 알려 주세요: 진짜 지구는 다릅니다</h5><p>게임에서는 카드 몇 장으로 온도가 금방 내려가지만, 실제 지구는 온실가스를 줄여도 기온이 쉽게 내려가지 않습니다. 그래서 오르기 전에 막는 일이 중요합니다. 0.1도 같은 숫자와 피해량도 놀이를 위해 정한 값입니다.</p></div></div></section>
+
+<section><div class="w"><h4>보스 열과 물어볼 말</h4><p class="lead">왼쪽이 싸우는 곳, 오른쪽이 이긴 뒤 되살아난 모습입니다. 되찾은 풍경은 [도감과 문제]에서 다시 볼 수 있어요.</p><ol class="bs"><li><div class="ba"><img src="img/b0.webp" width="300" height="240" loading="lazy" alt="쓰레기 더미왕"><img src="img/h0.webp" width="300" height="240" loading="lazy" alt="쓰레기가 사라진 길"></div><h5>쓰레기 더미왕</h5><p class="to">이기면 쓰레기가 사라진 길</p><p>길가 쓰레기는 어디에서 왔을까요? 버리는 사람만의 문제일까요?</p></li><li><div class="ba"><img src="img/b1.webp" width="300" height="240" loading="lazy" alt="택배 상자 골렘"><img src="img/h1.webp" width="300" height="240" loading="lazy" alt="물건이 돌고 도는 시장"></div><h5>택배 상자 골렘</h5><p class="to">이기면 물건이 돌고 도는 시장</p><p>최근에 받은 물건 가운데 포장이 지나쳤던 것은 무엇인가요?</p></li><li><div class="ba"><img src="img/b2.webp" width="300" height="240" loading="lazy" alt="매연 대마왕"><img src="img/h2.webp" width="300" height="240" loading="lazy" alt="공기가 맑아진 거리"></div><h5>매연 대마왕</h5><p class="to">이기면 공기가 맑아진 거리</p><p>학교에 오는 여러 방법을 공기가 덜 나빠지는 차례로 놓아 볼까요?</p></li><li><div class="ba"><img src="img/b3.webp" width="300" height="240" loading="lazy" alt="폐수 공장장"><img src="img/h3.webp" width="300" height="240" loading="lazy" alt="냇물이 살아난 밭"></div><h5>폐수 공장장</h5><p class="to">이기면 냇물이 살아난 밭</p><p>몰래 흘린 폐수는 결국 누구에게 돌아올까요?</p></li><li><div class="ba"><img src="img/b4.webp" width="300" height="240" loading="lazy" alt="플라스틱 섬"><img src="img/h4.webp" width="300" height="240" loading="lazy" alt="산호가 돌아온 바다"></div><h5>플라스틱 섬</h5><p class="to">이기면 산호가 돌아온 바다</p><p>우리 손을 떠난 플라스틱은 어떻게 바다까지 갔을까요?</p></li><li><div class="ba"><img src="img/b5.webp" width="300" height="240" loading="lazy" alt="석탄 굴뚝 대장"><img src="img/h5.webp" width="300" height="240" loading="lazy" alt="바람으로 불 밝힌 바다"></div><h5>석탄 굴뚝 대장</h5><p class="to">이기면 바람으로 불 밝힌 바다</p><p>전기를 아끼는 일과 전기를 다르게 만드는 일은 어떻게 다를까요?</p></li><li><div class="ba"><img src="img/b6.webp" width="300" height="240" loading="lazy" alt="심해 채굴선"><img src="img/h6.webp" width="300" height="240" loading="lazy" alt="다시 고요해진 바다 밑"></div><h5>심해 채굴선</h5><p class="to">이기면 다시 고요해진 바다 밑</p><p>전기차 배터리에 쓰는 금속을 바다 밑에서 캐도 될까요?</p></li><li><div class="ba"><img src="img/b7.webp" width="300" height="240" loading="lazy" alt="숲을 삼킨 불"><img src="img/h7.webp" width="300" height="240" loading="lazy" alt="비를 맞고 돋은 숲"></div><h5>숲을 삼킨 불</h5><p class="to">이기면 비를 맞고 돋은 숲</p><p>날이 덥고 건조해지면 산불은 왜 더 커질까요?</p></li><li><div class="ba"><img src="img/b8.webp" width="300" height="240" loading="lazy" alt="초강력 태풍"><img src="img/h8.webp" width="300" height="240" loading="lazy" alt="태풍을 견딘 갯벌"></div><h5>초강력 태풍</h5><p class="to">이기면 태풍을 견딘 갯벌</p><p>갯벌과 숲은 우리를 어떻게 지켜 줄까요?</p></li><li><div class="ba"><img src="img/b9.webp" width="300" height="240" loading="lazy" alt="여섯 번째 대멸종"><img src="img/h9.webp" width="300" height="240" loading="lazy" alt="되살아난 지구"></div><h5>여섯 번째 대멸종</h5><p class="to">이기면 되살아난 지구</p><p>한 종류의 생물이 사라지면 그다음에는 무슨 일이 생길까요?</p></li></ol></div></section>
+
+<section class="mist"><div class="w"><h4>처음이거나 어려워하는 학생</h4><div class="half"><img class="sc" src="img/advice.webp" width="1100" height="740" loading="lazy" alt="길잡이가 낼 카드의 순서를 번호로 알려 주는 화면"><div class="stack"><div><h5>훈련부터</h5><p>처음 가입하면 길잡이 꿈틀 박사가 훈련을 권합니다. 안내대로 카드 네 장을 내 보면 규칙을 다 배웁니다. [놀이 방법]에서 다시 할 수 있어요.</p></div><div><h5>막히면 [도와줘]</h5><p>지금 손에 든 카드를 계산해서 힌트를 줍니다. [더 알려 주세요]를 누르면 낼 순서까지 보여 줍니다. 바로 답을 보기 전에 힌트만으로 먼저 생각해 보게 해 주세요.</p></div><div><h5>자꾸 지는 학생</h5><p>[덱 꾸리기]의 [추천 덱]을 누르면 가진 카드로 균형 잡힌 덱을 짜 줍니다. 방패 카드가 세 장은 들어 있는지 살펴보세요.</p></div></div></div>
+<div class="half r"><div class="stack"><div><h5>졌을 때가 배울 때</h5><p>싸움이 끝나면 보스 체력, 내 체력, 온도가 턴마다 어떻게 바뀌었는지 그래프로 나옵니다. “온도가 가장 많이 오른 턴에 무엇을 냈나요?” 하고 물어보세요.</p></div><div><h5>시나리오 12개</h5><p>운 없이 순서만으로 푸는 문제입니다. 되돌리기가 있어서 짝과 의논하며 풀기 좋습니다.</p></div></div><img class="sc" src="img/win.webp" width="1100" height="740" loading="lazy" alt="되살아난 산호 바다 옆에 별과 턴마다의 그래프가 나온 결과 화면"></div></div></section>
+
+<section><div class="w"><h4>수업은 이렇게 나눠 보세요</h4><p class="lead">순서의 예입니다. 우리 반 상황에 맞게 바꿔 주세요.</p><ol class="plan"><li><h5>첫 시간</h5><p>큰 화면으로 훈련을 함께 해 봅니다. 턴을 마치기 전에 “보스가 다음에 무엇을 할까?”를 손가락으로 가리키게 합니다.</p><p>각자 가입하고 1구역에 도전합니다.</p></li><li><h5>둘째 시간</h5><p>보스 하나를 정해 모두 함께 도전하고, 위의 물어볼 말로 이야기합니다.</p><p>카드 가운데 우리가 정말 할 수 있는 일을 골라 우리 반 약속으로 적습니다.</p></li><li><h5>틈틈이</h5><p>아침 시간에 [오늘의 문제] 다섯 개를 풉니다. 문제에는 카드의 환경 지식이 설명으로 나옵니다.</p><p>틀린 문제가 나중에 다시 나옵니다.</p></li></ol>
+<div class="half"><img class="sc" src="img/quiz.webp" width="1100" height="740" loading="lazy" alt="블루카본 문제를 맞히고 설명을 읽는 화면"><div class="stack"><div><h5>싸우면서 푸는 문제</h5><p>싸움 중에 [환경 찬스]를 누르면 문제가 나오고, 맞히면 파워와 카드를 얻습니다. 한 판에 두 번까지입니다.</p></div><div><h5>카드 한 장 조사하기</h5><p>마음에 드는 카드를 골라 [알아 두기]를 읽고, 더 찾아본 것을 한 문장으로 보태어 발표하게 해 보세요.</p></div></div></div></div></section>
+
+<section class="day"><div class="w"><h4>모두 같은 조건, 오늘의 위기</h4><div class="half r"><div class="stack"><div><h5>공평하게 겨루기</h5><p>날마다 모두가 같은 보스를, 같은 덱으로, 같은 처음 순서로 만납니다. 가진 카드가 적은 학생도 똑같은 조건입니다. 하루 세 번 도전하고 가장 높은 점수가 남습니다.</p></div><div><h5>작전 나누기</h5><p>한 번 도전한 뒤 모둠끼리 “나는 첫 턴에 무엇을 냈는지” 견주고 다시 도전하게 해 보세요. 같은 카드로도 결과가 달라집니다.</p></div><div><h5>순위보다 합계</h5><p>순위표 위에 그날 함께한 모든 요원의 점수 합계가 나옵니다. 우리 반이 아닌 사람도 함께 들어 있습니다.</p></div></div><img class="sc" src="img/day.webp" width="1100" height="740" loading="lazy" alt="오늘의 위기 화면. 보스와 오늘의 순위, 오늘의 덱이 보인다"></div></div></section>
+
+<section class="know"><div class="w"><h4>미리 알아 두면 좋아요</h4><ul>
+<li><h5>가입할 때</h5><p>요원 이름은 순위표에 보이니 진짜 이름 대신 별명을 쓰게 해 주세요. <b>평소에 쓰는 비밀번호는 쓰지 않도록</b> 꼭 안내해 주세요. 기록은 만든 사람의 구글 시트에 저장됩니다.</p></li>
+<li><h5>카드 뽑기</h5><p>돈을 쓰는 일은 없습니다. 코인은 싸움과 문제로만 모읍니다. [확률 보기]에 나올 확률이 모두 적혀 있어서, 가능성을 배울 때 이야깃거리로 쓸 수도 있습니다.</p></li>
+<li><h5>느린 기기라면</h5><p>기기에 맞춰 화면 효과를 스스로 줄입니다. 그래도 끊기면 설정의 [화면 효과]를 [보통]이나 [낮음]으로 바꾸세요.</p></li>
+<li><h5>빛에 예민한 학생</h5><p>설정의 [번쩍임과 흔들림]을 [줄임]으로 바꾸면 번쩍이는 효과가 많이 약해집니다.</p></li>
+<li><h5>휴대전화</h5><p>싸움은 세로 화면에서 합니다. 태블릿과 컴퓨터는 가로로 넓게 쓰는 편이 좋습니다.</p></li>
+<li><h5>학습 기록 보기</h5><p>학생 화면의 [도감과 문제]에서 맞힌 문제를, 집 화면의 [되살린 지구]에서 전체 진행을 볼 수 있습니다. 선생님용 학급 화면은 따로 없습니다.</p></li></ul></div></section>
+
+<section class="std mist"><div class="w"><h4>교육과정과 출처</h4><ul><li><b>[4과16-01]</b> 기후변화 현상의 예와 사람의 활동이 관련되어 있음을 이야기합니다. 보스 열과 이어집니다.</li><li><b>[4과16-02]</b> 기후변화가 생활과 환경에 주는 영향을 설명합니다. 온도 규칙과 되살린 풍경이 실마리가 됩니다.</li><li><b>[4과16-03]</b> 기후변화에 대응하는 방법을 조사하고 실천합니다. 실천 카드와 우리 반 약속 활동이 여기에 맞습니다.</li><li><b>[6도04-01]</b> 지구의 환경 위기를 이해하고 일상에서 실천하려고 노력합니다.</li><li><b>[6사12-02]</b> 지구촌의 문제를 파악하고 지속가능한 미래를 위한 해결 방안을 찾습니다.</li><li><b>[6과08-02]</b> 재생에너지의 종류와 에너지를 오래 쓰는 방법에 관심을 갖습니다. 기술 카드와 이어집니다.</li></ul><p style="margin-top:14px">성취기준은 뜻만 줄여 적었습니다.</p>
+<h5>참고한 자료</h5><p><a href="https://www.goe.go.kr/resource/goe/na/bbs_2675/2025/07/f4c15fac-ae7b-46aa-8e16-b8d86b710d44.pdf">경기도교육청 2025학년도 초등학교 3~4학년 2학기 수업-평가 계획 예시 자료</a><br><a href="https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202411110130211774.pdf">경기도교육청 깊이있는 수업 프레임워크 부록(5~6학년군)</a></p></div></section>
+
+<footer><div class="w"><p>만든 사람 초등교사 놀이대장</p><p><a href="../">게임 열기</a><a href="../../../">다른 게임 보기</a><a href="teacher_guide.webp" download>설명서를 그림으로 받기</a></p></div></footer>
+</body>
+</html>

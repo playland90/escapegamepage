@@ -190,6 +190,18 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ec%98%81%ec%96%b4-%eb%8b%a8%ec%96%b4%ea%b2%8c%ec%9e%84-%ec%98%81%eb%8b%a8%ec%96%b4-%ed%83%80%ec%9b%8c-%eb%94%94%ed%8e%9c%ec%8a%a4-%eb%8b%a8%ec%96%b4%eb%a5%bc-%eb%a7%9e/'
   },
   {
+    id: 'sharedearth', kind: 'card', label: '4~6학년 환경 카드 게임', grades: [4, 5, 6], subject: 'science', status: 'open',
+    title: '쉐어드 어스',
+    subtitle: '카드 한 장이 지구의 온도를 바꾼다!',
+    summary: '환경 카드로 덱을 꾸려 오염원 보스 열을 물리치고, 지구 온도를 2.0도 아래로 지키는 기후위기 카드 게임입니다. 위기 카드는 세지만 온도를 올리고, 실천 카드와 자연 카드는 지구를 식힙니다. 같은 갈래를 이어 낼수록 강해지고, 이기면 망가진 곳이 되살아납니다. 카드 60장마다 환경 지식과 문제가 있고, 순서를 추리하는 시나리오 12개와 날마다 모두가 같은 조건으로 겨루는 [오늘의 위기]가 있습니다.',
+    units: ['4-2 기후변화와 우리 생활', '환경 오염과 실천', '재생에너지', '생물다양성'],
+    time: '40분(1차시)부터',
+    access: '별명·아이디 가입',
+    teacherTip: '첫 시간에는 큰 화면으로 훈련을 함께 해 보고 각자 1구역에 도전하게 하세요. 턴을 마치기 전에 “보스가 다음에 무엇을 할까?”를 묻는 것이 요령입니다. 막히는 학생은 [도와줘]를 누르면 손에 든 카드를 보고 알려 줍니다. 이름은 별명으로, 비밀번호는 평소에 쓰지 않는 것으로 정하게 해 주세요.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/sharedearth/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/sharedearth/guide/'
+  },
+  {
     id: 'tactics', kind: 'pe', label: '5~6학년 체육 작전', grades: [5, 6], subject: 'pe', status: 'open',
     title: '빈 곳으로 뛰어!',
     subtitle: '지금 말고, 곧 비게 될 곳은 어디일까?',
