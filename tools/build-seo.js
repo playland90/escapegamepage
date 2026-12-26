@@ -29,10 +29,12 @@ const ESCAPES = GAMES.filter(g => !g.kind), OTHERS = GAMES.filter(g => g.kind); 
 const name = g => `${g.title}${g.subtitle ? ' – ' + g.subtitle : ''}`;
 
 /* 1) 게임 목록 HTML */
+// 마지막 게임 이름의 받침에 맞춰 이/가를 고른다. 괄호 설명이 붙으면 그 끝 글자를 본다
+const josa = l => { const g = l[l.length - 1]; if (!g) return '가'; const c = (g.access || g.title).replace(/[^가-힣]+$/, '').slice(-1).charCodeAt(0) - 0xAC00; return c % 28 ? '이' : '가'; };
 const list = [
   '      <h2>초등 학습 게임 전체 목록</h2>',
   `      <p>${esc(CFG.creator || '초등교사 놀이대장')}이 만든 2022 개정 교육과정 초등 학습 게임 ${GAMES.length}개입니다. 모두 설치 없이 태블릿, 크롬북, PC에서 바로 실행할 수 있습니다.</p>`,
-  `      <p>방탈출 게임 ${ESCAPES.length}개${OTHERS.length ? ', ' + OTHERS.map(g => `${esc(label(g))} 게임 「${esc(g.title)}」${g.access ? `(${esc(g.access)})` : ''}`).join(', ') : ''}이 있습니다.</p>`,
+  `      <p>방탈출 게임 ${ESCAPES.length}개${OTHERS.length ? ', ' + OTHERS.map(g => `${esc(label(g))} 게임 「${esc(g.title)}」${g.access ? `(${esc(g.access)})` : ''}`).join(', ') : ''}${josa(OTHERS)} 있습니다.</p>`,
   `      <p>짧은 주소: ${SHORT}</p>`,
   '      <ul>',
   ...GAMES.map(g => [
