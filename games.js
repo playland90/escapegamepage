@@ -18,7 +18,7 @@ window.SITE_CONFIG = {
      access   : 접속할 때 필요한 것
      guideUrl : 선생님용 사용방법 그림 주소
      guideLabel : 설명서 버튼에 쓸 이름 (비우면 '선생님용 사용방법') */
-/* 카드는 아래 적힌 순서대로 나옵니다. 시작 학년 순서로 놓고, 같은 학년 안에서는 수학, 국어, 사회, 과학, 영어 순서입니다. */
+/* 카드는 아래 적힌 순서대로 나옵니다. 시작 학년 순서로 놓고, 같은 학년 안에서는 수학, 국어, 사회, 과학, 실과, 음악, 영어 순서입니다. */
 window.ESCAPE_GAMES = [
   {
     id: 'mathrpg', kind: 'rpg', label: '1~6학년 수학 RPG', grades: [1, 2, 3, 4, 5, 6], status: 'open',
@@ -322,6 +322,17 @@ window.ESCAPE_GAMES = [
     teacherTip: '2일째에서 잠시 멈추고 “뭉치는 왜 틀렸을까?”를 먼저 이야기한 뒤 카드를 바꾸게 해 보세요. 첫 화면의 [선생님용]에서 [모든 날 열기]를 누르면 원하는 날부터 할 수 있습니다. 기록은 사용한 기기에만 저장되니, 다른 기기에서 이어서 하려면 [이어 하기]의 네 자리 번호를 적게 해 주세요. 바깥 AI 서비스를 쓰지 않고, 가입이나 이름 입력도 없습니다.',
     playUrl: 'https://playland90.github.io/escapegamepage/play/robot/',
     guideUrl: 'https://playland90.github.io/escapegamepage/play/robot/guide/'
+  },
+  {
+    id: 'baton', kind: 'baton', label: '5~6학년 음악 지휘', grades: [5, 6], subject: 'music', status: 'open',
+    title: '지휘봉을 주웠다',
+    subtitle: '내 손짓대로 악단이 연주한다!',
+    summary: '손을 휘두르면 동물 악단이 실제 악기 소리로 따라 연주하는 지휘 게임입니다. 크게 그으면 세게, 자주 그으면 빠르게, 멈추면 숨을 참고 기다립니다. 「놀람」에서 조는 손님을 깨우고, 「산속 마왕의 궁전에서」를 점점 빠르게 몰아가고, 강강술래와 아리랑은 장구 장단으로 이끕니다. 다르게 연주하는 악기를 귀로 찾아 고치고, 악보의 음을 옮겨 내 가락을 만들고, 모둠마다 악기를 맡아 합주할 수도 있습니다.',
+    units: ['셈여림', '빠르기', '음색', '가락과 악보', '장단'],
+    time: '40분',
+    teacherTip: '처음 화면의 [수업하기]에 함께 듣기부터 확인 문제까지 40분 순서가 들어 있습니다. 이어폰이 모자라면 같은 곳에서 [짝과 한 대]를, 기기가 한 대면 [큰 화면 하나]를 골라 주세요. 무선 이어폰은 소리가 늦게 들리니 줄 이어폰이나 기기 소리가 좋습니다. 합주는 수업에 쓸 기기 몇 대로 미리 맞춰 보세요. 가입이나 이름 입력은 없고, 기록은 사용한 기기에만 남습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/baton/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/baton/guide/'
   },
   {
     id: 'math61', grade: 6, semester: 1, status: 'open',
