@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>엉뚱 로봇 뭉치 선생님용 사용 설명서</title>
+<meta name="description" content="초등 5~6학년 실과 인공지능 게임 「엉뚱 로봇 뭉치」를 수업에 쓰는 방법">
+<meta name="theme-color" content="#bfe4f2">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://playland90.github.io/escapegamepage/play/robot/guide/">
+<meta property="og:title" content="엉뚱 로봇 뭉치 선생님용 사용 설명서">
+<meta property="og:description" content="초등 5~6학년 실과 인공지능 게임을 수업에 쓰는 방법">
+<meta property="og:image" content="https://playland90.github.io/escapegamepage/play/robot/share.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../playlandlogo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gothic+A1:wght@500;700;800&display=swap">
+<style>
+:root{--ink:#2c3947;--soft:#55636f;--paper:#fffaf0;--cat:#d9473d;--catb:#ffe0d6;--dog:#2368a8;--dogb:#d8eafa;--sun:#ffd04d;--green:#3f7f34;--hd:"Jua","Apple SD Gothic Neo",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:500 18px/1.7 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h4,h5,p,ol,ul,dl,dd,figure{margin:0;padding:0}ol,ul{list-style:none}img{display:block;max-width:100%;height:auto}a{color:inherit}b{font-weight:800}
+.w{width:min(1140px,100% - 40px);margin:0 auto}section{padding:74px 0}
+h1{font:400 clamp(3rem,8vw,5.6rem)/1.1 var(--hd)}h4{font:400 2.4em/1.25 var(--hd)}h5{font:400 1.4em/1.3 var(--hd)}.lead{font-size:1.1em;margin-top:12px;max-width:42em}
+.shot{border-radius:22px;border:7px solid #fff;box-shadow:0 14px 34px rgba(44,57,71,.2);width:100%}
+.top{background:linear-gradient(#bfe4f2,#b6ee97)}.top .w{padding:44px 0 0}.tt{display:grid;grid-template-columns:1fr 236px;gap:40px;align-items:center;padding-bottom:34px}.tt .k{font:400 1.2em/1 var(--hd);background:var(--ink);color:#fff;border-radius:99px;padding:11px 22px 9px;display:inline-block;margin-bottom:16px}
+.tt p.lead{max-width:31em}.qr{background:#fff;border-radius:26px;padding:22px 22px 20px;text-align:center}.qr img{width:100%}.btn{display:inline-block;font:400 1.2em/1 var(--hd);background:var(--sun);text-decoration:none;border-radius:16px;padding:13px 24px 11px;box-shadow:0 5px 0 #d99a12;margin-top:18px}
+.hero{display:block;width:100%;height:auto;max-height:600px;object-fit:cover}
+.facts{background:var(--ink);color:#fff}.facts ul{display:grid;grid-template-columns:repeat(4,1fr)}.facts li{padding:20px 22px}.facts li+li{border-left:1px solid #55636f}.facts b{display:block;font:400 1.3em/1.4 var(--hd);color:var(--sun)}.facts span{font-size:.92em;line-height:1.5;display:block}
+.how{display:grid;grid-template-columns:1.25fr 1fr;gap:46px;align-items:center;margin-top:34px}.how ol{counter-reset:h;display:grid;gap:18px}.how li{counter-increment:h;position:relative;padding-left:58px}.how li:before{content:counter(h);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:14px;background:var(--sun);font:400 1.3em/42px var(--hd);text-align:center}
+.days{background:#dff1f7}.days ol{display:grid;gap:34px;margin-top:38px}.days ol>li{background:#fff;border-radius:34px;padding:22px;display:grid;grid-template-columns:1.12fr 1fr;gap:34px;align-items:center;box-shadow:0 10px 28px rgba(44,80,110,.12)}.days li:nth-child(even) figure{order:2}.days figure img{border-radius:20px;width:100%}.tx{padding:6px 14px 6px 6px}.tx header{display:flex;align-items:center;gap:16px;margin-bottom:10px}.tx header img{height:104px;width:auto}.tx header b{font:400 1.05em/1 var(--hd);background:var(--ink);color:#fff;border-radius:99px;padding:7px 15px 5px;display:inline-block;margin-bottom:6px}.tx h5{font-size:1.85em}.learn{background:#fff3cf;border-radius:14px;padding:9px 16px;margin:12px 0;font-weight:700}.tx dl{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:.96em;line-height:1.6}.tx dt{font:400 1.1em/1.5 var(--hd);color:var(--cat);white-space:nowrap}.tx dt:nth-of-type(2){color:var(--dog)}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}.plan li{border-radius:28px;padding:24px 26px}.plan li:nth-child(1){background:var(--catb)}.plan li:nth-child(2){background:var(--dogb)}.plan li:nth-child(3){background:#e0f2d4}.plan h5{margin-bottom:8px}.plan p+p{margin-top:8px}
+.mine{background:#fff}.ex{display:grid;grid-template-columns:1fr 1.2fr;gap:46px;align-items:center;margin-top:34px}.ex ol{display:grid;gap:16px}.ex li{border-left:6px solid var(--sun);padding-left:18px}
+.check{display:grid;grid-template-columns:1.2fr 1fr;gap:46px;align-items:center;margin-top:34px}.check ul{display:grid;gap:18px}
+.know{background:#eaf6e2}.know ul{display:grid;grid-template-columns:1fr 1fr;gap:26px 46px;margin-top:30px}.know h5{color:var(--green)}
+.std li{padding:18px 0;border-bottom:2px solid #eadfc6}.std ul{margin-top:20px}.std b{color:var(--dog)}.src{font-size:.94em;line-height:1.65}
+.src h5{margin:44px 0 6px}.src li{padding:7px 0;border:0}.src a{color:var(--dog)}
+footer{background:var(--ink);color:#fff;padding:36px 0}footer .w{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}footer a{display:inline-block;padding:8px 0;margin-right:22px;font-weight:700}
+@media(max-width:860px){body{font-size:17px}section{padding:54px 0}h4{font-size:1.95em}.tt,.how,.ex,.check,.plan,.know ul,.days ol>li{grid-template-columns:1fr}.days li:nth-child(even) figure{order:0}.days ol>li{padding:14px 14px 20px;gap:14px;border-radius:26px}.qr{max-width:236px;justify-self:start}.facts ul{grid-template-columns:1fr 1fr;padding:8px 0}.facts li{padding:14px 12px}.facts li+li{border:0}.hero{min-height:250px}.how,.ex,.check{gap:26px}}
+@media(max-width:480px){.tx dl{grid-template-columns:1fr;gap:0}.tx dd{margin-bottom:8px}}
+@media print{.days ol>li,.plan li{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w tt"><div><span class="k">선생님용 사용 설명서</span><h1>엉뚱 로봇 뭉치</h1><p class="lead">뭉치는 <b>보여 준 카드로만</b> 세상을 배우는 로봇입니다. 학생은 뭉치의 선생님이 되어 엿새 동안 가르치고, 뭉치가 틀릴 때마다 까닭을 찾아 고칩니다.</p></div><div class="qr"><img src="img/qr.svg" width="192" height="192" alt="게임으로 바로 가는 QR 코드"><a class="btn" href="../">게임 열기</a></div></div>
+<img class="hero" src="img/hero.webp" width="1440" height="660" alt="마을 문 앞에 선 로봇 뭉치와 강아지, 고양이, 토끼, 여우, 까치"></header>
+<div class="facts"><ul class="w"><li><b>5~6학년 실과</b><span>인공지능 단원</span></li><li><b>두 시간 안팎</b><span>하루 일이 하나씩 끊어집니다</span></li><li><b>가입 없음</b><span>이름도 묻지 않습니다</span></li><li><b>바깥 AI를 쓰지 않음</b><span>뭉치는 게임 안에서 스스로 배웁니다</span></li></ul></div>
+
+<section><div class="w"><h4>뭉치는 이렇게 생각해요</h4><p class="lead">정해 둔 대본이 아닙니다. 학생이 넣은 카드에 따라 뭉치의 대답이 정말로 달라집니다.</p>
+<div class="how"><img class="shot" src="img/d2why.webp" width="1100" height="740" alt="까만 고양이를 보고 뭉치가 떠올린 강아지 카드 세 장"><ol><li><h5>견주기</h5><p>손님을 배운 카드와 하나씩 견줍니다. 털빛, 귀 모양, 주둥이, 몸집을 봅니다. 4일째에는 사진 배경도 함께 봅니다.</p></li><li><h5>세 장 떠올리기</h5><p>가장 닮은 카드 세 장을 고릅니다. 카드가 여섯 장보다 적은 1일째에는 한 장만 고릅니다.</p></li><li><h5>이름표 따르기</h5><p>세 장 가운데 더 많은 이름표를 말합니다. 그래서 까만 고양이를 배운 적이 없으면 까만 강아지 카드를 떠올리고 “강아지!”라고 합니다.</p></li></ol></div></div></section>
+
+<section class="days"><div class="w"><h4>엿새 동안 하는 일</h4><p class="lead">날마다 노는 방법이 다르고, 앞날에서 배운 것이 다음 날의 말썽으로 이어집니다.</p><ol><li><figure><img src="img/d1.webp" width="1100" height="740" loading="lazy" alt="1일째 첫 카드 화면"></figure><div class="tx"><header><img src="img/m1.webp" alt="" loading="lazy"><div><b>1일째</b><h5>첫 카드</h5></div></header><p>사진에 고양이, 강아지 이름표를 붙입니다. 붙일 때마다 연습 손님을 본 뭉치의 대답이 바로 바뀝니다.</p><p class="learn">AI는 사람이 이름표를 붙인 자료로 배웁니다.</p><dl><dt>막힐 때</dt><dd>먼저 고양이 사진만 세 장 보여 주게 하세요. 뭉치가 모두 고양이라고 하는 까닭이 드러납니다.</dd><dt>물어볼 말</dt><dd>이름표를 거꾸로 붙이면 뭉치가 알아챌 수 있을까요?</dd></dl></div></li><li><figure><img src="img/d2.webp" width="1100" height="740" loading="lazy" alt="2일째 까만 고양이 화면"></figure><div class="tx"><header><img src="img/m2.webp" alt="" loading="lazy"><div><b>2일째</b><h5>까만 고양이</h5></div></header><p>틀린 손님을 눌러 까닭을 듣고, 새 사진 네 장으로 카드를 바꿉니다.</p><p class="learn">자료가 한쪽으로 치우치면 판단도 치우칩니다.</p><dl><dt>막힐 때</dt><dd>카드 아래 털빛 막대에서 눈금이 비어 있는 쪽을 찾게 하세요. 고양이와 강아지를 모두 채워야 합니다.</dd><dt>물어볼 말</dt><dd>뭉치가 까만 고양이를 틀린 것은 누구의 책임일까요?</dd></dl></div></li><li><figure><img src="img/d3.webp" width="1100" height="740" loading="lazy" alt="3일째 뒤바뀐 이름표 화면"></figure><div class="tx"><header><img src="img/m3.webp" alt="" loading="lazy"><div><b>3일째</b><h5>뒤바뀐 이름표</h5></div></header><p>까치가 바꿔 놓은 이름표 세 장을 찾습니다. 봉투를 열어 볼 수 있는 돋보기는 네 개뿐입니다.</p><p class="learn">틀린 답이 어떤 자료에서 나왔는지 거슬러 가서 고칩니다.</p><dl><dt>막힐 때</dt><dd>여덟 손님을 먼저 모두 눌러 보게 하세요. 틀린 손님이 떠올린 봉투에서, 맞힌 손님도 떠올린 봉투를 빼면 남는 것이 범인입니다.</dd><dt>물어볼 말</dt><dd>자료가 만 장이라면 틀린 이름표를 어떻게 찾을까요?</dd></dl></div></li><li><figure><img src="img/d4.webp" width="1100" height="740" loading="lazy" alt="4일째 풀밭의 비밀 화면"></figure><div class="tx"><header><img src="img/m4.webp" alt="" loading="lazy"><div><b>4일째</b><h5>풀밭의 비밀</h5></div></header><p>배경, 털빛, 목줄을 바꾸며 실험하고, 사진기로 새 사진을 찍어 가르칩니다.</p><p class="learn">AI는 동물이 아니라 배경 같은 엉뚱한 단서를 배우기도 합니다.</p><dl><dt>막힐 때</dt><dd>한 번에 하나만 바꾸는 까닭을 물어보세요. 과학 시간의 “다르게 할 조건”과 이어집니다.</dd><dt>물어볼 말</dt><dd>답을 맞힌 AI도 까닭을 확인해야 하는 이유는 무엇일까요?</dd></dl></div></li><li><figure><img src="img/d5.webp" width="1100" height="740" loading="lazy" alt="5일째 처음 보는 손님 화면"></figure><div class="tx"><header><img src="img/m5.webp" alt="" loading="lazy"><div><b>5일째</b><h5>처음 보는 손님</h5></div></header><p>닮은 정도가 몇 점보다 낮을 때 종을 울릴지 정합니다. 선생님은 네 번까지만 갈 수 있습니다.</p><p class="learn">잘 모를 때는 사람에게 묻게 만들어야 합니다.</p><dl><dt>막힐 때</dt><dd>점수를 너무 높이면 아는 손님에게도 울리고, 너무 낮추면 토끼를 놓칩니다. 두 쪽을 모두 해 보게 하세요.</dd><dt>물어볼 말</dt><dd>종을 자주 울리는 것과 틀리는 것 가운데 무엇이 더 걱정되나요?</dd></dl></div></li><li><figure><img src="img/d6.webp" width="1100" height="740" loading="lazy" alt="6일째 마을 회의 화면"></figure><div class="tx"><header><img src="img/m6.webp" alt="" loading="lazy"><div><b>6일째</b><h5>마을 회의</h5></div></header><p>마을 일 여덟 가지를 뭉치 혼자, 사람 확인, 사람 직접으로 나눕니다. 사람의 시간은 여섯 시간입니다.</p><p class="learn">사람이 다치거나 억울해질 수 있는 일은 사람이 확인하고 책임집니다.</p><dl><dt>막힐 때</dt><dd>하루를 보내 말썽이 생긴 뒤 고치는 것도 배움입니다. 모둠에서 먼저 의논하고 누르게 하세요.</dd><dt>물어볼 말</dt><dd>우리 반에서 AI에게 맡겨도 되는 일과 안 되는 일은 무엇일까요?</dd></dl></div></li></ol></div></section>
+
+<section><div class="w"><h4>수업은 이렇게 나눠 보세요</h4><p class="lead">시간은 어림입니다. 먼저 하루 치를 해 보고 우리 반에 맞춰 줄이거나 늘려 주세요.</p><ol class="plan"><li><h5>첫째 시간, 1~3일째</h5><p>1일째는 TV로 함께 하고 2일째부터 각자 합니다.</p><p>2일째에서 멈추고 “뭉치는 왜 틀렸을까?”를 먼저 말로 나눈 뒤 카드를 바꾸게 하세요.</p></li><li><h5>둘째 시간, 4~6일째</h5><p>4일째는 짝과 함께 한 명이 바꾸고 한 명이 대답을 예상합니다.</p><p>6일째는 모둠에서 의논해 정합니다. 까닭이 갈리는 일을 골라 전체가 이야기하면 좋습니다.</p></li><li><h5>남는 시간, 내 뭉치</h5><p>먼저 끝낸 학생은 내 뭉치를 만들고 친구와 번호를 바꿉니다.</p><p>2일째를 마치면 첫 화면에서 열립니다.</p></li></ol></div></section>
+
+<section class="mine"><div class="w"><h4>내 뭉치를 만들어 바꾸기</h4><div class="ex"><ol><li><h5>여섯 장으로 가르치기</h5><p>사진 스물네 장에서 여섯 장만 골라 이름표를 붙입니다. 적은 자료를 얼마나 골고루 고르는지가 드러납니다.</p></li><li><h5>설명서 읽기</h5><p>처음 보는 손님 24명으로 시험을 보고, 어떤 손님에게 약한지 설명서로 보여 줍니다.</p></li><li><h5>번호로 바꾸기</h5><p>일곱 자리 번호를 친구에게 알려 줍니다. 친구 뭉치를 불러 세 번 안에 속여 보고, 어떤 카드를 더하면 좋을지 말해 줍니다.</p></li></ol><img class="shot" src="img/mine.webp" width="1100" height="740" loading="lazy" alt="맞힌 수와 번호, 손님별 결과가 나온 내 뭉치 설명서"></div></div></section>
+
+<section><div class="w"><h4>얼마나 배웠는지 살펴보기</h4><div class="check"><img class="shot" src="img/note.webp" width="1100" height="740" loading="lazy" alt="엿새 동안 배운 문장이 모인 배움 수첩"><ul><li><h5>배움 수첩</h5><p>하루를 마칠 때마다 빈칸을 채운 문장이 쌓입니다. 학생 화면에서 바로 확인하세요. 선생님 화면으로 결과가 모이지는 않습니다.</p></li><li><h5>별 세 개</h5><p>별 하나는 그날 일을 마치면 받습니다. 나머지는 한 번에 까닭을 찾거나 도구를 아껴 쓰면 받습니다. 같은 날을 다시 해서 채울 수 있습니다.</p></li><li><h5>말로 확인하기</h5><p>“뭉치가 틀린 까닭은 ○○ 카드가 ○○했기 때문이에요”를 짝에게 말하게 하면 이해한 정도가 잘 보입니다.</p></li></ul></div></div></section>
+
+<section class="know"><div class="w"><h4>미리 알아 두면 좋아요</h4><ul>
+<li><h5>모든 날 열기</h5><p>첫 화면의 [선생님용]에서 [모든 날 열기]를 누르면 순서와 상관없이 들어갑니다. 누른 기기에만 적용됩니다.</p></li>
+<li><h5>다음 시간에 이어서 하기</h5><p>기록은 쓰던 기기에 남습니다. 기기가 바뀐다면 [이어 하기]의 네 자리 번호를 공책에 적게 하세요. 번호에는 날마다 받은 별만 담기고, 내 뭉치는 따로 일곱 자리 번호를 적어 두어야 합니다.</p></li>
+<li><h5>여러 반이 함께 쓰는 기기</h5><p>[선생님용]의 [기록 지우기]를 두 번 누르고 다음 반에 넘깁니다.</p></li>
+<li><h5>휴대폰과 태블릿</h5><p>세로와 가로 모두 됩니다. 6일째처럼 긴 화면은 밀어 올려서 봅니다. 여럿이 볼 때는 태블릿이나 컴퓨터가 편합니다.</p></li>
+<li><h5>실제 AI와 다른 점</h5><p>뭉치는 닮은 카드 세 장을 따르는 작은 프로그램입니다. 실제 AI는 훨씬 많은 자료를 쓰고 훨씬 복잡합니다. 다만 자료가 치우치거나 틀리면 답도 흔들린다는 점은 같습니다.</p></li>
+<li><h5>뭉치를 사람처럼 말할 때</h5><p>학생이 “뭉치가 까만색을 싫어해요”라고 하면, 뭉치는 닮은 정도만 잰다는 것을 다시 짚어 주세요.</p></li></ul></div></section>
+
+<section class="std"><div class="w"><h4>교육과정과 출처</h4><ul><li><b>[6실05-04]</b> 디지털 데이터와 아날로그 데이터의 차이를 알고 인공지능에 쓸 수 있는 데이터를 찾아보는 성취기준입니다. 1~4일째와 이어집니다. 두 데이터의 차이는 게임에서 다루지 않으니 따로 짚어 주세요.</li><li><b>[6실05-05]</b> 인공지능이 만들어지는 과정을 체험하고 사회에 주는 영향을 살펴보는 성취기준입니다. 엿새 전체, 특히 5~6일째와 이어집니다.</li></ul>
+<div class="src"><p style="margin-top:14px">성취기준은 뜻만 줄여 적었습니다. 단원과 학기는 교과서마다 다릅니다.</p><h5>게임 속 ‘진짜 세상에서도’의 출처</h5><ul>
+<li>2일째, 피부색에 따라 달랐던 얼굴 분석의 정확도: <a href="https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212">MIT News (2018)</a></li>
+<li>3일째, 널리 쓰이는 시험용 자료 열 가지의 이름표 오류: <a href="https://arxiv.org/abs/2103.14749">Northcutt 외 (2021)</a></li>
+<li>4일째, 눈을 보고 늑대라고 답한 실험용 AI: <a href="https://arxiv.org/abs/1602.04938">Ribeiro 외 (2016)</a></li>
+<li>6일째, 대한민국 인공지능 윤리원칙: <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=285685">과학기술정보통신부 발표 (2026)</a></li></ul></div></div></section>
+
+<footer><div class="w"><p>만든 사람 초등교사 놀이대장</p><p><a href="../">게임 열기</a><a href="../../../">다른 게임 보기</a><a href="teacher_guide.webp" download>설명서를 그림으로 받기</a></p></div></footer>
+</body>
+</html>

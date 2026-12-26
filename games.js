@@ -301,6 +301,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/light/guide/'
   },
   {
+    id: 'robot', kind: 'lab', label: '5~6학년 실과 인공지능', grades: [5, 6], subject: 'practical', status: 'open',
+    title: '엉뚱 로봇 뭉치',
+    subtitle: '뭉치는 왜 까만 고양이를 틀렸을까?',
+    summary: '보여 준 카드로만 배우는 로봇 뭉치의 선생님이 되어 엿새 동안 가르치는 인공지능 게임입니다. 사진에 이름표를 붙이고, 치우친 카드를 바꾸고, 뒤바뀐 이름표를 추리로 찾고, 배경에 속는 까닭을 실험으로 알아냅니다. 뭉치가 모를 때 울릴 종을 맞추고, 어떤 일을 뭉치에게 맡길지도 정합니다. 끝나면 내 뭉치를 만들어 친구와 번호로 바꾸고 서로의 약한 곳을 찾아봅니다.',
+    units: ['인공지능과 데이터', '인공지능이 만들어지는 과정', '인공지능과 우리 사회'],
+    time: '80분(2차시)',
+    teacherTip: '2일째에서 잠시 멈추고 “뭉치는 왜 틀렸을까?”를 먼저 이야기한 뒤 카드를 바꾸게 해 보세요. 첫 화면의 [선생님용]에서 [모든 날 열기]를 누르면 원하는 날부터 할 수 있습니다. 기록은 사용한 기기에만 저장되니, 다른 기기에서 이어서 하려면 [이어 하기]의 네 자리 번호를 적게 해 주세요. 바깥 AI 서비스를 쓰지 않고, 가입이나 이름 입력도 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/robot/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/robot/guide/'
+  },
+  {
     id: 'math61', grade: 6, semester: 1, status: 'open',
     title: '아카이브 601: 마지막 기록',
     subtitle: '사라진 관장과 진범을 밝혀라',

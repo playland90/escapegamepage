@@ -13,7 +13,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://playland90.github.io/escapegamepage/';
 const SHORT = '초등학습게임.enn.kr'; // 이 페이지로 연결되는 단축 주소
-const SUBJ = { korean: '국어', math: '수학', social: '사회', science: '과학', english: '영어' };
+const SUBJ = { korean: '국어', math: '수학', social: '사회', science: '과학', practical: '실과', english: '영어' };
 
 global.window = {};
 require(path.join(ROOT, 'games.js'));
