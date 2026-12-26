@@ -35,6 +35,18 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/mathrpg/guide/'
   },
   {
+    id: 'tteok', kind: 'puzzle', label: '1~6학년 수학 퍼즐', grades: [1, 2, 3, 4, 5, 6], status: 'open',
+    title: '달토끼 떡방아',
+    subtitle: '떡을 이어 보름달을 띄워라!',
+    summary: '수가 적힌 말랑한 떡을 손가락으로 이어 목표 수를 만들면, 토끼가 떡을 찧고 달이 차오르는 수학 퍼즐입니다. 학년마다 놀이가 두 가지씩 있어 10 만들기, 곱셈구구, 세 자리 수의 덧셈, 분수, 소수, 백분율까지 다룹니다. 밤이 지날 때마다 규칙을 바꾸는 요술 떡을 골라 판마다 다르게 즐길 수 있습니다. 하루 한 번 하는 오늘의 달, 찾은 조합을 모으는 조합 책, 떡 도감과 토끼 마을 꾸미기도 있습니다.',
+    units: ['9까지 모으기', '10 만들기', '두 자리 수의 덧셈', '곱셈구구', '세 자리 수의 덧셈', '곱셈', '분모가 같은 분수의 덧셈', '소수의 덧셈', '분모가 다른 분수의 덧셈', '약분과 통분', '비율과 백분율'],
+    time: '5분부터',
+    access: '별명·숫자 가입',
+    teacherTip: '시간 제한이 없어 계산이 느린 학생도 천천히 할 수 있습니다. 한 판이 끝나면 나오는 다시 볼 계산을 공책에 풀어 보게 해 주세요. 같은 목표 수를 서로 다르게 만드는 방법을 모둠별로 찾아 견주어 보는 활동으로도 좋습니다. 로그인 없이도 할 수 있고, 별명에는 실명을 쓰지 않도록 안내해 주세요.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/tteok/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/tteok/guide/'
+  },
+  {
     id: 'geomgaek', kind: 'action', label: '1~6학년 맞춤법', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', status: 'open',
     title: '띄어쓰기 검객',
     subtitle: '붙어 있는 문장을 베어라!',
