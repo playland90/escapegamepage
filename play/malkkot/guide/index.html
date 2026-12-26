@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>말꽃의 나라 놀이 설명서</title>
+<meta name="description" content="낱말로 자라는 모험 게임 「말꽃의 나라」를 처음 하는 친구를 위한 설명서. 시작하기, 직업, 던전, 장비, 공부 방법">
+<meta name="theme-color" content="#141a4a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://playland90.github.io/escapegamepage/play/malkkot/guide/">
+<meta property="og:title" content="말꽃의 나라 놀이 설명서">
+<meta property="og:description" content="시작하기부터 직업, 던전, 장비까지 그림으로 알아봐요">
+<meta property="og:image" content="https://playland90.github.io/escapegamepage/play/malkkot/share.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../playlandlogo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Song+Myung&family=Gowun+Dodum&display=swap">
+<style>
+:root{--ink:#2c2048;--soft:#6a5c84;--paper:#fbf3e2;--night:#1c1650;--red:#b0304e;--gold:#e3ab4c;--jade:#1f7a70;--line:#dcc9a4;--hd:"Song Myung","Apple SD Gothic Neo",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.7 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h4,h5,p,ol,ul,dl,dd,figure{margin:0;padding:0}ol,ul{list-style:none}img{display:block;max-width:100%;height:auto}a{color:inherit}b{font-weight:700;color:var(--red)}
+.w{width:min(1120px,100% - 40px);margin:0 auto}section{padding:84px 0}
+h4{font:400 2.5em/1.25 var(--hd)}h5{font:400 1.5em/1.35 var(--hd)}.lead{font-size:1.08em;margin-top:10px;max-width:40em}
+.px{image-rendering:pixelated}.ph{border-radius:22px;border:7px solid #2a1f52;box-shadow:0 14px 34px #2c204838;width:100%;max-width:310px;margin:0 auto}
+/* 첫머리 */
+.top{position:relative;height:min(860px,100vh);min-height:600px;overflow:hidden;background:#141a4a;color:#fff6dc}.top>.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.top .br,.top .bl{position:absolute;top:-10px}.top .br{right:-8px;width:max(41vh,30vw)}.top .bl{left:-8px;width:max(31vh,22vw)}
+.top h1{position:relative;padding-top:3vh}.top h1 picture img{margin:0 auto;width:min(60vw,720px)}.top h1 span{display:block;width:fit-content;margin:4px auto 0;padding:7px 40px 9px;font:400 clamp(1.3rem,3vh,1.75rem)/1.2 var(--hd);background:linear-gradient(90deg,#3a144800,#3a1448e6 18%,#3a1448e6 82%,#3a144800)}
+.go{display:inline-block;font:400 1.35em/1.2 var(--hd);color:#fff8e6;text-decoration:none;padding:15px 36px 17px;border-radius:14px;background:linear-gradient(#e8586a,#b02a4c 55%,#8c1c40);border:2px solid #ffd88a;box-shadow:0 8px 22px #06041c80}.go:focus-visible,footer a:focus-visible{outline:3px solid #ffd88a;outline-offset:3px}.top .go{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);white-space:nowrap}
+.hello{display:grid;grid-template-columns:1fr 210px;gap:48px;align-items:center;padding:56px 0 0}.hello p{font-size:1.18em}.hello p+p{margin-top:12px}.qr{text-align:center;font-size:.85em;line-height:1.45;color:var(--soft)}.qr img{width:170px;margin:0 auto 10px}
+/* 들어가기 */
+.enter{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}.enter h5{margin:20px 0 4px}.enter h5 i{font-style:normal;color:var(--red);margin-right:8px}
+.memo{margin-top:40px;border-left:8px solid var(--gold);padding:4px 0 4px 22px;font-size:1.05em}
+/* 화면 보기 */
+.look{background:#e9e1f3}.scr{display:grid;grid-template-columns:1fr 390px 1fr;gap:34px;align-items:center;margin-top:36px}.scr .ph{max-width:none}.pin{position:relative}.pin i{position:absolute;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:var(--red);border:3px solid #fff;color:#fff;font:400 18px/30px var(--hd);text-align:center;box-shadow:0 3px 8px #0006}
+.scr ol{display:grid;gap:24px}.scr li{display:grid;grid-template-columns:38px 1fr;gap:12px}.scr li>i{width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;font:400 18px/36px var(--hd);text-align:center}.scr h5{font-size:1.28em}.scr p{font-size:.95em;line-height:1.6}
+.keys{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;font-size:.95em}.keys h5{font-size:1.2em;margin-right:6px}kbd{display:inline-block;min-width:34px;text-align:center;font:inherit;background:#fff;border:1px solid #b5a6cc;border-bottom-width:4px;border-radius:7px;padding:1px 9px;margin-right:7px}
+/* 첫 모험 */
+.road{background:#cfe0a8 linear-gradient(#cfe0a8,#e8d9a6);}.road ol{display:grid;grid-template-columns:repeat(5,1fr);gap:46px 0;margin-top:44px;counter-reset:r}.road li{counter-increment:r;position:relative;text-align:center;padding:0 14px}.road li:before{content:"";position:absolute;left:0;right:0;top:92px;height:22px;background:#c49a63;border-block:3px solid #a77d48}.road li:nth-child(1):before,.road li:nth-child(6):before{left:50%;border-radius:12px 0 0 12px}.road li:nth-child(5):before,.road li:nth-child(10):before{right:50%;border-radius:0 12px 12px 0}
+.road figure{position:relative;height:112px;display:grid;place-items:end center}.road figure img{max-height:104px;width:auto}.road h5{font-size:1.22em;margin-top:14px}.road h5:before{content:counter(r) ". ";color:var(--red)}.road p{font-size:.88em;line-height:1.5}
+.road .memo{border-color:#a77d48}
+/* 직업 */
+.jobs{background:var(--night) linear-gradient(#1c1650,#4a2f7c);color:#f3ecff}.jobs b{color:#ffd88a}.jobs ul.j{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:20px}.jobs .j>li>img{height:300px;width:auto;margin:0 auto;object-fit:contain}.jobs .j h5{font-size:1.75em;border-top:2px solid var(--c);padding-top:12px;margin-top:4px;color:#fff}.jobs .j p{min-height:3.4em;line-height:1.6}.jobs dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin-top:12px;font-size:.93em}.jobs dt{color:var(--c)}
+.jobs .memo{border-color:#ffd88a}
+/* 던전 */
+.dg{display:grid;gap:56px;margin-top:44px}.dg li{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center}.dg li:nth-child(even){grid-template-columns:1fr 1.25fr}.dg li:nth-child(even) figure{order:2}.dg figure img{border-radius:18px;width:100%;box-shadow:0 14px 34px #2c204838}.dg h5{font-size:2em}.dg small{display:inline-block;font-size:.85em;color:#fff;background:var(--jade);border-radius:6px;padding:1px 12px;margin-bottom:8px}.get{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.get img{width:44px;height:44px;object-fit:contain}
+/* 장비 */
+.forge{background:#f0d9b4}.fg{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center;margin-top:40px}.fg+.fg{grid-template-columns:1fr 300px;margin-top:64px}.fg li{padding:13px 0;border-bottom:1px solid #c9a877}.fg h5{margin-bottom:6px}
+.sets{width:100%;border-collapse:collapse;margin-top:56px;background:#fffaf0;border-radius:16px;overflow:hidden}.sets th{font:400 1.15em/1.3 var(--hd);text-align:left;background:#5a3420;color:#fff2d8;padding:12px 16px}.sets td{padding:12px 16px;border-top:1px solid #e6cfa4;font-size:.95em;line-height:1.55}.sets td:first-child{font:400 1.3em/1.2 var(--hd);white-space:nowrap}.sets td img{width:44px;height:44px;display:inline-block;vertical-align:middle;margin-right:8px}
+/* 지도 */
+.map{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center;margin-top:36px}.map>img{border-radius:18px;border:7px solid #5a3420;width:100%}.lv li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}.lv span{color:var(--jade)}.lv h5{font-size:1.22em}
+/* 승급 */
+.up{background:var(--red);color:#fff4e6}.up b{color:#ffe08c}.up ol{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px}.up li{padding:0 30px}.up li+li{border-left:2px solid #ffffff40}.up li:first-child{padding-left:0}.up h5{font-size:1.7em;margin-bottom:6px}.up .big{font:400 3.6em/1 var(--hd);color:#ffe08c;display:block;margin-bottom:10px}
+/* 공부 */
+.stu{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}.stu h5{margin:20px 0 4px}
+.again{margin-top:56px;background:#dff0ea;border-radius:20px;padding:28px 32px}.again ol{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px}.again li{border-top:6px solid var(--jade);padding-top:12px;font:400 1.6em/1.2 var(--hd);position:relative}.again li small{display:block;font:400 .56em/1.5 "Gowun Dodum",sans-serif;color:#41655f}
+/* 날마다 */
+.daily{background:#e9e1f3}.dy{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px;align-items:start}.dy h5{margin:20px 0 4px}.dy .bd{height:534px;display:grid;place-items:center;background:#cfe0a8;border-radius:22px;border:7px solid #2a1f52;max-width:310px;margin:0 auto;width:100%}.dy .bd img{width:210px}
+/* 도움말 */
+.help{columns:2;column-gap:52px;margin-top:32px}.help li{break-inside:avoid;padding:16px 0 18px;border-top:1px solid var(--line)}.help h5{font-size:1.28em}
+.end{position:relative;background:#141a4a;color:#fff6dc;text-align:center;padding:72px 0 60px}.end h4{margin-bottom:26px}footer p{margin-top:34px;font-size:.92em;color:#c9c0ea}footer p a{display:inline-block;padding:10px 0;margin:0 12px}
+@media(max-width:900px){body{font-size:17.5px}section{padding:60px 0}h4{font-size:2em}.top{height:min(780px,92vh)}.top h1 picture img{width:min(78vw,40vh)}.hello,.enter,.scr,.fg,.fg+.fg,.map,.stu,.dy,.dg li,.dg li:nth-child(even){grid-template-columns:1fr}.hello{gap:28px;padding-top:44px}.dg li:nth-child(even) figure{order:0}.dg li{gap:20px}.scr>div:nth-child(1){order:2}.scr>div:nth-child(2){order:1}.scr>div:nth-child(3){order:3}.scr .pin{max-width:360px;margin:0 auto}.scr ol{gap:18px}.road ol{grid-template-columns:1fr;gap:0}.road li{display:grid;grid-template-columns:104px 1fr;column-gap:18px;text-align:left;padding:12px 0;align-items:center}.road li:before,.road li:nth-child(1):before,.road li:nth-child(6):before,.road li:nth-child(5):before,.road li:nth-child(10):before{left:41px;right:auto;top:0;bottom:0;height:auto;width:22px;border:0;border-inline:3px solid #a77d48;border-radius:0}.road figure{grid-row:span 2;height:96px;place-items:center}.road figure img{max-height:84px;max-width:100px}.road h5{margin:0;align-self:end}.road p{align-self:start}.jobs ul.j{grid-template-columns:1fr 1fr;gap:34px 20px}.jobs .j>li>img{height:220px}.jobs dl{grid-template-columns:1fr;gap:0}.jobs dd{margin-bottom:6px}.up ol{grid-template-columns:1fr;gap:26px}.up li{padding:0}.up li+li{border-left:0;border-top:2px solid #ffffff40;padding-top:22px}.fg+.fg>img,.fg+.fg>figure{order:-1}.help{columns:1}.dy .bd{height:320px}.sets,.sets tbody,.sets tr,.sets td{display:block}.sets thead{display:none}.sets tr{padding:14px 16px;border-top:1px solid #e6cfa4}.sets td{padding:2px 0;border:0}.sets td:nth-child(n+2):before{content:attr(data-t) " ";color:var(--soft)}}
+@media(max-width:480px){.again{padding:22px 20px}.again ol{grid-template-columns:1fr 1fr;gap:18px 0}.top h1 span{padding:6px 26px 8px}}
+@media print{section,li{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="top">
+  <img class="bg" src="img/hero.webp" width="1900" height="1900" alt="달밤의 꽃 언덕에 나란히 선 달그림자, 칼지기, 글술사, 샘지기">
+  <img class="bl" src="img/bl.webp" width="600" height="560" alt=""><img class="br" src="img/br.webp" width="760" height="700" alt="">
+  <h1><picture><source media="(max-width:900px)" srcset="img/logo_m.webp"><img src="img/logo.webp" alt="말꽃의 나라"></picture><span>놀이 설명서</span></h1>
+  <a class="go" href="../">게임 시작하기</a>
+</header>
+
+<section style="padding-top:0"><div class="w">
+  <div class="hello">
+    <div><p>말꽃 고을은 말이 곧 힘이 되는 곳이에요. 그런데 사람들이 낱말을 자꾸 잊어버려서 고을을 지키던 주문까지 사라지고 있어요.</p><p>낱말을 익혀 주문을 배우고, 몬스터를 물리치고, 나만의 영웅으로 자라 보세요. <b>1학년부터 6학년까지</b> 자기 학년에 맞는 문제가 나와요.</p></div>
+    <div class="qr"><img src="img/qr.svg" alt="게임으로 바로 가는 QR 코드">휴대폰 카메라로 비추면<br>게임이 열려요</div>
+  </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="w">
+  <h4>고을에 들어가기</h4>
+  <ol class="enter">
+    <li><img class="ph" src="img/p_tap.webp" width="620" height="1145" loading="lazy" alt="첫 화면"><h5><i>1</i>화면 누르기</h5><p>첫 화면 아무 데나 누르면 별명을 적는 칸이 나와요.</p></li>
+    <li><img class="ph" src="img/p_name.webp" width="620" height="1145" loading="lazy" alt="별명과 숫자 네 자리를 적는 화면"><h5><i>2</i>별명과 숫자 네 자리</h5><p>별명을 짓고 나만 아는 숫자를 정해요. 다음에도 똑같이 적으면 이어서 할 수 있어요.</p></li>
+    <li><img class="ph" src="img/p_pick.webp" width="620" height="1145" loading="lazy" alt="모습과 학년을 고르는 화면"><h5><i>3</i>모습과 학년</h5><p>주인공과 내 학년을 골라요. 학년은 나중에 설정에서 바꿀 수 있어요.</p></li>
+  </ol>
+  <p class="memo">별명에 <b>진짜 이름이나 전화번호는 쓰지 마세요.</b> 별명은 순위표에 보여요. 숫자 네 자리는 잊어버리지 않게 공책에 적어 두세요.</p>
+</div></section>
+
+<section class="look"><div class="w">
+  <h4>화면 보는 법</h4>
+  <div class="scr">
+    <div><ol>
+      <li><i>1</i><div><h5>내 상태</h5><p>빨강은 체력, 파랑은 마력, 노랑은 경험치예요. 그 아래 숫자는 엽전이에요.</p></div></li>
+      <li><i>2</i><div><h5>지금 할 일</h5><p>어디로 갈지 모르겠으면 여기를 누르세요. 알아서 걸어가요.</p></div></li>
+      <li><i>3</i><div><h5>오늘의 할 일</h5><p>날마다 새 할 일이 생겨요.</p></div></li>
+      <li><i>4</i><div><h5>조이스틱</h5><p>가고 싶은 쪽으로 밀면 걸어요. 땅을 눌러도 걸어가요.</p></div></li>
+    </ol></div>
+    <div class="pin"><img class="ph" src="img/p_play.webp" width="620" height="1145" loading="lazy" alt="단풍 고개에서 늑대와 싸우는 화면"><i style="left:58%;top:8%">1</i><i style="left:69%;top:18.5%">2</i><i style="left:30%;top:29.7%">3</i><i style="left:21.5%;top:77%">4</i><i style="left:95%;top:85%">5</i><i style="left:72%;top:87.5%;">6</i><i style="left:47%;top:77%">7</i><i style="left:84%;top:4.5%">8</i></div>
+    <div><ol>
+      <li><i>5</i><div><h5>공격</h5><p>한 번 누르면 가까운 몬스터를 쫓아가 공격해요. <b>꾹 누르면</b> 다음 몬스터까지 이어서 공격해요.</p></div></li>
+      <li><i>6</i><div><h5>주문</h5><p>마력을 써서 큰 기술을 써요. 레벨이 오르면 하나씩 열려요.</p></div></li>
+      <li><i>7</i><div><h5>쑥떡과 말 걸기</h5><p>쑥떡을 먹으면 체력이 돌아와요. 말풍선은 옆 사람과 이야기할 때 눌러요.</p></div></li>
+      <li><i>8</i><div><h5>메뉴</h5><p>지도, 장비, 가방, 내 책, 설정이 들어 있어요.</p></div></li>
+    </ol></div>
+  </div>
+  <div class="keys"><h5>컴퓨터로 할 때</h5><span><kbd>방향키</kbd>걷기</span><span><kbd>스페이스</kbd>공격</span><span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd>주문</span><span><kbd>4</kbd>쑥떡</span><span><kbd>엔터</kbd>말 걸기</span><span><kbd>M</kbd>지도</span><span><kbd>E</kbd>장비</span><span><kbd>B</kbd>내 책</span></div>
+</div></section>
+
+<section class="road"><div class="w">
+  <h4>첫 모험은 이렇게 흘러가요</h4>
+  <ol>
+    <li><figure><img class="px" src="img/s_chief.png" alt=""></figure><h5>촌장님께 인사</h5><p>고을 이야기를 듣고 첫 부탁을 받아요.</p></li>
+    <li><figure><img class="px" src="img/s_squirrel.png" alt=""></figure><h5>도토리 5개</h5><p>동쪽 숲에서 다람쥐를 잡아요.</p></li>
+    <li><figure><img class="px" src="img/s_shop.png" alt=""></figure><h5>장터에 팔기</h5><p>문제를 맞히면 값을 더 받아요.</p></li>
+    <li><figure><img class="px" src="img/s_sage.png" alt=""></figure><h5>첫 주문</h5><p>훈장님께 낱말의 뜻을 배우면 주문이 생겨요.</p></li>
+    <li><figure><img class="px" src="img/s_snake.png" alt=""></figure><h5>뱀 3마리</h5><p>새로 배운 주문을 써 보세요.</p></li>
+    <li><figure><img class="px" src="img/s_cave.png" alt=""></figure><h5>글샘 굴</h5><p>문제를 풀며 끝까지 가요. 경험치가 아주 많아요.</p></li>
+    <li><figure><img src="img/h_warrior.webp" alt=""></figure><h5>직업 얻기</h5><p>레벨 5가 되면 훈장님께 시험을 봐요.</p></li>
+    <li><figure><img class="px" src="img/s_smith.png" alt=""></figure><h5>첫 무기</h5><p>대장장이가 선물로 줘요.</p></li>
+    <li><figure><img class="px" src="img/s_pump.png" alt=""></figure><h5>호박 도깨비</h5><p>도깨비 광산의 우두머리예요.</p></li>
+    <li><figure><img class="px" src="img/s_wolf.png" alt=""></figure><h5>늑대 사냥</h5><p>지도를 열고 단풍 고개로 떠나요.</p></li>
+  </ol>
+  <p class="memo">순서를 꼭 지키지 않아도 괜찮아요. 먼저 해낸 일은 저절로 넘어가요.</p>
+</div></section>
+
+<section class="jobs"><div class="w">
+  <h4>네 가지 직업</h4>
+  <p class="lead">레벨 5에 하나를 골라요. <b>한번 정하면 바꿀 수 없으니</b> 천천히 골라 보세요.</p>
+  <ul class="j">
+    <li style="--c:#ff8a86"><img src="img/h_warrior.webp" loading="lazy" alt="붉은 망토를 두르고 큰 칼을 든 칼지기"><h5>칼지기</h5><p>몸이 가장 튼튼해요. 앞장서서 여럿을 한꺼번에 베어요.</p><dl><dt>레벨 5</dt><dd>회오리 베기</dd><dt>레벨 10</dt><dd>기합</dd><dt>레벨 20</dt><dd>단칼 내려찍기</dd></dl></li>
+    <li style="--c:#c79cff"><img src="img/h_rogue.webp" loading="lazy" alt="단검 두 자루를 들고 몸을 낮춘 달그림자"><h5>달그림자</h5><p>공격력이 가장 세요. 숨었다가 급소를 노려요.</p><dl><dt>레벨 5</dt><dd>그림자 베기</dd><dt>레벨 10</dt><dd>은신</dd><dt>레벨 20</dt><dd>비도 던지기</dd></dl></li>
+    <li style="--c:#8fb4ff"><img src="img/h_mage.webp" loading="lazy" alt="갓을 쓰고 빛나는 큰 붓을 든 글술사"><h5>글술사</h5><p>마력이 가장 많아요. 불, 벼락, 얼음을 불러요.</p><dl><dt>레벨 5</dt><dd>불기둥</dd><dt>레벨 10</dt><dd>우레</dd><dt>레벨 20</dt><dd>얼음 가시</dd></dl></li>
+    <li style="--c:#7fe6d2"><img src="img/h_healer.webp" loading="lazy" alt="물방울 지팡이를 든 샘지기"><h5>샘지기</h5><p>스스로 체력을 되찾아서 잘 쓰러지지 않아요.</p><dl><dt>레벨 5</dt><dd>회복</dd><dt>레벨 10</dt><dd>보호막</dd><dt>레벨 20</dt><dd>신령의 빛</dd></dl></li>
+  </ul>
+  <p class="memo">처음이라면 칼지기나 샘지기가 편해요.</p>
+</div></section>
+
+<section><div class="w">
+  <h4>던전 네 곳, 좋아하는 곳을 골라요</h4>
+  <p class="lead">던전을 깨면 <b>귀한 재료</b>가 나올 때가 있어요. 이번에 안 나오면 다음번 확률이 조금 올라가요.</p>
+  <ul class="dg">
+    <li><figure><img src="img/d_study.webp" width="880" height="520" loading="lazy" alt="말문이 빛나는 글샘 굴"></figure><div><small>처음부터</small><h5>글샘 굴</h5><p>낱말 문제를 풀어 문을 하나씩 열어요. <b>경험치를 가장 많이</b> 주는 곳이라 레벨을 빨리 올리고 싶을 때 좋아요.</p><p class="get"><img class="px" src="img/s_bell.png" alt=""><span>귀한 재료: 해태 방울</span></p></div></li>
+    <li><figure><img src="img/d_mine.webp" width="880" height="520" loading="lazy" alt="횃불이 켜진 광산에서 싸우는 칼지기"></figure><div><small>레벨 5부터</small><h5>도깨비 광산</h5><p>몬스터를 물리치고 보물 상자를 열어요. 철광석과 수정이 많이 나와서 장비를 만들 때 꼭 필요해요.</p><p class="get"><img class="px" src="img/s_club.png" alt=""><span>귀한 재료: 도깨비방망이 조각</span></p></div></li>
+    <li><figure><img src="img/d_tower.webp" width="880" height="520" loading="lazy" alt="구름이 떠 있는 탑 안에서 눈늑대와 싸우는 달그림자"></figure><div><small>레벨 7부터</small><h5>구름탑</h5><p>한 층씩 올라가며 내 최고 기록에 도전해요. 다섯 층마다 우두머리가 기다려요.</p><p class="get"><img class="px" src="img/s_plume.png" alt=""><span>귀한 재료: 봉황 깃털</span></p></div></li>
+    <li><figure><img src="img/d_sea.webp" width="880" height="520" loading="lazy" alt="용궁에서 청룡과 겨루는 글술사"></figure><div><small>레벨 9부터</small><h5>용궁</h5><p>푸른 바닷가의 별주부를 찾아가세요. 바닥이 <b>붉게 물들면</b> 큰 공격이 떨어지니 얼른 피한 다음 청룡을 공격해요.</p><p class="get"><img class="px" src="img/s_orb.png" alt=""><span>귀한 재료: 여의주 조각</span></p></div></li>
+  </ul>
+</div></section>
+
+<section class="forge"><div class="w">
+  <h4>장비 만들고 강화하기</h4>
+  <div class="fg"><img class="ph" src="img/p_make.webp" width="620" height="1145" loading="lazy" alt="재료를 모아 봉황 큰칼을 만드는 대장간 화면">
+    <div><h5>재료를 모아 만들기</h5><p>고을 대장간에서 만들어요. 무기, 머리, 옷, 장갑, 신발, 노리개 여섯 칸이 있어요.</p>
+    <ul><li>처음 장비는 엽전으로 바로 살 수 있어요.</li><li>레벨 18부터는 던전 재료와 귀한 재료를 조합해서 만들어요.</li><li>같은 이름의 장비를 2칸, 4칸, 6칸 갖추면 힘이 더 생겨요.</li></ul></div></div>
+  <div class="fg"><div><h5>두드려서 강화하기</h5><p>장비를 두드리면 능력이 올라요. 7강과 10강에서 크게 뛰어요.</p>
+    <ul><li><b>실패해도 장비는 그대로예요.</b> 다음 확률이 8% 올라가요.</li><li>‘낱말의 힘 빌리기’를 켜고 문제를 맞히면 확률이 20% 올라가요.</li></ul></div><img class="ph" src="img/p_up.webp" width="620" height="1145" loading="lazy" alt="청룡 큰칼을 6강으로 강화하는 화면"></div>
+  <table class="sets"><thead><tr><th>장비</th><th>무기의 특별한 힘 (세 번째 타격)</th><th>여섯 칸을 모두 갖추면</th></tr></thead><tbody>
+    <tr><td><img class="px" src="img/s_w_hae.png" alt="">해태</td><td data-t="무기:">빛의 울음이 둘레로 퍼져요</td><td data-t="여섯 칸:">경험치 15% 더</td></tr>
+    <tr><td><img class="px" src="img/s_w_dok.png" alt="">도깨비</td><td data-t="무기:">도깨비불이 터져요</td><td data-t="여섯 칸:">엽전 2배, 귀한 재료 확률 1.5배</td></tr>
+    <tr><td><img class="px" src="img/s_w_bong.png" alt="">봉황</td><td data-t="무기:">체력을 되찾아요</td><td data-t="여섯 칸:">체력 15% 더, 쓰러져도 한 번 되살아나요</td></tr>
+    <tr><td><img class="px" src="img/s_w_yong.png" alt="">청룡</td><td data-t="무기:">벼락이 떨어져요</td><td data-t="여섯 칸:">공격력 12% 더</td></tr>
+    <tr><td><img class="px" src="img/s_w_mal.png" alt="">말꽃</td><td data-t="무기:">네 가지 힘이 돌아가며 나와요</td><td data-t="특징:">레벨 26부터. 네 장비 모두의 칸으로 세어 줘요</td></tr>
+  </tbody></table>
+</div></section>
+
+<section><div class="w">
+  <h4>어디로 사냥하러 갈까요?</h4>
+  <p class="lead">[메뉴]에서 [지도]를 누르고 가고 싶은 곳을 고르세요. 내 레벨에 맞는 곳에는 ‘딱 좋아요’가 붙어요.</p>
+  <div class="map"><img src="img/map.webp" width="1320" height="1050" loading="lazy" alt="말꽃의 나라 전체 지도">
+    <ul class="lv"><li><span>레벨 1~6</span><h5>장승 숲</h5></li><li><span>레벨 7~11</span><h5>단풍 고개</h5></li><li><span>레벨 9~13</span><h5>푸른 바닷가</h5></li><li><span>레벨 11~15</span><h5>안개 늪</h5></li><li><span>레벨 15~19</span><h5>눈꽃 벌판</h5></li><li><span>레벨 20~24</span><h5>달밤 대숲</h5></li><li><span>레벨 25~30</span><h5>불꽃 골짜기</h5></li></ul></div>
+</div></section>
+
+<section class="up"><div class="w">
+  <h4>레벨 10, 20, 30에는 승급</h4>
+  <p class="lead">이 레벨이 되면 레벨이 잠깐 멈춰요. 훈장님을 찾아가 다음 단계로 올라가세요.</p>
+  <ol>
+    <li><span class="big">모으기</span><p>사냥하고 공부해서 경험치를 모아요.</p></li>
+    <li><span class="big">기르기</span><p>모은 경험치로 <b>체력과 마력</b>을 길러 기준을 채워요.</p></li>
+    <li><span class="big">시험</span><p>낱말 시험에 붙으면 새 칭호를 얻고 더 강해져요. 1차 시험은 5문제 가운데 4문제를 맞히면 돼요.</p></li>
+  </ol>
+</div></section>
+
+<section><div class="w">
+  <h4>틀려도 괜찮아요</h4>
+  <p class="lead">문제를 잘 맞히면 조금 어려워지고, 자꾸 틀리면 조금 쉬워져요. 뜻, 흉내 내는 말, 반대말, 한자어, 속담, 글자 맞추기, 짧은 글 읽기가 골고루 나와요.</p>
+  <div class="stu">
+    <div><img class="ph" src="img/p_q1.webp" width="620" height="1145" loading="lazy" alt="힌트 단추가 있는 낱말 문제"><h5>힌트 쓰기</h5><p>5냥을 내면 틀린 답 하나가 사라져요. 시험에서는 쓸 수 없어요. [듣기]를 누르면 소리로 읽어 줘요.</p></div>
+    <div><img class="ph" src="img/p_q2.webp" width="620" height="1145" loading="lazy" alt="틀린 문제의 답과 까닭을 알려 주는 화면"><h5>까닭 읽기</h5><p>틀리면 답과 까닭을 알려 줘요. 그 낱말은 숲에 ‘잊힌 낱말’로 나타나요. 찾아서 되찾으면 보상이 커요.</p></div>
+    <div><img class="ph" src="img/p_words.webp" width="620" height="1145" loading="lazy" alt="익힌 낱말과 뜻이 모인 낱말책"><h5>낱말책 보기</h5><p>[메뉴]의 [내 책]에 익힌 낱말과 헷갈린 낱말이 모여요. [복습하기]를 누르면 다시 풀 수 있어요.</p></div>
+  </div>
+  <div class="again"><h5>틀린 문제는 잊을 만할 때 다시 나와요</h5><ol><li>4분 뒤<small>첫 번째 복습</small></li><li>하루 뒤<small>두 번째</small></li><li>사흘 뒤<small>세 번째</small></li><li>이레 뒤<small>맞히면 다 익혔어요!</small></li></ol></div>
+</div></section>
+
+<section class="daily"><div class="w">
+  <h4>날마다 조금씩 하면 좋은 것</h4>
+  <div class="dy">
+    <div><img class="ph" src="img/p_day.webp" width="620" height="1145" loading="lazy" alt="오늘의 할 일 창"><h5>오늘의 할 일</h5><p>날마다 새 할 일이 나와요. 모두 마치면 재료가 든 복주머니를 받아요.</p></div>
+    <div><img class="ph" src="img/p_beast.webp" width="620" height="1145" loading="lazy" alt="몬스터 도감"><h5>몬스터 도감</h5><p>같은 몬스터를 10, 50, 200마리 잡을 때마다 별이 붙고 체력과 공격력이 조금씩 올라요.</p></div>
+    <div><div class="bd"><img class="px" src="img/s_board.png" alt="고을에 있는 순위표"></div><h5>순위표</h5><p>고을 순위표에서 다른 친구들과 견주어 보세요. 전체와 직업별로 누적 경험치, 전투력 순위가 나와요.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h4>이럴 땐 이렇게</h4>
+  <ul class="help">
+    <li><h5>몬스터에게 졌어요</h5><p>우물가에서 깨어나요. 잃은 것은 없어요. 쑥떡을 사 두거나 장비를 강화하고 다시 가 보세요.</p></li>
+    <li><h5>어디로 가야 할지 모르겠어요</h5><p>왼쪽 위 할 일 창을 누르면 저절로 걸어가요. 바닥의 화살표를 따라가도 돼요.</p></li>
+    <li><h5>자꾸 엉뚱한 곳으로 걸어가요</h5><p>[설정]에서 [땅을 눌러 걷기]를 끄고 조이스틱만 써 보세요.</p></li>
+    <li><h5>글씨가 작아요</h5><p>[설정]에서 [글씨 크기]를 [크게]로 바꾸세요.</p></li>
+    <li><h5>문제가 너무 어렵거나 쉬워요</h5><p>[설정]의 [학년 바꾸기]를 누르세요. 레벨과 경험치는 그대로예요.</p></li>
+    <li><h5>다른 기기에서 하고 싶어요</h5><p>같은 별명과 숫자 네 자리를 적으면 이어서 할 수 있어요.</p></li>
+    <li><h5>동생이나 친구도 하고 싶대요</h5><p>[설정]에서 [다른 별명으로 들어가기]를 누르고 새 별명을 만들어 주세요.</p></li>
+    <li><h5>숫자가 다르다고 나와요</h5><p>다른 친구가 먼저 쓴 별명일 수 있어요. 새 별명을 지어 보세요.</p></li>
+  </ul>
+</div></section>
+
+<footer class="end"><div class="w"><h4>이제 말꽃 고을로 떠나 볼까요?</h4><a class="go" href="../">게임 시작하기</a><p><a href="../../../">다른 게임 보기</a><a href="guide.webp" download="말꽃의나라 놀이 설명서.webp">설명서를 그림으로 받기</a><br>만든 사람 초등교사 놀이대장</p></div></footer>
+</body>
+</html>

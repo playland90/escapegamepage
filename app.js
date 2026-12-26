@@ -209,7 +209,7 @@
             <div class="teacher-units">${unitsHtml}</div>
             <p class="teacher-tip">💡 ${escHtml(g.teacherTip || '수업 정리용 개별·모둠 활동으로 활용할 수 있습니다.')}</p>
             ${hasBlog ? `<a class="teacher-blog-link" href="${escHtml(g.blogUrl)}" target="_blank" rel="noopener">📝 수업 안내글 보기 (playland.kr) →</a>` : ''}
-            ${hasGuide(g) ? `<a class="teacher-blog-link" href="${escHtml(g.guideUrl)}" target="_blank" rel="noopener">📖 선생님용 사용방법 보기 →</a>` : ''}
+            ${hasGuide(g) ? `<a class="teacher-blog-link" href="${escHtml(g.guideUrl)}" target="_blank" rel="noopener">📖 ${escHtml(g.guideLabel || '선생님용 사용방법')} 보기 →</a>` : ''}
           </div>
 
           <div class="card-actions">
@@ -268,7 +268,7 @@
              <button type="button" class="btn sky" id="btnDetailQr">📱 교실용 QR 띄우기</button>`
           : `<button type="button" class="btn ghost" disabled>🔒 공개 준비 중입니다</button>`}
         ${hasBlog ? `<a class="btn mint" href="${escHtml(g.blogUrl)}" target="_blank" rel="noopener">📝 수업 안내글</a>` : ''}
-        ${hasGuide(g) ? `<a class="btn mint" href="${escHtml(g.guideUrl)}" target="_blank" rel="noopener">📖 선생님용 사용방법</a>` : ''}
+        ${hasGuide(g) ? `<a class="btn mint" href="${escHtml(g.guideUrl)}" target="_blank" rel="noopener">📖 ${escHtml(g.guideLabel || '선생님용 사용방법')}</a>` : ''}
       </div>
     `;
 

@@ -16,7 +16,8 @@ window.SITE_CONFIG = {
      label    : 'O학년 O학기 과목 방탈출' 대신 보일 이름
      grades   : 여러 학년에 해당할 때 학년 목록 (학기는 전체로 봅니다)
      access   : 접속할 때 필요한 것
-     guideUrl : 선생님용 사용방법 그림 주소 */
+     guideUrl : 선생님용 사용방법 그림 주소
+     guideLabel : 설명서 버튼에 쓸 이름 (비우면 '선생님용 사용방법') */
 /* 카드는 아래 적힌 순서대로 나옵니다. 시작 학년 순서로 놓고, 같은 학년 안에서는 수학, 국어, 사회, 과학, 영어 순서입니다. */
 window.ESCAPE_GAMES = [
   {
@@ -43,6 +44,19 @@ window.ESCAPE_GAMES = [
     teacherTip: '시작 전 연습에서 색 표시 읽는 법을 함께 확인해 주세요. 초록은 바른 것, 빨강은 틀린 것, 노랑은 띄어 쓸 곳을 베라는 뜻입니다. 첫 화면의 [문제 모아 보기]에서 모든 문제와 정답을 미리 볼 수 있습니다. 훈장은 사용한 기기에만 저장됩니다.',
     playUrl: 'https://띄어쓰기검객.enn.kr',
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%eb%a7%9e%ec%b6%a4%eb%b2%95%ea%b2%8c%ec%9e%84-%eb%9d%84%ec%96%b4%ec%93%b0%ea%b8%b0-%ea%b2%80%ea%b0%9d-%eb%b6%99%ec%96%b4-%ec%9e%88%eb%8a%94-%eb%ac%b8%ec%9e%a5%ec%9d%84/'
+  },
+  {
+    id: 'malkkot', kind: 'rpg', label: '1~6학년 낱말 RPG', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', status: 'open',
+    title: '말꽃의 나라',
+    subtitle: '낱말을 익혀 영웅으로 자라라!',
+    summary: '낱말을 익혀 주문을 배우고, 몬스터를 물리치며 나만의 영웅을 키우는 도트 모험 게임입니다. 낱말 뜻, 흉내 내는 말, 반대말, 한자어, 속담, 짧은 글 읽기 등 1,400문제에 가까운 문제가 학년에 맞춰 나오고, 틀린 문제는 며칠에 걸쳐 다시 만납니다. 네 가지 직업과 던전 네 곳, 장비 만들기와 강화가 있고, 순위표에서 누적 경험치와 전투력을 견주어 볼 수 있습니다. 집에서 날마다 조금씩 하기 좋습니다.',
+    units: ['낱말 뜻', '흉내 내는 말', '반대말', '문장 속 낱말', '한자어', '속담', '글자 맞추기', '짧은 글 읽기'],
+    time: '10분부터',
+    access: '별명·숫자 가입',
+    teacherTip: '집에서 각자 하는 게임입니다. 별명과 숫자 네 자리만 정하면 기록이 쌓이고, 다른 기기에서도 이어서 할 수 있습니다. 별명은 순위표에 보이니 실명은 쓰지 않도록 안내해 주세요. 처음 하는 학생에게는 놀이 설명서를 먼저 보여 주면 좋습니다.',
+    playUrl: 'https://말꽃의나라.enn.kr',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/malkkot/guide/',
+    guideLabel: '놀이 설명서'
   },
   {
     id: 'math11', grade: 1, semester: 1, status: 'open',
