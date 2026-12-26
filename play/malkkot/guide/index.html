@@ -51,9 +51,11 @@ h4{font:400 2.5em/1.25 var(--hd)}h5{font:400 1.5em/1.35 var(--hd)}.lead{font-siz
 .map{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center;margin-top:36px}.map>img{border-radius:18px;border:7px solid #5a3420;width:100%}.lv li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}.lv span{color:var(--jade)}.lv h5{font-size:1.22em}
 /* 승급 */
 .up{background:var(--red);color:#fff4e6}.up b{color:#ffe08c}.up ol{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px}.up li{padding:0 30px}.up li+li{border-left:2px solid #ffffff40}.up li:first-child{padding-left:0}.up h5{font-size:1.7em;margin-bottom:6px}.up .big{font:400 3.6em/1 var(--hd);color:#ffe08c;display:block;margin-bottom:10px}
-.gain{width:100%;border-collapse:collapse;margin-top:52px}.gain th{font:400 1.15em/1.3 var(--hd);text-align:left;padding:10px 16px 10px 0;border-bottom:2px solid #ffffff70}.gain td{padding:14px 20px 14px 0;border-bottom:1px solid #ffffff40;vertical-align:baseline}.gain td:first-child{font:400 1.5em/1.2 var(--hd);color:#ffe08c;white-space:nowrap}.gain td:last-child{font:400 1.25em/1.3 var(--hd);white-space:nowrap}.up .memo{border-color:#ffe08c}
+.gain{width:100%;border-collapse:collapse;margin-top:52px}.gain th{font:400 1.15em/1.3 var(--hd);text-align:left;padding:10px 16px 10px 0;border-bottom:2px solid #ffffff70}.gain td{padding:14px 20px 14px 0;border-bottom:1px solid #ffffff40;vertical-align:baseline}.gain td:first-child{font:400 1.5em/1.2 var(--hd);color:#ffe08c;white-space:nowrap}.up .memo{border-color:#ffe08c}
 .wear{margin-top:56px;padding-top:28px;border-top:2px solid #ffffff30}.wear h5{color:#fff;font-size:1.75em}.wear ul{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px;margin-top:18px}.wear li{background:#cfe0a8;border-radius:14px;padding:10px 18px 0}.wear img{width:100%}
 .hard{margin-top:40px;background:#dff0ea;border-radius:20px;padding:28px 32px}.hard ol{display:grid;grid-template-columns:repeat(3,1fr);margin-top:18px}.hard li{border-top:6px solid var(--jade);padding:12px 16px 0 0}.hard li:nth-child(2){border-color:var(--gold)}.hard li:nth-child(3){border-color:var(--red)}.hard .big{display:block;font:400 2em/1.2 var(--hd)}
+.swap{margin-top:48px;background:#ffffff14;border-radius:20px;padding:28px 32px;display:grid;grid-template-columns:1.1fr 1fr;gap:20px 44px;align-items:center}.swap h5{color:#ffe08c;font-size:1.75em}.swap ul{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}.swap li img{display:block;width:56px;margin:0 auto 8px}.swap li b{display:block;color:#fff}
+.fields .rk{margin-top:52px}.fields .n{font:400 2.1em/1.2 var(--hd);display:flex;align-items:baseline;gap:14px;border-bottom:3px solid currentColor;padding-bottom:8px;margin-bottom:22px}.fields .n small{font-size:.6em;opacity:.75}.fields .rk ul{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 28px}.fields li>img{width:100%;height:auto;border-radius:14px;display:block}.fields li h5{margin:14px 0 2px;font-size:1.6em}.fields .get{display:flex;gap:12px;align-items:flex-start;margin-top:8px}.fields .get img{width:40px;flex:none}.fields .get b{display:block}
 /* 공부 */
 .stu{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}.stu h5{margin:20px 0 4px}
 .again{margin-top:56px;background:#dff0ea;border-radius:20px;padding:28px 32px}.again ol{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px}.again li{border-top:6px solid var(--jade);padding-top:12px;font:400 1.6em/1.2 var(--hd);position:relative}.again li small{display:block;font:400 .56em/1.5 "Gowun Dodum",sans-serif;color:#41655f}
@@ -62,8 +64,8 @@ h4{font:400 2.5em/1.25 var(--hd)}h5{font:400 1.5em/1.35 var(--hd)}.lead{font-siz
 /* 도움말 */
 .help{columns:2;column-gap:52px;margin-top:32px}.help li{break-inside:avoid;padding:16px 0 18px;border-top:1px solid var(--line)}.help h5{font-size:1.28em}
 .end{position:relative;background:#141a4a;color:#fff6dc;text-align:center;padding:72px 0 60px}.end h4{margin-bottom:26px}footer p{margin-top:34px;font-size:.92em;color:#c9c0ea}footer p a{display:inline-block;padding:10px 0;margin:0 12px}
-@media(max-width:900px){body{font-size:17.5px}section{padding:60px 0}h4{font-size:2em}.top{height:min(780px,92vh)}.top h1 picture img{width:min(78vw,40vh)}.hello,.enter,.scr,.fg,.fg+.fg,.map,.stu,.dy,.dg li,.dg li:nth-child(even){grid-template-columns:1fr}.hello{gap:28px;padding-top:44px}.dg li:nth-child(even) figure{order:0}.dg li{gap:20px}.scr>div:nth-child(1){order:2}.scr>div:nth-child(2){order:1}.scr>div:nth-child(3){order:3}.scr .pin{max-width:360px;margin:0 auto}.scr ol{gap:18px}.road ol{grid-template-columns:1fr;gap:0}.road li{display:grid;grid-template-columns:104px 1fr;column-gap:18px;text-align:left;padding:12px 0;align-items:center}.road li:before,.road li:nth-child(1):before,.road li:nth-child(6):before,.road li:nth-child(5):before,.road li:nth-child(10):before{left:41px;right:auto;top:0;bottom:0;height:auto;width:22px;border:0;border-inline:3px solid #a77d48;border-radius:0}.road figure{grid-row:span 2;height:96px;place-items:center}.road figure img{max-height:84px;max-width:100px}.road h5{margin:0;align-self:end}.road p{align-self:start}.jobs ul.j{grid-template-columns:1fr 1fr;gap:34px 20px}.jobs .j>li>img{height:220px}.jobs dl{grid-template-columns:1fr;gap:0}.jobs dd{margin-bottom:6px}.up ol{grid-template-columns:1fr;gap:26px}.up li{padding:0}.up li+li{border-left:0;border-top:2px solid #ffffff40;padding-top:22px}.fg+.fg>img,.fg+.fg>figure{order:-1}.wear ul{grid-template-columns:1fr;gap:14px}.gain thead{display:none}.gain,.gain tbody,.gain tr,.gain td{display:block}.gain tr{padding:16px 0;border-bottom:1px solid #ffffff40}.gain td{border:0;padding:2px 0}.gain td:last-child:before{content:"사냥터: ";color:#ffd9cc}.help{columns:1}.dy .bd{height:320px}.sets,.sets tbody,.sets tr,.sets td{display:block}.sets thead{display:none}.sets tr{padding:14px 16px;border-top:1px solid #e6cfa4}.sets td{padding:2px 0;border:0}.sets td:nth-child(n+2):before{content:attr(data-t) " ";color:var(--soft)}}
-@media(max-width:480px){.hard{padding:22px 20px}.hard ol{grid-template-columns:1fr;gap:16px}.again{padding:22px 20px}.again ol{grid-template-columns:1fr 1fr;gap:18px 0}.top h1 span{padding:6px 26px 8px}}
+@media(max-width:900px){body{font-size:17.5px}section{padding:60px 0}h4{font-size:2em}.top{height:min(780px,92vh)}.top h1 picture img{width:min(78vw,40vh)}.hello,.enter,.scr,.fg,.fg+.fg,.map,.stu,.dy,.dg li,.dg li:nth-child(even){grid-template-columns:1fr}.hello{gap:28px;padding-top:44px}.dg li:nth-child(even) figure{order:0}.dg li{gap:20px}.scr>div:nth-child(1){order:2}.scr>div:nth-child(2){order:1}.scr>div:nth-child(3){order:3}.scr .pin{max-width:360px;margin:0 auto}.scr ol{gap:18px}.road ol{grid-template-columns:1fr;gap:0}.road li{display:grid;grid-template-columns:104px 1fr;column-gap:18px;text-align:left;padding:12px 0;align-items:center}.road li:before,.road li:nth-child(1):before,.road li:nth-child(6):before,.road li:nth-child(5):before,.road li:nth-child(10):before{left:41px;right:auto;top:0;bottom:0;height:auto;width:22px;border:0;border-inline:3px solid #a77d48;border-radius:0}.road figure{grid-row:span 2;height:96px;place-items:center}.road figure img{max-height:84px;max-width:100px}.road h5{margin:0;align-self:end}.road p{align-self:start}.jobs ul.j{grid-template-columns:1fr 1fr;gap:34px 20px}.jobs .j>li>img{height:220px}.jobs dl{grid-template-columns:1fr;gap:0}.jobs dd{margin-bottom:6px}.up ol{grid-template-columns:1fr;gap:26px}.up li{padding:0}.up li+li{border-left:0;border-top:2px solid #ffffff40;padding-top:22px}.fg+.fg>img,.fg+.fg>figure{order:-1}.wear ul{grid-template-columns:1fr;gap:14px}.gain thead{display:none}.gain,.gain tbody,.gain tr,.gain td{display:block}.gain tr{padding:16px 0;border-bottom:1px solid #ffffff40}.gain td{border:0;padding:2px 0}.gain td:last-child:before{content:"사냥터: ";color:#ffd9cc}.swap{grid-template-columns:1fr;padding:24px 20px}.fields .rk ul{grid-template-columns:1fr 1fr}.gain td:last-child:before{content:none!important}.help{columns:1}.dy .bd{height:320px}.sets,.sets tbody,.sets tr,.sets td{display:block}.sets thead{display:none}.sets tr{padding:14px 16px;border-top:1px solid #e6cfa4}.sets td{padding:2px 0;border:0}.sets td:nth-child(n+2):before{content:attr(data-t) " ";color:var(--soft)}}
+@media(max-width:480px){.fields .rk ul{grid-template-columns:1fr}.hard{padding:22px 20px}.hard ol{grid-template-columns:1fr;gap:16px}.again{padding:22px 20px}.again ol{grid-template-columns:1fr 1fr;gap:18px 0}.top h1 span{padding:6px 26px 8px}}
 @media print{section,li{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
@@ -131,7 +133,7 @@ h4{font:400 2.5em/1.25 var(--hd)}h5{font:400 1.5em/1.35 var(--hd)}.lead{font-siz
 
 <section class="jobs"><div class="w">
   <h4>네 가지 직업</h4>
-  <p class="lead">레벨 5에 하나를 골라요. <b>한번 정하면 바꿀 수 없으니</b> 천천히 골라 보세요.</p>
+  <p class="lead">레벨 5에 하나를 골라요. 귀한 재료를 모으면 <b>나중에 바꿀 수도 있어요.</b></p>
   <ul class="j">
     <li style="--c:#ff8a86"><img src="img/h_warrior.webp" loading="lazy" alt="붉은 망토를 두르고 큰 칼을 든 칼지기"><h5>칼지기</h5><p>몸이 가장 튼튼해요. 앞장서서 여럿을 한꺼번에 베어요.</p><dl><dt>레벨 5</dt><dd>회오리 베기</dd><dt>레벨 10</dt><dd>기합</dd><dt>레벨 20</dt><dd>단칼 내려찍기</dd><dt>1차 승급</dt><dd><b>혼신의 일격</b><br>체력을 태운 한 방</dd></dl></li>
     <li style="--c:#c79cff"><img src="img/h_rogue.webp" loading="lazy" alt="단검 두 자루를 들고 몸을 낮춘 달그림자"><h5>달그림자</h5><p>움직임이 가장 날쌔요. 숨었다가 급소를 노려요.</p><dl><dt>레벨 5</dt><dd>그림자 베기</dd><dt>레벨 10</dt><dd>은신</dd><dt>레벨 20</dt><dd>비도 던지기</dd><dt>1차 승급</dt><dd><b>그림자 폭풍</b><br>체력을 태운 일곱 번 베기</dd></dl></li>
@@ -140,6 +142,8 @@ h4{font:400 2.5em/1.25 var(--hd)}h5{font:400 1.5em/1.35 var(--hd)}.lead{font-siz
   </ul>
   <div class="wear"><h5>장비를 바꾸면 모습도 바뀌어요</h5><p>입은 무기와 옷, 투구가 그대로 보여요. [장비]의 [겉모습 바꾸기]에서 머리 모양과 머리 색도 고를 수 있어요.</p>
     <ul><li><img class="px" src="img/l_w.png" width="672" height="138" loading="lazy" alt="칼지기가 장비 네 가지를 차례로 입은 모습"></li><li><img class="px" src="img/l_t.png" width="672" height="138" loading="lazy" alt="달그림자가 장비 네 가지를 차례로 입은 모습"></li><li><img class="px" src="img/l_m.png" width="672" height="138" loading="lazy" alt="글술사가 장비 네 가지를 차례로 입은 모습"></li><li><img class="px" src="img/l_d.png" width="672" height="138" loading="lazy" alt="샘지기가 장비 네 가지를 차례로 입은 모습"></li></ul></div>
+  <div class="swap"><div><h5>다른 직업도 해 보고 싶다면</h5><p>고을 던전 세 곳의 귀한 재료를 <b>하나씩</b> 모아 훈장님께 가세요. 레벨과 승급, 장비는 그대로이고 주문만 새로 배워요. 예전 직업의 주문은 잊지 않아요.</p></div>
+    <ul><li><img class="px" src="img/s_bell.png" alt=""><b>해태 방울</b>글샘 굴</li><li><img class="px" src="img/s_club.png" alt=""><b>도깨비방망이 조각</b>도깨비 광산</li><li><img class="px" src="img/s_plume.png" alt=""><b>봉황 깃털</b>구름탑</li></ul></div>
   <p class="memo">처음이라면 칼지기나 샘지기가 편해요.</p>
 </div></section>
 
@@ -162,16 +166,13 @@ h4{font:400 2.5em/1.25 var(--hd)}h5{font:400 1.5em/1.35 var(--hd)}.lead{font-siz
     <div><h5>재료를 모아 만들기</h5><p>고을 대장간에서 만들어요. 무기, 머리, 옷, 장갑, 신발, 노리개 여섯 칸이 있어요.</p>
     <ul><li>처음 장비는 엽전으로 바로 살 수 있어요.</li><li>레벨 18부터는 던전 재료와 귀한 재료를 조합해서 만들어요.</li><li>같은 이름의 장비를 2칸, 4칸, 6칸 갖추면 힘이 더 생겨요.</li></ul></div></div>
   <div class="fg"><div><h5>두드려서 강화하기</h5><p>장비를 두드리면 능력이 올라요. 7강과 10강에서 크게 뛰어요.</p>
-    <ul><li><b>실패해도 장비는 그대로예요.</b> 다음 확률이 8% 올라가요.</li><li>‘낱말의 힘 빌리기’를 켜고 문제를 맞히면 확률이 20% 올라가요.</li></ul></div><img class="ph" src="img/p_up.webp" width="620" height="1145" loading="lazy" alt="청룡 큰칼을 6강으로 강화하는 화면"></div>
+    <ul><li><b>실패해도 장비는 그대로예요.</b> 다음 확률이 8% 올라가요.</li><li>두드리는 장면은 화면을 누르면 빨리 넘어가요.</li><li>‘낱말의 힘 빌리기’를 켜고 문제를 맞히면 확률이 20% 올라가요.</li></ul></div><img class="ph" src="img/p_up.webp" width="620" height="1145" loading="lazy" alt="청룡 큰칼을 6강으로 강화하는 화면"></div>
   <table class="sets"><thead><tr><th>장비</th><th>무기의 특별한 힘 (세 번째 타격)</th><th>여섯 칸을 모두 갖추면</th></tr></thead><tbody>
     <tr><td><img class="px" src="img/s_w_hae.png" alt="">해태</td><td data-t="무기:">빛의 울음이 둘레로 퍼져요</td><td data-t="여섯 칸:">경험치 15% 더</td></tr>
     <tr><td><img class="px" src="img/s_w_dok.png" alt="">도깨비</td><td data-t="무기:">도깨비불이 터져요</td><td data-t="여섯 칸:">엽전 2배, 귀한 재료 확률 1.5배</td></tr>
     <tr><td><img class="px" src="img/s_w_bong.png" alt="">봉황</td><td data-t="무기:">체력을 되찾아요</td><td data-t="여섯 칸:">체력 15% 더, 쓰러져도 한 번 되살아나요</td></tr>
     <tr><td><img class="px" src="img/s_w_yong.png" alt="">청룡</td><td data-t="무기:">벼락이 떨어져요</td><td data-t="여섯 칸:">공격력 12% 더</td></tr>
     <tr><td><img class="px" src="img/s_w_mal.png" alt="">말꽃</td><td data-t="무기:">네 가지 힘이 돌아가며 나와요</td><td data-t="특징:">레벨 26부터. 네 장비 모두의 칸으로 세어 줘요</td></tr>
-    <tr><td><img class="px" src="img/s_w_wang.png" alt="">왕릉</td><td data-t="무기:">땅이 울려 곁의 적이 잠깐 멈춰요</td><td data-t="여섯 칸:">1차 승급, 레벨 20부터. 피해 15% 덜, 우두머리에게 20% 더 세게</td></tr>
-    <tr><td><img class="px" src="img/s_w_imu.png" alt="">이무기</td><td data-t="무기:">독이 스며 계속 아프게 해요</td><td data-t="여섯 칸:">2차 승급, 레벨 26부터. 급소 확률 10% 더, 급소가 두 배</td></tr>
-    <tr><td><img class="px" src="img/s_w_chun.png" alt="">하늘</td><td data-t="무기:">별이 쏟아져요</td><td data-t="여섯 칸:">3차 승급, 레벨 30부터. 비기를 35% 더 자주, 25% 더 세게</td></tr>
   </tbody></table>
 </div></section>
 
@@ -183,29 +184,56 @@ h4{font:400 2.5em/1.25 var(--hd)}h5{font:400 1.5em/1.35 var(--hd)}.lead{font-siz
 </div></section>
 
 <section class="up"><div class="w">
-  <h4>레벨 10, 20, 30에는 승급</h4>
+  <h4>레벨 10, 20, 30, 40, 50에는 승급</h4>
   <p class="lead">이 레벨이 되면 레벨이 잠깐 멈춰요. 훈장님을 찾아가 다음 단계로 올라가세요.</p>
   <ol>
     <li><span class="big">모으기</span><p>사냥하고 공부해서 경험치를 모아요.</p></li>
     <li><span class="big">기르기</span><p>모은 경험치로 <b>체력과 마력</b>을 길러 기준을 채워요. 기른 만큼 공격도 세져요.</p></li>
     <li><span class="big">시험</span><p>낱말 시험에 붙으면 승급해요. 1차 시험은 5문제 가운데 4문제를 맞히면 돼요.</p></li>
   </ol>
-  <table class="gain"><thead><tr><th></th><th>새로운 기술</th><th>열리는 상급 사냥터</th></tr></thead><tbody>
-    <tr><td>1차 승급</td><td><b>비기</b>를 배워요. 칼지기와 달그림자는 체력을, 글술사와 샘지기는 마력을 태워요.</td><td>잊힌 왕릉</td></tr>
-    <tr><td>2차 승급</td><td>첫 주문이 강해져요. 회오리 베기는 <b>태풍 베기</b>, 그림자 베기는 <b>그림자 난무</b>, 불기둥은 <b>겹불기둥</b>, 회복은 <b>샘솟는 회복</b>이 돼요.</td><td>이무기 골</td></tr>
-    <tr><td>3차 승급</td><td>비기가 깨어나 절반 더 세져요. 직업마다 특별한 힘도 하나씩 붙어요.</td><td>하늘 제단</td></tr>
+  <table class="gain"><thead><tr><th></th><th>새로운 힘</th></tr></thead><tbody>
+    <tr><td>1차 승급</td><td><b>비기</b>를 배워요. 칼지기와 달그림자는 체력을, 글술사와 샘지기는 마력을 태워요.</td></tr>
+    <tr><td>2차 승급</td><td>첫 주문이 강해져요. 회오리 베기는 <b>태풍 베기</b>, 그림자 베기는 <b>그림자 난무</b>, 불기둥은 <b>겹불기둥</b>, 회복은 <b>샘솟는 회복</b>이 돼요.</td></tr>
+    <tr><td>3차 승급</td><td>비기가 절반 더 세져요. 직업마다 특별한 힘도 하나씩 붙어요.</td></tr>
+    <tr><td>4차 승급</td><td>세 번째 주문이 강해져요. <b>땅울림 찍기, 비도 소나기, 얼음꽃 폭발, 신령의 축복</b>이 돼요. 용맹무쌍, 신출귀몰, 박학다식, 외유내강 같은 네 글자 칭호도 받아요.</td></tr>
+    <tr><td>5차 승급</td><td>비기를 쓰면 12초 동안 <b>각성</b>해요. 레벨 50, 가장 높은 단계예요.</td></tr>
   </tbody></table>
   <p class="memo">승급할 때마다 기본 공격력도 20%씩 올라요.</p>
 </div></section>
 
-<section><div class="w">
-  <h4>승급하면 갈 수 있는 상급 사냥터</h4>
-  <p class="lead">[지도]의 [상급 사냥터]에서 떠나요. 우두머리는 한 번 물리치면 <b>정해진 시간이 지나야</b> 다시 나오고, 가장 귀한 장비의 재료를 꼭 떨어뜨려요.</p>
-  <ul class="dg">
-    <li><figure><img src="img/f_tomb.webp" width="880" height="520" loading="lazy" alt="왕릉에서 돌장군에게 하늘의 일격을 내리치는 칼지기"></figure><div><small>1차 승급부터</small><h5>잊힌 왕릉</h5><p>이름이 잊힌 임금님의 무덤이에요. <b>돌장군</b>은 20분마다 나와요.</p><p class="get"><img class="px" src="img/s_crown.png" alt=""><span>상급 재료: 금관 조각 (왕릉 장비)</span></p></div></li>
-    <li><figure><img src="img/f_gorge.webp" width="880" height="520" loading="lazy" alt="이무기 골에서 하늘 개벽으로 불기둥을 일으키는 글술사"></figure><div><small>2차 승급부터</small><h5>이무기 골</h5><p>용이 되지 못한 <b>이무기</b>가 웅크리고 있어요. 40분마다 나와요.</p><p class="get"><img class="px" src="img/s_iscale.png" alt=""><span>상급 재료: 이무기 비늘 (이무기 장비)</span></p></div></li>
-    <li><figure><img src="img/f_sky.webp" width="880" height="520" loading="lazy" alt="구름 위 하늘 제단에서 황룡과 마주 선 달그림자"></figure><div><small>3차 승급부터</small><h5>하늘 제단</h5><p>구름 위의 제단을 <b>황룡</b>이 지켜요. 60분마다 나와요.</p><p class="get"><img class="px" src="img/s_star.png" alt=""><span>상급 재료: 하늘꽃 별 (하늘 장비)</span></p></div></li>
-  </ul>
+<section class="fields"><div class="w">
+  <h4>상급 사냥터 열다섯 곳</h4>
+  <p class="lead">승급할 때마다 세 곳씩 열려요. [지도]의 [상급 사냥터]에서 떠나요. 우두머리는 한 번 물리치면 <b>정해진 시간이 지나야</b> 다시 나오고, 상급 장비의 재료를 꼭 떨어뜨려요. 장비 옆의 글은 여섯 칸을 모두 갖췄을 때 얻는 힘이에요.</p>
+  <div class="rk"><h5 class="n">1차 승급<small>레벨 10</small></h5>
+    <ul>
+      <li><img src="img/f_tomb.webp" width="880" height="520" loading="lazy" alt="잊힌 왕릉에서 만난 우두머리 돌장군"><h5>잊힌 왕릉</h5><p>우두머리 <b>돌장군</b>, 20분마다</p><p class="get"><img class="px" src="img/s_crown.png" alt=""><span><b>왕릉 장비</b>피해 15% 덜, 우두머리에게 20% 더 세게</span></p></li>
+      <li><img src="img/f_ridge.webp" width="880" height="520" loading="lazy" alt="호랑이 고개에서 만난 우두머리 백호"><h5>호랑이 고개</h5><p>우두머리 <b>백호</b>, 20분마다</p><p class="get"><img class="px" src="img/s_fang.png" alt=""><span><b>백호 장비</b>때린 피해의 4%만큼 체력 회복</span></p></li>
+      <li><img src="img/f_peak.webp" width="880" height="520" loading="lazy" alt="얼어붙은 봉우리에서 만난 우두머리 매머드"><h5>얼어붙은 봉우리</h5><p>우두머리 <b>매머드</b>, 20분마다</p><p class="get"><img class="px" src="img/s_tusk.png" alt=""><span><b>서리 장비</b>마력이 두 배로 빨리, 주문을 더 자주</span></p></li>
+    </ul></div>
+  <div class="rk"><h5 class="n">2차 승급<small>레벨 20</small></h5>
+    <ul>
+      <li><img src="img/f_gorge.webp" width="880" height="520" loading="lazy" alt="이무기 골에서 만난 우두머리 이무기"><h5>이무기 골</h5><p>우두머리 <b>이무기</b>, 40분마다</p><p class="get"><img class="px" src="img/s_iscale.png" alt=""><span><b>이무기 장비</b>급소 확률 10% 더, 급소가 두 배</span></p></li>
+      <li><img src="img/f_forge.webp" width="880" height="520" loading="lazy" alt="화산 대장간에서 만난 우두머리 화마"><h5>화산 대장간</h5><p>우두머리 <b>화마</b>, 40분마다</p><p class="get"><img class="px" src="img/s_ember.png" alt=""><span><b>불씨 장비</b>공격력 14% 더</span></p></li>
+      <li><img src="img/f_wreck.webp" width="880" height="520" loading="lazy" alt="가라앉은 배에서 만난 우두머리 대왕문어"><h5>가라앉은 배</h5><p>우두머리 <b>대왕문어</b>, 40분마다</p><p class="get"><img class="px" src="img/s_ink.png" alt=""><span><b>심해 장비</b>체력 25% 더</span></p></li>
+    </ul></div>
+  <div class="rk"><h5 class="n">3차 승급<small>레벨 30</small></h5>
+    <ul>
+      <li><img src="img/f_sky.webp" width="880" height="520" loading="lazy" alt="하늘 제단에서 만난 우두머리 황룡"><h5>하늘 제단</h5><p>우두머리 <b>황룡</b>, 60분마다</p><p class="get"><img class="px" src="img/s_star.png" alt=""><span><b>하늘 장비</b>비기를 35% 더 자주, 25% 더 세게</span></p></li>
+      <li><img src="img/f_moon.webp" width="880" height="520" loading="lazy" alt="달빛 호수에서 만난 우두머리 기린"><h5>달빛 호수</h5><p>우두머리 <b>기린</b>, 60분마다</p><p class="get"><img class="px" src="img/s_khorn.png" alt=""><span><b>기린 장비</b>피해 20% 덜, 한 번 되살아나기</span></p></li>
+      <li><img src="img/f_nest.webp" width="880" height="520" loading="lazy" alt="흑룡의 둥지에서 만난 우두머리 쌍두 흑룡"><h5>흑룡의 둥지</h5><p>우두머리 <b>쌍두 흑룡</b>, 90분마다</p><p class="get"><img class="px" src="img/s_bscale.png" alt=""><span><b>흑룡 장비</b>공격력 16% 더, 우두머리에게 더 세게</span></p></li>
+    </ul></div>
+  <div class="rk"><h5 class="n">4차 승급<small>레벨 40</small></h5>
+    <ul>
+      <li><img src="img/f_woods.webp" width="880" height="520" loading="lazy" alt="천년 숲에서 만난 우두머리 천년 나무"><h5>천년 숲</h5><p>우두머리 <b>천년 나무</b>, 60분마다</p><p class="get"><img class="px" src="img/s_seed.png" alt=""><span><b>천년 장비</b>체력 20% 더, 때릴 때마다 회복</span></p></li>
+      <li><img src="img/f_storm.webp" width="880" height="520" loading="lazy" alt="우레 고원에서 만난 우두머리 우레 사자"><h5>우레 고원</h5><p>우두머리 <b>우레 사자</b>, 60분마다</p><p class="get"><img class="px" src="img/s_mane.png" alt=""><span><b>우레 장비</b>공격력 13%, 급소 확률 7% 더</span></p></li>
+      <li><img src="img/f_isle.webp" width="880" height="520" loading="lazy" alt="현무 섬에서 만난 우두머리 현무"><h5>현무 섬</h5><p>우두머리 <b>현무</b>, 60분마다</p><p class="get"><img class="px" src="img/s_shell.png" alt=""><span><b>현무 장비</b>피해 20% 덜, 한 번 되살아나기</span></p></li>
+    </ul></div>
+  <div class="rk"><h5 class="n">5차 승급<small>레벨 50</small></h5>
+    <ul>
+      <li><img src="img/f_iron.webp" width="880" height="520" loading="lazy" alt="불가사리 굴에서 만난 우두머리 불가사리"><h5>불가사리 굴</h5><p>우두머리 <b>불가사리</b>, 90분마다</p><p class="get"><img class="px" src="img/s_ingot.png" alt=""><span><b>불가사리 장비</b>공격력 16% 더, 우두머리에게 더 세게</span></p></li>
+      <li><img src="img/f_galaxy.webp" width="880" height="520" loading="lazy" alt="은하수 벌판에서 만난 우두머리 천마"><h5>은하수 벌판</h5><p>우두머리 <b>천마</b>, 90분마다</p><p class="get"><img class="px" src="img/s_starw.png" alt=""><span><b>천마 장비</b>비기 30%, 주문 15% 더 자주</span></p></li>
+      <li><img src="img/f_phoenix.webp" width="880" height="520" loading="lazy" alt="주작의 둥지에서 만난 우두머리 주작"><h5>주작의 둥지</h5><p>우두머리 <b>주작</b>, 120분마다</p><p class="get"><img class="px" src="img/s_flame.png" alt=""><span><b>주작 장비</b>공격력 12%, 체력 15% 더, 한 번 되살아나기</span></p></li>
+    </ul></div>
 </div></section>
 
 <section><div class="w">
