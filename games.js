@@ -323,6 +323,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-6%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b8%8c-602-%ec%9e%90%ec%a0%95/'
   },
   {
+    id: 'world', kind: 'world', label: '6학년 사회 세계 지리', grades: [6], subject: 'social', status: 'open',
+    title: '눈 떠 보니 어딘가',
+    subtitle: '여기는 지구 어디쯤일까?',
+    summary: '낯선 곳에서 눈을 떠, 둘레를 살펴 어디인지 알아내는 세계 지리 게임입니다. 사방이 이어진 3D 풍경에서 막대 그림자로 위도를, 서울 시계로 경도를 좁히고 땅 모양과 집, 동식물을 단서로 모읍니다. 지구본에서 아닌 곳을 지우고 핀을 꽂으면, 그곳이 왜 그런 모습인지와 나라의 모양, 크기가 나옵니다. 일곱 대륙 스물네 곳을 다니며, 장소를 숨겨 친구에게 문제로 낼 수도 있습니다.',
+    units: ['6-1 지구, 대륙 그리고 국가들', '6-2 세계의 자연환경'],
+    time: '40분(두세 곳)',
+    teacherTip: '첫 시간은 제주 한 곳을 큰 화면으로 함께 풀며 그림자와 서울 시계 읽는 법을 익히고, 그다음 [여행 고르기]에서 같은 묶음을 열어 둘이 함께 풀게 해 주세요. [우리 반 함께]로 방을 열면 모두 같은 곳에서 눈을 뜨고, 꽂은 핀을 큰 화면에서 한꺼번에 공개할 수 있습니다. 3D로 그리는 게임이라 오래된 기기에서는 열리지 않을 수 있으니 수업에 쓸 기기로 먼저 확인해 주세요. 가입은 없고, 별명에는 실명을 쓰지 않게 해 주세요.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/world/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/world/guide/'
+  },
+  {
     id: 'sci61', grade: 6, semester: 1, subject: 'science', status: 'open',
     title: '하루섬 관측대',
     subtitle: '멈춰 버린 하루',
