@@ -18,7 +18,14 @@ window.SITE_CONFIG = {
      access   : 접속할 때 필요한 것
      guideUrl : 선생님용 사용방법 그림 주소
      guideLabel : 설명서 버튼에 쓸 이름 (비우면 '선생님용 사용방법') */
-/* 카드는 아래 적힌 순서대로 나옵니다. 시작 학년 순서로 놓고, 같은 학년 안에서는 수학, 국어, 사회, 과학, 실과, 음악, 영어 순서입니다. */
+/* 과목 이름과 순서: 교육과정의 교과 순서입니다. 과목 단추, 드롭다운, 카드, 검색용 목록이 모두 이 순서를 따릅니다. */
+window.ESCAPE_SUBJECTS = {
+  korean: '국어', social: '사회', moral: '도덕', math: '수학', science: '과학',
+  practical: '실과', pe: '체육', music: '음악', art: '미술', english: '영어'
+};
+
+/* 카드 순서는 파일 맨 끝에서 자동으로 맞춥니다. 새 게임은 아무 자리에나 넣어도 됩니다.
+   1~6학년 전체용 게임 → 시작 학년 → 교과 순서 → 학기 순서이고, 모두 같으면 아래 적힌 순서입니다. */
 window.ESCAPE_GAMES = [
   {
     id: 'mathrpg', kind: 'rpg', label: '1~6학년 수학 RPG', grades: [1, 2, 3, 4, 5, 6], status: 'open',
@@ -401,3 +408,16 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-6%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ea%b3%bc%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ed%95%98%eb%a3%a8%ec%84%ac-%ea%b4%80%ec%b8%a1%eb%8c%80-%ea%b8%b0/'
   }
 ];
+
+(function () {
+  const order = Object.keys(window.ESCAPE_SUBJECTS);
+  const rank = g => {
+    const s = order.indexOf(g.subject || 'math');
+    const first = g.grades ? (g.grades.length === 6 ? 0 : Math.min(...g.grades)) : g.grade;
+    return [first, s < 0 ? order.length : s, g.semester || 9];
+  };
+  window.ESCAPE_GAMES = window.ESCAPE_GAMES
+    .map((g, i) => ({ g, k: [...rank(g), i] }))
+    .sort((a, b) => { const n = a.k.findIndex((v, i) => v !== b.k[i]); return n < 0 ? 0 : a.k[n] - b.k[n]; })
+    .map(x => x.g);
+})();

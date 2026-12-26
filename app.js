@@ -7,10 +7,11 @@
 
   const TEACHER_KEY = 'playland_escape_teacher_v1';
 
-  /* 과목: subject가 없는 게임은 수학으로 봅니다. */
-  const SUBJECT_NAMES = { korean: '국어', math: '수학', social: '사회', science: '과학', practical: '실과', music: '음악', art: '미술', english: '영어' };
+  /* 과목: 이름과 순서는 games.js의 ESCAPE_SUBJECTS에 있습니다. subject가 없는 게임은 수학으로 봅니다. */
+  const SUBJECT_NAMES = window.ESCAPE_SUBJECTS || {};
   const subjOf = g => (g && g.subject) || 'math';
   const subjName = g => SUBJECT_NAMES[subjOf(g)] || '수학';
+  const subjRank = g => { const i = Object.keys(SUBJECT_NAMES).indexOf(subjOf(g)); return i < 0 ? 99 : i; };
 
   /* 방탈출이 아닌 게임(games.js의 kind)과 여러 학년용 게임(grades) */
   const isEscape = g => !g.kind;
@@ -141,7 +142,7 @@
   /* ---------- 필터링 및 게임 카드 렌더링 ---------- */
   function getFilteredGames() {
     const q = state.query.trim().toLowerCase();
-    return GAMES.filter(g => {
+    const list = GAMES.filter(g => {
       if (state.subject !== 'all' && subjOf(g) !== state.subject) return false;
       if (state.grade !== 'all' && !(g.grades || [g.grade]).map(String).includes(String(state.grade))) return false;
       if (state.sem !== 'all' && !g.grades && String(g.semester) !== String(state.sem)) return false;
@@ -160,6 +161,8 @@
       }
       return true;
     });
+    /* 학년을 고르면 시작 학년과 상관없이 교과 순서로만 늘어놓습니다. */
+    return state.grade === 'all' ? list : list.sort((a, b) => subjRank(a) - subjRank(b));
   }
 
   function buildFallbackHtml(g) {
@@ -362,7 +365,7 @@
 
   /* ---------- 과목 필터 자동 생성 ----------
      games.js에 실제로 들어 있는 과목만 SUBJECT_NAMES 순서대로 칩·드롭다운에 넣습니다.
-     새 과목을 추가할 때는 SUBJECT_NAMES에 이름만 넣으면 됩니다. */
+     새 과목을 추가할 때는 games.js의 ESCAPE_SUBJECTS에 넣으면 됩니다. */
   function buildSubjectFilters() {
     const present = new Set(GAMES.map(subjOf));
     const subjects = Object.keys(SUBJECT_NAMES).filter(k => present.has(k));
