@@ -75,7 +75,8 @@ window.ESCAPE_GAMES = [
     teacherTip: '집에서 각자 하는 게임입니다. 별명과 숫자 네 자리만 정하면 기록이 쌓이고, 다른 기기에서도 이어서 할 수 있습니다. 별명은 순위표에 보이니 실명은 쓰지 않도록 안내해 주세요. 처음 하는 학생에게는 놀이 설명서를 먼저 보여 주면 좋습니다.',
     playUrl: 'https://말꽃의나라.enn.kr',
     guideUrl: 'https://playland90.github.io/escapegamepage/play/malkkot/guide/',
-    guideLabel: '놀이 설명서'
+    guideLabel: '놀이 설명서',
+    blogUrl: 'https://playland.kr/%eb%a7%90%ea%bd%83%ec%9d%98%eb%82%98%eb%9d%bc-%eb%8c%80%ea%b7%9c%eb%aa%a8-%ec%97%85%eb%8d%b0%ec%9d%b4%ed%8a%b8-%eb%a0%88%eb%b2%a8-50%ea%b3%bc-%ec%83%81%ea%b8%89-%ec%82%ac%eb%83%a5%ed%84%b0-%ec%97%b4/'
   },
   {
     id: 'math11', grade: 1, semester: 1, status: 'open',
