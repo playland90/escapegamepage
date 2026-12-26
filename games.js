@@ -190,6 +190,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ec%98%81%ec%96%b4-%eb%8b%a8%ec%96%b4%ea%b2%8c%ec%9e%84-%ec%98%81%eb%8b%a8%ec%96%b4-%ed%83%80%ec%9b%8c-%eb%94%94%ed%8e%9c%ec%8a%a4-%eb%8b%a8%ec%96%b4%eb%a5%bc-%eb%a7%9e/'
   },
   {
+    id: 'tactics', kind: 'pe', label: '5~6학년 체육 작전', grades: [5, 6], subject: 'pe', status: 'open',
+    title: '빈 곳으로 뛰어!',
+    subtitle: '지금 말고, 곧 비게 될 곳은 어디일까?',
+    summary: '책을 펼치면 솟아오르는 종이 경기장에서 선수가 뛸 길과 공 보낼 곳을 손가락으로 긋는 영역형 작전 게임입니다. 시작을 누르면 상대까지 모두 한꺼번에 움직여서, 지금 빈 곳이 아니라 곧 비게 될 곳을 읽어야 합니다. 공격과 막기 훈련 18문제, 습관이 다른 다섯 팀과 겨루는 종이컵 대회, 둘이 하는 대결이 있습니다. 주고 달리기나 미끼 되기를 실제로 해내면 게임이 알아보고 작전 수첩에 붙여 줍니다.',
+    units: ['빈 곳으로 움직이기', '패스와 공간 만들기', '수비와 상대 읽기'],
+    time: '40분(1차시)부터',
+    teacherTip: '체육관에 가기 전 교실에서 먼저 하면 좋습니다. 시작을 누르기 전에 “상대는 어디로 움직일까?”를 가리키게 해 보세요. [작전판]에서 모둠 작전을 짜서 큰 화면으로 보여 준 다음, 같은 규칙으로 몸으로 해 볼 수 있습니다. 설정에서 [모두 열기]를 켜면 원하는 문제부터 할 수 있습니다. 기록은 사용한 기기에만 저장되고, 가입은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/tactics/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/tactics/guide/'
+  },
+  {
     id: 'math41', grade: 4, semester: 1, status: 'open',
     title: '루미몬 원정대: 잠든 5개의 별빛 배지',
     subtitle: '다섯 친구와 파트너 루미몬의 유적 모험',
