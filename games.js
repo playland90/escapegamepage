@@ -213,6 +213,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/sharedearth/guide/'
   },
   {
+    id: 'orgel', kind: 'moral', label: '5~6학년 도덕 규칙 만들기', grades: [5, 6], subject: 'moral', status: 'open',
+    title: '누가 될지 몰라!',
+    subtitle: '내가 누가 되어도 괜찮은 규칙은 무엇일까?',
+    summary: '나무 인형 여섯이 사는 오르골 마을의 규칙을 정하는 게임입니다. 태엽을 감기 전까지는 내가 누가 될지 몰라서, 누가 되어도 괜찮은 규칙을 찾아야 합니다. 케이크 자르기, 놀이터 고치기, 소음, 소문 같은 일 여덟 가지와 사정이 바뀐 둘째 막 여덟 가지가 있습니다. 내가 정한 규칙이 무대에서 그대로 벌어지고, 억울한 사람의 악기는 오르골에서 빠집니다.',
+    units: ['공정한 규칙 만들기', '인권과 다양성 존중', '서로의 사정 듣기'],
+    time: '40분(1차시)부터',
+    teacherTip: '태엽을 감기 전에 “누가 되면 가장 힘들까?”를 먼저 이야기하게 해 보세요. 모둠이라면 한 사람이 두건을 하나씩 벗기고 그 주민의 말을 읽습니다. 결과 화면의 규칙 번호를 다른 모둠과 바꾸면 서로의 규칙으로 살아 볼 수 있습니다. 설정에서 [모든 일 열기]를 켜면 필요한 일만 골라 할 수 있습니다. 기록은 사용한 기기에만 저장되고, 가입은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/orgel/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/orgel/guide/'
+  },
+  {
     id: 'tactics', kind: 'pe', label: '5~6학년 체육 작전', grades: [5, 6], subject: 'pe', status: 'open',
     title: '빈 곳으로 뛰어!',
     subtitle: '지금 말고, 곧 비게 될 곳은 어디일까?',
