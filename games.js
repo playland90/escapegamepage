@@ -311,6 +311,17 @@ window.ESCAPE_GAMES = [
     playUrl: 'https://4학년2학기과학.enn.kr'
   },
   {
+    id: 'forest', kind: 'eco', label: '4학년 과학 생물과 환경', grades: [4], subject: 'science', status: 'open',
+    title: '톡, 하나를 놓으면',
+    subtitle: '여우 한 마리가 숲을 어떻게 바꿀까?',
+    summary: '유리 덮개 속 양털 숲에 생물을 놓거나 데려가며 먹이 그물을 알아보는 실험 게임입니다. 수가 어떻게 변할지 손가락으로 곡선을 그려 짐작하고, 숲이 2년 동안 스스로 바뀌는 모습과 견줍니다. 실험 열두 가지, 망가진 숲 되살리기 여섯 가지, 마음껏 꾸미는 내 숲이 있고, 먹는 모습을 찾아 누르면 먹이 그물 수첩에 실이 이어집니다.',
+    units: ['먹이 사슬과 먹이 그물', '생물 요소와 비생물 요소', '생태계 보전'],
+    time: '40분(1차시)부터',
+    teacherTip: '놓기 전에 공책에 저마다 곡선을 그리고 까닭을 말하게 해 보세요. ‘토끼가 사라진 숲’ 하나와 둘을 이어서 하면 먹이 그물이 왜 튼튼한지 견줄 수 있습니다. 설정에서 [모두 열기]를 켜면 필요한 실험만 골라 할 수 있습니다. 숲은 실제를 아주 줄인 모형입니다. 기록은 사용한 기기에만 저장되고, 가입은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/forest/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/forest/guide/'
+  },
+  {
     id: 'math51', grade: 5, semester: 1, status: 'open',
     title: '코스모 501',
     subtitle: '표류하는 우주 정거장',
