@@ -201,6 +201,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ec%98%81%ec%96%b4-%eb%8b%a8%ec%96%b4%ea%b2%8c%ec%9e%84-%ec%98%81%eb%8b%a8%ec%96%b4-%ed%83%80%ec%9b%8c-%eb%94%94%ed%8e%9c%ec%8a%a4-%eb%8b%a8%ec%96%b4%eb%a5%bc-%eb%a7%9e/'
   },
   {
+    id: 'station', kind: 'listen', label: '3~6학년 영어 듣기', grades: [3, 4, 5, 6], subject: 'english', status: 'open',
+    title: '밤기차역 분실물 보관소',
+    subtitle: '손님 말을 듣고 물건을 찾아 줘요!',
+    summary: '밤기차역의 직원이 되어 동물 손님들이 잃어버린 물건을 찾아 주는 영어 듣기 게임입니다. 손님이 영어로 하는 말을 듣고, 색과 크기, 무늬, 개수, 잃어버린 곳과 요일 가운데 무엇을 물을지 골라 비슷한 물건 열두 개에서 하나를 가려냅니다. 3·4학년용 마을 노선과 5·6학년용 바다 노선에 여섯 밤씩 모두 열두 밤이 있고, 밤마다 새로운 표현이 나옵니다. 도와준 손님에게서는 영어 엽서가 옵니다.',
+    units: ['색·크기·무늬 묻고 답하기', '개수와 위치', '요일과 크기 비교', '짧은 쪽지 읽기'],
+    time: '한 밤 5분쯤',
+    teacherTip: '열두 밤이 처음부터 모두 열려 있으니 배우는 표현에 맞는 밤을 골라 주세요. 첫 밤은 큰 화면으로 함께 하며 “이 선반에서는 무엇을 먼저 물어야 할까?”를 이야기해 보면 좋습니다. 이어폰이 있으면 듣기에 집중하기 좋고, 어려워하는 학생은 [설정]에서 기다리는 시간을 없앨 수 있습니다. 기록은 사용한 기기에만 저장되고, 가입이나 이름 입력은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/station/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/station/guide/'
+  },
+  {
     id: 'sharedearth', kind: 'card', label: '4~6학년 환경 카드 게임', grades: [4, 5, 6], subject: 'science', status: 'open',
     title: '쉐어드 어스',
     subtitle: '카드 한 장이 지구의 온도를 바꾼다!',
