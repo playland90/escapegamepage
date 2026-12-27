@@ -344,6 +344,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/news/guide/'
   },
   {
+    id: 'geurimja', kind: 'play', label: '5~6학년 국어 이야기와 극', grades: [5, 6], subject: 'korean', status: 'open',
+    title: '그림자 극단',
+    subtitle: '대본을 읽고, 막을 올려라!',
+    summary: '옛이야기 대본에서 근거가 되는 말을 찾아 무대를 차리고, 색 한지로 만든 그림자 인형으로 공연하는 읽기 게임입니다. 때를 잘못 읽으면 한밤 이야기에 해가 쨍쨍하고, 바르게 읽으면 객석에 등불이 켜집니다. 〈호랑이와 곶감〉에서 배경을, 〈토끼의 재판〉에서 인물을, 〈의좋은 형제〉에서 사건을 읽습니다. 마지막에는 내가 겪은 일을 극본으로 써서 무대에 올립니다. 날마다 새 대본이 나오는 「오늘의 한 장면」과 친구들의 극본을 함께 보는 「우리 반 극장」도 있습니다.',
+    units: ['5-2 국어 6단원 「작품을 감상해요」', '6-2 국어 6단원 「시와 이야기로 표현해요」'],
+    time: '200분(5차시)',
+    teacherTip: '둘이 한 기기를 쓰며 한 사람은 대본을 읽고 한 사람은 공연하게 한 뒤 장마다 바꿔 주세요. 처음 화면의 「수업하기」에 다섯 차시 순서가 있고, 장면마다 바로 열 수 있습니다. 평가에는 등불의 수가 아니라 「기록장」의 근거와 까닭, 처음 쓴 극본과 고친 극본을 보세요. 「우리 반 극장」에서 번호를 열면 학생이 쓴 극본을 모아 볼 수 있고, 선생님이 읽은 글만 막을 올립니다. 가입이나 이름 입력은 없고 기록은 사용한 기기에만 남습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/geurimja/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/geurimja/guide/'
+  },
+  {
     id: 'imjin', kind: 'story', label: '5~6학년 사회 역사', grades: [5, 6], subject: 'social', status: 'open',
     title: '임진왜란, 네 사람의 7년',
     subtitle: '누구의 눈으로 볼까?',
