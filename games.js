@@ -54,6 +54,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/tteok/guide/'
   },
   {
+    id: 'whale', kind: 'balance', label: '1~6학년 과학 수평 잡기', grades: [1, 2, 3, 4, 5, 6], subject: 'science', status: 'open',
+    title: '기우뚱 고래섬',
+    subtitle: '섬이 기울기 전에 손님을 태워라!',
+    summary: '고래가 등에 진 섬에 동물 손님을 이쪽저쪽 태워 기울지 않게 바다를 건너는 균형 게임입니다. 무거운 손님은 나무 가까이, 가벼운 손님은 멀리 태우며 무게와 거리의 관계를 찾습니다. 항해는 세 바다에 열여덟 편이 있고, 뛰는 토끼와 미끄러지는 펭귄, 무게가 비밀인 너구리까지 손님마다 버릇이 다릅니다. 밧줄 퍼즐, 무게 알아내기, 둘이서 겨루기, 날마다 바뀌는 오늘의 도전, 고래섬 꾸미기도 있습니다.',
+    units: ['힘과 우리 생활', '수평 잡기로 무게 비교하기', '무게와 거리'],
+    time: '5분부터',
+    teacherTip: '3학년 1학기 과학 「힘과 우리 생활」에서는 1편과 2편을 큰 화면으로 함께 해 본 뒤, 짝과 [무게 알아내기]를 하면 한 차시로 알맞습니다. 곱셈을 배운 학년은 저울 단추를 켜고 양쪽의 셈을 견주어 보게 해 주세요. 항해는 처음부터 모두 열려 있습니다. 기록은 사용한 기기에만 저장되고, 가입이나 이름 입력은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/whale/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/whale/guide/'
+  },
+  {
     id: 'geomgaek', kind: 'action', label: '1~6학년 맞춤법', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', status: 'open',
     title: '띄어쓰기 검객',
     subtitle: '붙어 있는 문장을 베어라!',
