@@ -65,6 +65,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/whale/guide/'
   },
   {
+    id: 'giant', kind: 'chance', label: '1~6학년 수학 가능성', grades: [1, 2, 3, 4, 5, 6], subject: 'math', status: 'open',
+    title: '에취! 거인의 주머니',
+    subtitle: '재채기하기 전에 멈출 수 있을까?',
+    summary: '잠든 거인의 주머니에서 마을 물건을 하나씩 꺼내는 게임입니다. 꺼낼수록 점수가 커지지만, 깃털이 나올 때마다 간지럼이 올라 7이 되면 재채기와 함께 모두 날아갑니다. 주머니 속에 무엇이 남았는지 다 보이므로, 남은 것을 세어 가능성을 따지고 언제 멈출지 정합니다. 능력이 다른 물건 열일곱 가지와 밤마다 달라지는 일이 있어 판마다 새롭습니다. 혼자 하는 일곱 밤, 날마다 바뀌는 오늘의 주머니, 넷까지 하는 겨루기, 큰 화면 하나로 하는 반 전체 놀이가 있습니다.',
+    units: ['평균과 가능성', '가능성을 말과 수로 나타내기', '분수로 나타내기', '세기와 더하기'],
+    time: '5분부터',
+    teacherTip: '5·6학년 수학 「평균과 가능성」에서는 [반 전체 놀이]를 세 밤 해 본 뒤, [따져 보기]로 가능성을 말로 나타내고 [혼자 하는 일곱 밤]에서 예상과 실제를 견주면 한 차시로 알맞습니다. 반 전체 놀이는 큰 화면 하나면 되고 학생 기기가 필요 없습니다. 따져 보기 문제는 학년에 따라 세기, 분수, 말로 고를 수 있습니다. 기록은 사용한 기기에만 저장되고, 가입이나 이름 입력은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/giant/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/giant/guide/'
+  },
+  {
     id: 'geomgaek', kind: 'action', label: '1~6학년 맞춤법', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', status: 'open',
     title: '띄어쓰기 검객',
     subtitle: '붙어 있는 문장을 베어라!',
