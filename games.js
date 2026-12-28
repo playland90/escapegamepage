@@ -87,6 +87,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%eb%a7%9e%ec%b6%a4%eb%b2%95%ea%b2%8c%ec%9e%84-%eb%9d%84%ec%96%b4%ec%93%b0%ea%b8%b0-%ea%b2%80%ea%b0%9d-%eb%b6%99%ec%96%b4-%ec%9e%88%eb%8a%94-%eb%ac%b8%ec%9e%a5%ec%9d%84/'
   },
   {
+    id: 'gommun', kind: 'puzzle', label: '1~6학년 한글 글자 퍼즐', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', status: 'open',
+    title: '곰을 뒤집으면 문',
+    subtitle: '글자를 돌리고 뒤집어 길을 열어라!',
+    summary: '길을 막은 곰을 뒤집으면 문이 되어 열립니다. 가운뎃소리를 돌리고, 획을 더하고, 받침을 옮겨 새 낱말을 만들면 그 낱말이 정말로 나타나 일을 합니다. 물은 불을 끄고, 곰은 밥을 먹고 떠나고, 말은 강을 뛰어넘습니다. 네 세계 40판을 풀며 낱말 75개를 모으고, 글자 공방에서는 마음대로 글자를 만들어 봅니다. 새로 만든 낱말과 문장은 소리로 읽어 줍니다.',
+    units: ['글자의 짜임', '받침이 있는 글자', '자음자와 모음자', '낱말의 뜻'],
+    time: '10분부터',
+    teacherTip: '바꾸기 전에 “돌리면 무슨 글자가 될까?”를 먼저 말하게 해 보세요. 막히면 [도와줘]를 누르면 됩니다. 처음에는 바꿀 글자만, 한 번 더 누르면 방법까지 알려 줍니다. 고학년은 설정에서 [모든 판 열기]를 켜고 [글자들의 밤]부터 도전해도 좋습니다. 기록은 사용한 기기에만 저장되고, 가입은 없습니다. 설명서에 40판 풀이가 있습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/gommun/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/gommun/guide/'
+  },
+  {
     id: 'malkkot', kind: 'rpg', label: '1~6학년 낱말 RPG', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', status: 'open',
     title: '말꽃의 나라',
     subtitle: '낱말을 익혀 영웅으로 자라라!',
