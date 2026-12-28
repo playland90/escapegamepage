@@ -55,7 +55,7 @@ function CutieVoice(emit) {
   function stop() { run = false; mic = false; clearInterval(tm); Array.from(P.keys()).forEach(shut); if (stream) stream.getTracks().forEach(function (t) { t.onended = null; t.stop(); }); stream = me = null; if (G) { clearInterval(G.tm); G = null; } if (ctx) { ctx.onstatechange = null; ctx.close().catch(function () {}); ctx = null; } }
   function tick() { if (Date.now() - seen > 75000) { stop(); return; } var o = {}; P.forEach(function (e, id) { o[id] = e.mute ? 0 : level(e.an); }); emit({ k: 'lv', me: mic ? (G && ctx && ctx.state === 'running' ? G.lv : level(me)) : 0, l: o }); }
   return async function (m) {
-    seen = Date.now(); if (m.k === 'start') { stop(); run = true; var why = await ask(); if (!run) { stop(); return; } tm = setInterval(tick, 130); emit({ k: 'on', why: why }); }
+    seen = Date.now(); if (m.k === 'start') { stop(); run = true; /* ear: 듣기만 하는 연결은 마이크를 묻지 않는다 */ var why = m.ear ? '' : await ask(); if (!run) { stop(); return; } tm = setInterval(tick, 130); emit({ k: 'on', why: why }); }
     else if (m.k === 'stop') stop(); else if (!run) return; else if (m.k === 'out') heard(m.v); else if (m.k === 'mic') { var w = ''; if (m.on) { w = await ask(); if (!run) { stop(); return; } } mic = !!m.on && !w; if (track()) track().enabled = mic; emit({ k: 'mic', on: mic, why: w }); }
     else if (m.k === 'offer') offer(m.id, m.sid); else if (m.k === 'sig') got(m); else if (m.k === 'shut') shut(m.id); else if (m.k === 'mute') { var e = P.get(m.id); if (e) { e.mute = !!m.on; if (e.au) e.au.muted = e.mute; } }
     else if (m.k === 'play') { if (ctx && ctx.state !== 'running') ctx.resume().catch(function () {}); P.forEach(function (q) { if (q.au && q.au.paused) q.au.play().catch(function () {}); }); }
@@ -67,7 +67,7 @@ function CutieVoice(emit) {
   function inside(w) { try { for (var i = 0; w && i < 5; i++) { if (w === frame.contentWindow) return true; if (w === w.parent) return false; w = w.parent; } } catch (e) {} return false; }
   window.addEventListener('message', function (e) {
     var m = e.data; if (!m || m.cutie !== 'voice' || !/^https:\/\/[a-z0-9-]+\.googleusercontent\.com$/.test(e.origin) || !inside(e.source)) return;
-    if (m.k === 'hello') { if (eng && to !== e.source) eng({ k: 'stop' }); to = e.source; org = e.origin; to.postMessage({ cutie: 'voice', k: 'hi' }, org); return; }
+    if (m.k === 'hello') { if (eng && to !== e.source) eng({ k: 'stop' }); to = e.source; org = e.origin; to.postMessage({ cutie: 'voice', k: 'hi', v: 2 }, org); return; }
     if (e.source !== to) return;
     if (!eng) eng = CutieVoice(function (o) { o.cutie = 'voice'; try { to.postMessage(o, org); } catch (x) {} });
     eng(m);
