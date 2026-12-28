@@ -399,6 +399,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/geurimja/guide/'
   },
   {
+    id: 'dig', kind: 'dig', label: '5학년 사회 유적과 유물', grades: [5], subject: 'social', status: 'open',
+    title: '살살 파면 옛날이 나온다',
+    subtitle: '이 돌은 누가, 왜 깨뜨렸을까?',
+    summary: '꽃삽과 붓으로 땅을 파서 유물을 꺼내고, 흙을 털고, 깨진 조각을 맞추는 유적 발굴 게임입니다. 단서를 찾아 쓰임새를 짐작하고 어떤 단서가 그 짐작을 받쳐 주는지도 고릅니다. 유물을 제 주인에게 건네면 흙빛 마을이 되살아납니다. 구석기 시대 전곡리부터 조선 시대 한양까지 유적 아홉 곳과 유물 스물일곱 점이 있고, 유물마다 참고한 자료를 볼 수 있습니다.',
+    units: ['유적과 유물로 살펴본 옛사람들의 생활'],
+    time: '유적 한 곳 10~15분',
+    teacherTip: '유물 이름을 알려 주기 전에 무엇에 쓴 것인지 먼저 말하게 해 보세요. 모둠마다 다른 유적을 맡아 짐작과 근거를 소개하면 좋습니다. 유적은 처음부터 모두 열려 있어 배우는 시대만 골라 할 수 있습니다. 마을과 사람들의 모습은 상상을 보탠 것입니다. 기록은 사용한 기기에만 저장되고, 가입은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/dig/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/dig/guide/'
+  },
+  {
     id: 'imjin', kind: 'story', label: '5~6학년 사회 역사', grades: [5, 6], subject: 'social', status: 'open',
     title: '임진왜란, 네 사람의 7년',
     subtitle: '누구의 눈으로 볼까?',
