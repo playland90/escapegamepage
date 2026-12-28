@@ -421,6 +421,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/geurimja/guide/'
   },
   {
+    id: 'myth', kind: 'myth', label: '5~6학년 국어 우리 신화', grades: [5, 6], subject: 'korean', status: 'open',
+    title: '할머니가 잊어버린 신들',
+    subtitle: '솥 속으로 들어가 신화를 되찾아라!',
+    summary: '할머니가 이야기를 하나씩 잊을 때마다 집을 지키던 신들도 흐려집니다. 손주 솔이가 되어 솥 속으로 들어가 우리나라 신화를 직접 겪고, 되찾은 이야기를 할머니께 다시 들려드리는 이야기 게임입니다. 부엌을 지키는 조왕할망, 해와 달을 쏜 소별왕, 사계절의 땅을 찾아간 오늘이, 곡식의 씨앗을 가져온 자청비, 저승차사 강림, 바리데기까지 일곱 장이 이어집니다. 말에서 수상한 데를 찾아 증거로 밝히고, 학 타기, 활쏘기, 염라대왕과 장단 겨루기 같은 놀이를 합니다. 신화책에서 전해 오는 대목과 지어낸 대목을 견주어 볼 수 있습니다.',
+    units: ['인물·사건·배경 파악하기', '단서로 인물 알아내기', '인물의 선택과 마음', '이야기 간추리기'],
+    time: '한 장 20분쯤',
+    teacherTip: '한 차시에 한 장씩 하면 알맞고, 설정에서 [모든 장 열기]를 켜면 원하는 장부터 할 수 있습니다. 장을 마치면 [내 기록 남기기]에서 까닭이 되는 장면을 고르고 한 줄을 쓰게 해 주세요. 3장과 6장은 부모와 떨어져 자란 아이의 이야기이고 5장과 6장은 죽음과 저승을 다루니, 설명서의 [먼저 살펴 주세요]를 미리 읽어 보시면 좋습니다. 기록은 사용한 기기에만 저장되고, 가입은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/myth/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/myth/guide/'
+  },
+  {
     id: 'dig', kind: 'dig', label: '5학년 사회 유적과 유물', grades: [5], subject: 'social', status: 'open',
     title: '살살 파면 옛날이 나온다',
     subtitle: '이 돌은 누가, 왜 깨뜨렸을까?',
