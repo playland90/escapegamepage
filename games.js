@@ -487,6 +487,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/light/guide/'
   },
   {
+    id: 'nalssi', kind: 'weather', label: '5~6학년 과학 날씨', grades: [5, 6], subject: 'science', status: 'open',
+    title: '날씨 한 병 주세요',
+    subtitle: '유리병에 이슬, 안개, 구름을 빚어라!',
+    summary: '날씨 가게의 주인이 되어 손님이 주문한 날씨를 유리병에 빚습니다. 주전자로 수증기를 넣고 얼음으로 아래를 식히면 이슬과 안개가, 위를 식히면 구름이 피어오릅니다. 넷째 날에는 두 병을 이어 기압 차이로 바람을 불게 합니다. 호수, 산골, 바닷가 마을을 돌며 주문 16개를 맞추고, 주문마다 까닭을 묻는 문제를 하나씩 풉니다.',
+    units: ['이슬, 안개, 구름', '습도와 응결', '기상 요소와 생활', '고기압과 저기압', '바람'],
+    time: '10분부터',
+    teacherTip: '얼음을 올리기 전에 “어디를 식히면 될까?”를 먼저 예상하게 해 보세요. 막히면 [힌트]가 까닭과 할 일을 알려 주고, 초록 화살표가 쓸 도구를 가리킵니다. 설정에서 [모든 주문 열기]를 켜면 고기압과 저기압을 다루는 넷째 날부터 할 수 있습니다. 기록은 사용한 기기에만 저장되고, 가입은 없습니다. 설명서에 주문 16개 풀이가 있습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/nalssi/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/nalssi/guide/'
+  },
+  {
     id: 'robot', kind: 'lab', label: '5~6학년 실과 인공지능', grades: [5, 6], subject: 'practical', status: 'open',
     title: '엉뚱 로봇 뭉치',
     subtitle: '뭉치는 왜 까만 고양이를 틀렸을까?',
