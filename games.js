@@ -245,6 +245,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/station/guide/'
   },
   {
+    id: 'big', kind: 'reading', label: '3~4학년 영어 문장', grades: [3, 4], subject: 'english', status: 'open',
+    title: '빅 좀 빌려 줘!',
+    subtitle: '낱말을 바꾸면 그림이 바뀌는 영어 그림책',
+    summary: '적힌 대로 그림이 바뀌는 영어 그림책 속에서 책벌레 꼬물이의 길을 열어 주는 영어 문장 읽기 게임입니다. big과 small 같은 낱말 카드를 서로 바꾸고 문장을 읽으면 돼지가 작아지고 코끼리가 날아오릅니다. 잉크 방울 블롯이 카드를 바꿔치기하는 쪽, 들은 대로 만드는 쪽, 빈칸을 채우며 달리는 쪽이 이어지는 그림책 여섯 권 서른 쪽입니다. 우스운 장면은 사진으로 남고, 아는 낱말이 늘면 꼬물이가 자랍니다.',
+    units: ['is와 모양·느낌 낱말', 'can으로 할 수 있는 일 말하기', 'like로 좋아하는 것 말하기', 'in·on·under로 위치 말하기'],
+    time: '5분부터',
+    teacherTip: '첫 쪽은 큰 화면으로 함께 하며 [읽어 줘!]를 누르기 전에 “읽으면 어떤 그림이 될까?”를 먼저 말해 보게 하세요. 1~3권은 3학년 2학기부터, 4~6권은 4학년에 알맞습니다. 읽기를 어려워하는 학생은 [설정]에서 [듣고 읽기]로 바꾸면 문장을 먼저 들을 수 있습니다. 끝나면 사진첩에서 가장 우스운 장면의 문장을 공책에 옮겨 쓰게 해 보세요. 기록은 사용한 기기에만 저장되고, 가입이나 이름 입력은 없습니다. 설명서에 서른 쪽 풀이가 있습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/big/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/big/guide/'
+  },
+  {
     id: 'sharedearth', kind: 'card', label: '4~6학년 환경 카드 게임', grades: [4, 5, 6], subject: 'science', status: 'open',
     title: '쉐어드 어스',
     subtitle: '카드 한 장이 지구의 온도를 바꾼다!',
