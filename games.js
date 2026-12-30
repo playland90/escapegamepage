@@ -245,6 +245,17 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/station/guide/'
   },
   {
+    id: 'spell', kind: 'action', label: '2~6학년 국어 꾸미는 말', grades: [2, 3, 4, 5, 6], subject: 'korean', status: 'open',
+    title: '엄청 크고 통통 튀는 불덩이',
+    subtitle: '낱말을 붙일수록 주문이 엉뚱해진다!',
+    summary: '꾸미는 말을 하나씩 붙여 주문을 길게 만드는 마법 액션 게임입니다. ‘불덩이’에 ‘엄청 큰’을 붙이면 정말 커지고, ‘통통 튀는’을 붙이면 튀어 다닙니다. 심통 난 채소가 몰려오면 피하면서 사탕을 모아 낱말을 고르고, 길어진 주문을 크게 외쳐 우두머리를 달랩니다. 채소밭, 얼음 나라, 부엌, 구름 나라 네 곳에서 꾸미는 말 스무 가지와 주인공 여덟 가지, 둘이 만나면 새 마법이 되는 짝꿍 서른 가지를 찾습니다.',
+    units: ['꾸며 주는 말', '흉내 내는 말', '문장 길게 만들기'],
+    time: '한 판 3~4분',
+    teacherTip: '배움보다 재미에 무게를 둔 게임이라 쉬는 시간이나 수업 앞뒤 활동으로 알맞습니다. 두세 판 한 뒤 [주문 공책]에 남은 주문을 공책에 옮겨 쓰고 꾸미는 말에 밑줄을 긋게 해 보세요. 게임에 없는 말로 나만의 주문을 지어 그림으로 그려도 좋습니다. ‘뿡뿡 방귀 뀌는’처럼 우스운 말이 나옵니다. 기록은 사용한 기기에만 저장되고, 가입이나 이름 입력은 없습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/spell/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/spell/guide/'
+  },
+  {
     id: 'big', kind: 'reading', label: '3~4학년 영어 문장', grades: [3, 4], subject: 'english', status: 'open',
     title: '빅 좀 빌려 줘!',
     subtitle: '낱말을 바꾸면 그림이 바뀌는 영어 그림책',
