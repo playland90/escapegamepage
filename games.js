@@ -320,7 +320,8 @@ window.ESCAPE_GAMES = [
     time: '하루 5분씩 한 학기',
     teacherTip: '반 코드를 하나 정해 알려 주면 같은 반 코드끼리 이웃 마을이 됩니다. 학생은 닉네임과 숫자 네 자리 비밀번호로 들어오며 진짜 이름은 받지 않습니다. 실제 하루가 마을의 한 계절이고 기운은 두 시간에 하나씩 찹니다. 기운이 없을 때는 [할 일]에서 물음을 풀게 해 주세요. 반 코드를 알려 주시면 그 반만 한 계절은 몇 시간, 기운 하나는 몇 분으로 할지 따로 정해 드립니다. 시대가 바뀔 때 역사책의 「새로 생긴 일」에서 좋아진 점과 아쉬운 점을 함께 읽어 보세요. 순위는 매기지 않습니다.',
     playUrl: 'https://playland90.github.io/escapegamepage/play/village/',
-    guideUrl: 'https://playland90.github.io/escapegamepage/play/village/guide/'
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/village/guide/',
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-34%ed%95%99%eb%85%84-%ec%82%ac%ed%9a%8c%ea%b2%8c%ec%9e%84-%ec%98%9b%eb%82%a0%ea%b3%bc-%ec%98%a4%eb%8a%98%eb%82%a0%ec%9d%98-%ec%83%9d%ed%99%9c-%eb%aa%a8%ec%8a%b5-%e3%80%8c/'
   },
   {
     id: 'boss', kind: 'sim', label: '4·6학년 사회 경제', grades: [4, 6], subject: 'social', status: 'open',
