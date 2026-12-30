@@ -418,7 +418,8 @@ window.ESCAPE_GAMES = [
     time: '5차시(한 차시에 한 호)',
     teacherTip: '둘이 한 기기를 쓰며 한 명은 누르고 한 명은 무엇을 왜 확인할지 말하게 해 보세요. [설정]의 선생님용에서 모든 호를 열면 수업 차시에 맞춰 바로 들어갈 수 있습니다. 차시 끝에 나오는 취재 기록에서 처음 판단과 까닭을 살펴볼 수 있습니다. 기록은 사용한 기기에만 저장되니, 다른 기기에서 이어서 하려면 이어하기 번호를 공책에 적게 해 주세요. 쓴 글은 번호로 옮겨지지 않습니다. 가입이나 이름 입력은 없습니다.',
     playUrl: 'https://playland90.github.io/escapegamepage/play/news/',
-    guideUrl: 'https://playland90.github.io/escapegamepage/play/news/guide/'
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/news/guide/',
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ea%b0%80%ec%a7%9c%eb%89%b4%ec%8a%a4-%ed%8c%90%eb%b3%84-%ea%b2%8c%ec%9e%84-5%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ea%b5%ad%ec%96%b4-%eb%a7%a4%ec%b2%b4-%eb%8b%a8%ec%9b%90/'
   },
   {
     id: 'geurimja', kind: 'play', label: '5~6학년 국어 이야기와 극', grades: [5, 6], subject: 'korean', status: 'open',
