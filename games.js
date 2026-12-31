@@ -448,6 +448,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ea%b0%80%ec%a7%9c%eb%89%b4%ec%8a%a4-%ed%8c%90%eb%b3%84-%ea%b2%8c%ec%9e%84-5%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ea%b5%ad%ec%96%b4-%eb%a7%a4%ec%b2%b4-%eb%8b%a8%ec%9b%90/'
   },
   {
+    id: 'bal', kind: 'idiom', label: '6학년 국어 관용 표현', grades: [6], subject: 'korean', status: 'open',
+    title: '발이 넓어서 살았다!',
+    subtitle: '말 한마디를 몸에 찍을까, 사람에게 건넬까?',
+    summary: '관용 표현의 글자 뜻과 속뜻을 둘 다 써서 길을 여는 찰흙 마을 퍼즐 게임입니다. ‘손이 크다’를 몸에 찍으면 정말 왕손이 되어 밤송이를 막고, 사연을 들려주는 마을 사람에게 건네면 씀씀이가 넉넉하다는 속뜻으로 통합니다. 엉뚱한 말을 건네면 마을에 우스운 소동이 벌어집니다. 길 열두 개를 걸으며 잔치 준비물을 모으고 관용 표현 19가지를 익힙니다. 내 경험을 찰흙 만화로 그리고, 자리에 어울리는 말을 고르는 마을 방송실도 있습니다.',
+    units: ['관용 표현의 뜻', '상황에 맞는 관용 표현 쓰기', '관용 표현으로 내 경험 표현하기'],
+    time: '80분(2차시)',
+    teacherTip: '1번 길은 큰 화면으로 함께 풀며 “발이 넓다는 말은 발 크기 이야기일까?”를 먼저 이야기해 보세요. 2번 길을 걸은 뒤 두 컷 만화로 이어 가면 한 차시가 됩니다. 놀이의 별이 아니라 만화의 장면과 어울리는 까닭으로 평가해 주세요. 얼굴이 두껍다처럼 흠을 잡는 말은 이야기 속 인물이나 자기 자신에게만 쓰기로 미리 약속하면 좋습니다. 기록은 사용한 기기에만 저장되고, 가입이나 이름 입력은 없습니다. 설명서에 수업용 주소와 열두 길 풀이가 있습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/bal/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/bal/guide/'
+  },
+  {
     id: 'geurimja', kind: 'play', label: '5~6학년 국어 이야기와 극', grades: [5, 6], subject: 'korean', status: 'open',
     title: '그림자 극단',
     subtitle: '대본을 읽고, 막을 올려라!',
