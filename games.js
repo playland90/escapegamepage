@@ -39,7 +39,8 @@ window.ESCAPE_GAMES = [
     access: '닉네임·숫자 가입',
     teacherTip: '닉네임과 숫자 네 자리, 학년만 고르면 시작하고 다른 기기에서도 이어서 할 수 있습니다. 진짜 이름은 쓰지 않게 해 주세요. 틀리면 정답과 풀이를 보고 넘어갑니다. 마을 글방에서 하루에 한 번 세 문제를 풀 수 있어 아침 활동에 쓰기 좋고, [수첩]의 [배움]에서 과목별로 맞힌 비율을 봅니다. 문제를 소리로 읽어 주지는 않으니 글 읽기가 서툰 1학년은 짝과 함께 하게 해 주세요.',
     playUrl: 'https://playland90.github.io/escapegamepage/play/bandi/',
-    guideUrl: 'https://playland90.github.io/escapegamepage/play/bandi/guide/'
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/bandi/guide/',
+    blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1%ed%95%99%ec%8a%b5%ea%b2%8c%ec%9e%84-%e3%80%8c%eb%b0%98%eb%94%94%ec%a7%80%ea%b8%b0%e3%80%8d-16%ed%95%99%eb%85%84-%ea%b5%ad%ec%96%b4%c2%b7%ec%88%98%ed%95%99%c2%b7%ec%98%81/'
   },
   {
     id: 'mathrpg', kind: 'rpg', label: '1~6학년 수학 RPG', grades: [1, 2, 3, 4, 5, 6], status: 'open',
