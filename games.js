@@ -592,6 +592,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-6%ed%95%99%eb%85%84-2%ed%95%99%ea%b8%b0-%ec%88%98%ed%95%99-%eb%b0%a9%ed%83%88%ec%b6%9c%ea%b2%8c%ec%9e%84-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b8%8c-602-%ec%9e%90%ec%a0%95/'
   },
   {
+    id: 'banana', kind: 'trade', label: '6학년 사회 무역', grades: [6], subject: 'social', status: 'open',
+    title: '일주일째 바나나만 먹었다',
+    subtitle: '배를 띄워 다섯 아이의 밥상을 채워라!',
+    summary: '꼬마 무역 회사의 대장이 되어 다섯 아이의 밥상을 채우는 나무 장난감 섬나라 게임입니다. 아침에 일손을 나누고, 우리 섬에 많은 것을 배에 실어 다른 나라에 팔고, 그 돈으로 모자란 것을 사 옵니다. 나라마다 많이 나는 것이 왜 다른지 섬을 살펴 찾고, 태풍이 길을 막으면 서로 기대고 있었다는 것을, 보라 돛배가 나타나면 경쟁을 겪습니다. 이야기 다섯 장을 마치면 잔치가 열리고, 우리나라가 실제로 사고파는 물건 상자 아홉 개도 열어 봅니다. 지도 번호가 같으면 바다도 같아서 친구와 점수를 겨룰 수 있습니다.',
+    units: ['무역의 의미', '무역이 일어나는 까닭', '나라 사이의 상호 의존과 경쟁'],
+    time: '40분(1차시)부터',
+    teacherTip: '한 차시라면 1~3장과 [진짜 바다]까지 하고, 두 차시라면 4장부터 이어 갑니다. 2장 냄비 나라에서 가장 많이 막히니 짝과 의논하게 해 주세요. 장이 끝날 때 나오는 보라색 물음을 짝에게 말하거나 한 문장으로 쓰게 하면 좋습니다. [대장의 기록]에서 무엇을 스스로 해냈는지 볼 수 있습니다. 기록은 사용한 기기에만 저장되고, 가입이나 이름 입력은 없습니다. 3D로 그리는 게임이라 수업에 쓸 기기로 먼저 열어 봐 주세요. 설명서에 풀이가 있습니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/banana/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/banana/guide/'
+  },
+  {
     id: 'world', kind: 'world', label: '6학년 사회 세계 지리', grades: [6], subject: 'social', status: 'open',
     title: '눈 떠 보니 어딘가',
     subtitle: '여기는 지구 어디쯤일까?',
