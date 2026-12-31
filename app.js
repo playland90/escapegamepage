@@ -143,7 +143,7 @@
   function getFilteredGames() {
     const q = state.query.trim().toLowerCase();
     const list = GAMES.filter(g => {
-      if (state.subject !== 'all' && subjOf(g) !== state.subject) return false;
+      if (state.subject !== 'all' && subjOf(g) !== state.subject && !(g.alsoSubjects || []).includes(state.subject)) return false;
       if (state.grade !== 'all' && !(g.grades || [g.grade]).map(String).includes(String(state.grade))) return false;
       if (state.sem !== 'all' && !g.grades && String(g.semester) !== String(state.sem)) return false;
       if (state.openOnly && !isPlayable(g)) return false;

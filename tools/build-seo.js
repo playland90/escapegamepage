@@ -42,7 +42,7 @@ const list = [
     `          <h3>${esc(label(g))}: ${esc(name(g))}</h3>`,
     `          <p>${esc(g.summary)}</p>`,
     `          <p>단원: ${esc((g.units || []).join(', '))} · 수업 시간: ${esc(g.time)}</p>`,
-    `          <img src="./${esc(g.id)}.png" alt="${esc(label(g))} ${esc(g.title)} 대표 이미지" width="1200" height="600" loading="lazy">`,
+    `          <img src="./${esc(g.id)}.png" alt="${esc(label(g))} ${esc(g.title)} 대표 이미지" width="1200" height="${g.coverHeight || 600}" loading="lazy">`,
     `          <a href="${esc(new URL(g.playUrl).href)}">${esc(g.title)} 게임 바로 하기</a>`,
     g.blogUrl ? `          <a href="${esc(g.blogUrl)}">${esc(g.title)} 소개글·수업 안내 보기</a>` : '',
     '        </li>'
