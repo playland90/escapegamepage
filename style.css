@@ -442,6 +442,7 @@ body.teacher-mode .teacher-box { display: block; }
 .btn.gold { background: linear-gradient(135deg, var(--gold), var(--gold-dark)); color: #1c1917; }
 .btn.sky { background: linear-gradient(135deg, #38bdf8, #0284c7); color: #fff; }
 .btn.mint { background: linear-gradient(135deg, #10b981, #047857); color: #fff; }
+.btn.violet { background: linear-gradient(135deg, #8257ee, #5b21b6); color: #fff; }
 .btn.ghost { background: var(--bg-elev); color: #e2e8f0; border: 1px solid var(--line); }
 
 .empty-state {
