@@ -30,7 +30,7 @@ window.ESCAPE_SUBJECTS = {
    1~6학년 전체용 게임 → 시작 학년 → 교과 순서 → 학기 순서이고, 모두 같으면 아래 적힌 순서입니다. */
 window.ESCAPE_GAMES = [
   {
-    id: 'bandi', kind: 'rpg', label: '1~6학년 국어·수학·영어 수집 RPG', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', alsoSubjects: ['math', 'english'], coverHeight: 675, status: 'open',
+    id: 'bandi', kind: 'rpg', label: '1~6학년 국·수·영 RPG', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', alsoSubjects: ['math', 'english'], coverHeight: 675, status: 'open',
     title: '반디지기',
     subtitle: '100마리 넘는 반디를 모아라!',
     summary: '픽셀로 그린 땅 열 곳을 걸어 다니며 풀숲에서 만난 반디를 모으고 키우는 수집 RPG입니다. 반디마다 셈, 꼴, 말, 글, 영 가운데 한 과목이 속성이라 좋아하는 반디를 키우려면 그 과목 문제를 풀어야 합니다. 셈과 꼴은 수학, 말과 글은 국어, 영은 영어 문제이고 학년에 맞춰 나옵니다. 구슬을 이어 수를 만들고, 칸을 켜서 도형을 뒤집고, 글자를 이어 낱말을 만들며 겨룹니다. 반디 104마리를 모아 셋씩 팀을 짜고, 진화 시험을 보고, 땅마다 있는 관문지기에게 도전합니다. 도감에는 반디마다 이야기가 있고 곳곳에 숨은 일도 많습니다.',
