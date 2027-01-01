@@ -372,6 +372,17 @@ window.ESCAPE_GAMES = [
     blogUrl: 'https://playland.kr/%ec%b4%88%eb%93%b1-%ec%82%ac%ed%9a%8c%ea%b2%8c%ec%9e%84-%eb%a7%90%eb%a1%9c-%ec%9d%b4%eb%81%84%eb%8a%94-%ea%b5%ac%ec%a1%b0%eb%8c%80-%ec%a7%9d%ec%97%90%ea%b2%8c-%eb%a7%90%eb%a1%9c-%ea%b8%b8/'
   },
   {
+    id: 'tteokbokki', kind: 'story', label: '4학년 사회 민주주의', grades: [4], subject: 'social', status: 'open',
+    title: '또 떡볶이야',
+    subtitle: '손 들어 정했는데, 왜 절반이 시무룩할까?',
+    summary: '회장 다온이 되어 우리 반의 일을 정하고, 그 뒤에 벌어지는 일을 만화 영화처럼 지켜보는 이야기 게임입니다. 손 들어 정하기, 돌아가며 정하기, 회장이 정하기, 이야기해서 정하기를 한 화에 하나씩 써 보며 어디서 탈이 나는지 보고, 같은 화 안에서 고치는 길을 찾습니다. 화가 끝날 때마다 칠판의 「우리 반이 정하는 법」에 한 줄이 쌓이고, 마지막 화에서는 그 다섯 줄로 학기 말 잔치를 준비합니다.',
+    units: ['민주주의와 자치', '학급의 일을 민주적으로 정하기', '다수결과 소수 의견 존중'],
+    time: '40분(1차시)',
+    teacherTip: '1화를 큰 화면으로 함께 보고 끝에 나오는 물음 셋으로 이야기한 뒤, 2화부터는 각자 또는 짝과 보게 해 주세요. 갈림길에는 정답 표시가 없으니 다르게 골라 다시 보고 견주면 좋습니다. 마지막 화는 회의 시간 여덟 칸 안에 다섯 안건을 정하는 놀이이고, 스무 명이 모두 웃는 길이 있습니다. 소리가 나므로 첫 화면에서 [소리]를 끄거나 이어폰을 쓰게 해 주세요.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/tteokbokki/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/tteokbokki/guide/'
+  },
+  {
     id: 'sci41', grade: 4, semester: 1, subject: 'science', status: 'open',
     title: '하늘섬 탐험대',
     subtitle: '가라앉는 하늘섬',
