@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도토리 마을 선생님용 사용 설명서</title>
+<meta name="description" content="3D 마을 경영 게임 「도토리 마을」을 우리 반에서 쓰는 방법. 방 번호로 들어오기, 마을에서 하는 일, 친구 마을과 교역하고 구경하기">
+<meta name="theme-color" content="#3f8f4a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://playland90.github.io/escapegamepage/play/dotori/guide/">
+<meta property="og:title" content="도토리 마을 선생님용 사용 설명서">
+<meta property="og:description" content="방 번호 하나로 우리 반 아이들이 서로 교역하고 구경하는 마을 경영 게임">
+<meta property="og:image" content="https://playland90.github.io/escapegamepage/play/dotori/share.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../playlandlogo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=IBM+Plex+Sans+KR:wght@400;700&display=swap">
+<style>
+*{box-sizing:border-box}:root{--ink:#4a2f18;--cream:#fff6e2;--sand:#f6e3bb;--on:#f08a24;--leaf:#3f8f4a;--deep:#2b6a36;--sky:#d9f0fa;--yel:#ffd84d}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.75 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h4,h5,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}img{display:block;max-width:100%;height:auto}a{color:inherit}b,strong{font-weight:700}
+h1,h4,h5,.k,.btn,.num{font-family:"Jua","IBM Plex Sans KR",sans-serif;font-weight:400}
+.w{width:min(1120px,100% - 40px);margin:0 auto}section{padding:72px 0}
+h4{font-size:2.1em;line-height:1.3;text-wrap:balance}h5{font-size:1.3em;line-height:1.45}.lead{margin-top:10px;font-size:1.06em;max-width:44em}
+.sc{width:100%;border-radius:16px;border:4px solid #fff;box-shadow:0 8px 0 rgba(74,47,24,.16)}
+.top{background:linear-gradient(#8fd0ee,#d9f0fa 62%,#bfe6a8);overflow:hidden}
+.tt{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center;padding:56px 0 64px}
+.k{display:inline-block;background:var(--leaf);color:#fff;border-radius:30px;padding:5px 16px 3px;font-size:1.05em}
+.tt h1{font-size:4.3em;line-height:1.08;margin:12px 0 14px;color:var(--ink)}.tt h1 span{color:var(--on)}
+.go2{display:flex;gap:20px;align-items:center;margin-top:24px}.qr{background:#fff;padding:10px;border-radius:14px;width:128px;flex:none;border:3px solid #e3c692}
+.btn{display:inline-block;font-size:1.3em;line-height:1.2;background:var(--on);color:#fff;border-radius:16px;text-decoration:none;padding:15px 30px 12px;box-shadow:0 5px 0 #c26a10}.go2 p{margin-top:12px;font-size:.95em}
+.facts{background:var(--leaf);color:#fff}.facts ul{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;padding:26px 0 30px}.facts b{display:block;font:400 1.3em/1.4 "Jua",sans-serif;color:var(--yel)}
+.steps{display:grid;grid-template-columns:1fr 1.1fr;gap:46px;align-items:center;margin-top:34px}.steps ol{display:grid;gap:20px}.steps li{display:grid;grid-template-columns:52px 1fr;gap:16px}
+.num{width:52px;height:52px;border-radius:50%;background:var(--on);color:#fff;font-size:1.5em;display:grid;place-items:center}.steps h5{color:var(--deep)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:44px 40px;margin-top:36px;align-items:start}.duo h5{margin-top:18px;color:var(--deep)}
+.sand{background:var(--sand)}.sky{background:var(--sky)}.leaf{background:var(--leaf);color:#fff}.leaf .duo h5,.leaf .two h5{color:var(--yel)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px 56px;margin-top:30px}.two h5{color:var(--deep)}
+.use{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}.use li{background:#fff;border-radius:18px;padding:22px 24px 20px;border:3px solid #e3c692}.use h5{color:var(--on)}
+.ask{margin-top:30px;background:#fff;border-radius:18px;padding:24px 28px;border:3px solid #e3c692}.ask li{padding:9px 0 9px 1.5em;position:relative}.ask li::before{content:"Q";position:absolute;left:0;font-family:"Jua",sans-serif;color:var(--on)}
+.std ul{margin-top:20px}.std li{display:grid;grid-template-columns:14em 1fr;gap:26px;padding:14px 0;border-top:1.5px solid rgba(74,47,24,.18)}.std b{color:var(--deep)}.std small{display:block;margin-top:14px;font-size:.88em;opacity:.8}
+footer{background:var(--deep);color:#fff;padding:28px 0}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{display:inline-block;padding:9px 0;margin-right:24px}footer small{font-size:.86em}
+.n{white-space:nowrap}a:focus-visible{outline:4px solid var(--yel);outline-offset:3px}
+@media(max-width:880px){body{font-size:17px}section{padding:50px 0}h4{font-size:1.7em}.tt{grid-template-columns:1fr;gap:26px;padding:34px 0 40px}.tt h1{font-size:3.2em}.facts ul{grid-template-columns:1fr 1fr}.steps,.duo,.two,.use{grid-template-columns:1fr;gap:26px}.std li{grid-template-columns:1fr;gap:2px}.qr{width:108px}}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}li,.duo>div{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w tt"><div><b class="k">선생님용 사용 설명서</b><h1>도토리 <span>마을</span></h1><p class="lead">떠 있는 섬에 나만의 마을을 가꾸는 게임입니다. 문제를 푸는 대신 무엇을 먼저 지을지, 누구에게 어떤 일을 맡길지, 남는 것을 무엇과 바꿀지를 아이가 스스로 정합니다.</p><div class="go2"><img class="qr" src="img/qr.svg" width="128" height="128" alt="게임으로 바로 가는 QR 코드"><div><a class="btn" href="../">게임 열기</a><p>QR 코드를 찍어도 바로 열립니다</p></div></div></div><img class="sc" src="img/hero.webp" width="1200" height="675" alt="집과 밭, 빵집과 분수가 들어선 도토리 마을 전체 모습"></div></header>
+<div class="facts"><ul class="w"><li><b>1~6학년 누구나</b>글이 짧고 그림으로 알 수 있어 저학년도 할 수 있습니다</li><li><b>하루 10분부터</b>저장되니 며칠에 걸쳐 조금씩 키웁니다</li><li><b>방 번호로 우리 반끼리</b>같은 방 번호를 쓴 마을끼리 교역하고 구경합니다</li><li><b>진짜 이름 없이</b>마을 이름과 숫자 네 자리만 씁니다</li></ul></div>
+
+<section><div class="w"><h4>이렇게 시작해요</h4><p class="lead">가입은 따로 없습니다. 처음 쓰는 마을 이름으로 들어오면 그 자리에서 새 마을이 생깁니다.</p>
+<div class="steps"><ol>
+<li><span class="num">1</span><div><h5>방 번호를 하나 정해 알려 주세요</h5><p>「보길6」처럼 우리 반만 쓸 낱말이면 됩니다. 열 글자까지 쓸 수 있고, 같은 방 번호를 넣은 아이들끼리만 서로 보입니다.</p></div></li>
+<li><span class="num">2</span><div><h5>마을 이름과 숫자 네 자리</h5><p>마을 이름에는 진짜 이름을 쓰지 않게 해 주세요. 숫자 네 자리는 다음에 들어올 때 다시 씁니다. 다른 기기에서도 같은 세 가지를 넣으면 내 마을이 그대로 열립니다.</p></div></li>
+<li><span class="num">3</span><div><h5>터를 골라요</h5><p>숲터는 나무가, 돌산터는 돌이 흔하고, 물가터는 물고기가 잘 잡힙니다. 나중에 돛을 올려 다른 터로 옮길 수도 있습니다.</p></div></li>
+</ol><img class="sc" src="img/login.webp" width="1200" height="675" loading="lazy" alt="방 번호, 마을 이름, 비밀번호를 넣는 들어오기 화면"></div></div></section>
+
+<section class="sand"><div class="w"><h4>마을에서 하는 일</h4><p class="lead">정해진 순서가 없습니다. 아이마다 마을 모양이 달라지는 것이 이 게임의 재미입니다.</p>
+<div class="duo">
+<div><img class="sc" src="img/place.webp" width="1200" height="675" loading="lazy" alt="밭을 놓을 칸 세 곳을 표시하고 놓기 단추가 나온 화면"><h5>1. 자리를 표시하고 놓아요</h5><p>아래 단추에서 밭, 수로, 집, 일터, 꾸미기를 고른 뒤 자리를 눌러 표시하고 <span class="n">[놓기]를</span> 누릅니다. 놓은 것은 꾸욱 눌러 다른 자리로 옮길 수 있습니다. 집 지붕은 짚, 나무, 기와 가운데 고릅니다.</p></div>
+<div><img class="sc" src="img/jobs.webp" width="1200" height="675" loading="lazy" alt="주민 한 명에게 맡길 일감을 고르는 창"><h5>2. 주민에게 일감을 나눠 줘요</h5><p>주민을 누르면 그 주민에게 맡길 일이 나옵니다. 나무꾼, 광부, 농부, 목수, 어부에서 시작해 가마, 빵집, 목공소 같은 일터를 지으면 일감이 늘어납니다. 별표는 그 주민이 잘하는 일입니다.</p></div>
+<div><img class="sc" src="img/farm.webp" width="1200" height="675" loading="lazy" alt="수로 곁의 밭에 까마귀가 앉아 있는 모습"><h5>3. 농사를 돌봐요</h5><p>밭은 연못이나 우물에 이어진 수로 곁에서 빨리 자랍니다. 잡초는 눌러서 뽑고 까마귀는 눌러서 쫓습니다. 허수아비를 세우면 가까운 밭에는 까마귀가 오지 않습니다.</p></div>
+<div><img class="sc" src="img/todo.webp" width="1200" height="675" loading="lazy" alt="오늘 할 일, 주민의 소원, 마을 목표가 모인 할 일 창"><h5>4. 오늘 할 일과 소원</h5><p>날마다 할 일 세 가지가 새로 나오고, 주민이 「꽃밭이 더 있으면 좋겠어요」 같은 소원을 말합니다. 들어주면 마을 소문이 좋아지고, 소문이 좋으면 새 주민이 이사 옵니다.</p></div>
+</div></div></section>
+
+<section class="leaf"><div class="w"><h4>친구 마을과 만나요</h4><p class="lead">같은 방 번호를 쓰는 마을끼리 물건을 바꾸고 서로의 마을을 둘러봅니다. 친구가 아직 없을 때는 게임 속 이웃 마을과 교역합니다.</p>
+<div class="duo">
+<div><img class="sc" src="img/friend1.webp" width="1200" height="675" loading="lazy" alt="교역 게시판의 친구 교역 갈래. 오는 배달과 글 올리기 칸이 보인다"><h5>글을 올리면 바로 포장해 둬요</h5><p>「의자 2개 줄게요, 연장 1개 주세요」처럼 글을 올리면 줄 물건은 그 자리에서 포장됩니다. 글은 한 번에 세 개까지 올리고, 마음이 바뀌면 거두어 돌려받습니다.</p></div>
+<div><img class="sc" src="img/friend2.webp" width="1200" height="675" loading="lazy" alt="친구들이 올린 글 두 개와 내가 올린 글 하나"><h5>받으면 수레가 떠나요</h5><p>친구 글의 <span class="n">[받기]를</span> 누르면 서로에게 배달이 떠나고, 1분쯤 뒤 「도착!」과 함께 창고에 들어옵니다. 상대가 접속해 있지 않아도 됩니다.</p></div>
+<div><img class="sc" src="img/vil.webp" width="1200" height="675" loading="lazy" alt="같은 방의 마을 세 곳이 나오는 마을 구경 목록"><h5>마을 구경과 선물</h5><p>같은 방 마을이 소문이 좋은 순서로 나옵니다. <span class="n">[구경]으로</span> 둘러보고 선물 단추로 남는 물건을 보낼 수 있습니다.</p></div>
+<div><img class="sc" src="img/visit.webp" width="1200" height="675" loading="lazy" alt="솔방울 마을을 구경하는 중이라는 띠가 아래에 뜬 화면"><h5>구경하는 동안은 살펴보기만</h5><p>친구 마을에서는 아무것도 바꿀 수 없습니다. 어떻게 꾸몄는지 보고 <span class="n">[응원]을</span> 보내면 친구의 기운이 가득 찹니다. 그동안 내 마을의 시간은 멈춥니다.</p></div>
+</div></div></section>
+
+<section><div class="w"><h4>계절과 터가 마을을 바꿔요</h4><p class="lead">같은 일도 언제, 어디서 하느냐에 따라 결과가 달라집니다.</p>
+<div class="duo">
+<div><img class="sc" src="img/winter.webp" width="1200" height="675" loading="lazy" alt="눈이 쌓인 겨울의 마을"><h5>사흘마다 계절이 바뀌어요</h5><p>겨울에는 밭이 쉽니다. 가을까지 먹거리를 모아 두거나 빵집, 닭장처럼 겨울에도 돌아가는 일터를 마련해야 합니다. 비 오는 날과 가문 날도 있어 내일 날씨를 보고 준비합니다.</p></div>
+<div><img class="sc" src="img/sail.webp" width="1200" height="675" loading="lazy" alt="숲터, 돌산터, 물가터 가운데 옮길 터를 고르는 창"><h5>돛을 올려 터를 옮겨요</h5><p><span class="n">[넓히기]에서</span> 섬을 키우거나 다른 터로 옮길 수 있습니다. 지은 것은 그대로 따라오고, 옮긴 뒤 닷새 동안은 다시 옮기지 못합니다.</p></div>
+</div></div></section>
+
+<section class="sky"><div class="w"><h4>우리 반에서 이렇게 써 보세요</h4><p class="lead">진도를 나가는 게임이 아니어서 아침 활동이나 자투리 시간에 어울립니다.</p>
+<ul class="use">
+<li><h5>아침 10분</h5><p>들어와서 일감을 나누고, 오늘 할 일 세 가지를 하고 나갑니다. 다음 날 이어서 합니다.</p></li>
+<li><h5>교역의 날</h5><p>한 주에 한 번 다 같이 접속해, 남는 것과 모자란 것을 말로 알리고 게시판에 글을 올려 바꿉니다.</p></li>
+<li><h5>마을 자랑</h5><p>큰 화면에 한 마을을 띄우고 왜 그 자리에 밭과 집을 놓았는지 들어 봅니다.</p></li>
+</ul>
+<ul class="ask"><li>우리 마을에서 가장 모자란 것은 무엇이었나요? 그것을 어떻게 구했나요?</li><li>먼저 지은 것과 나중으로 미룬 것은 무엇인가요? 왜 그렇게 골랐나요?</li><li>친구와 물건을 바꿀 때 서로 좋다고 느낀 값은 얼마였나요?</li><li>숲터 마을과 물가터 마을은 무엇이 달랐나요?</li></ul></div></section>
+
+<section class="sand"><div class="w"><h4>미리 알아 두면 좋아요</h4><ul class="two">
+<li><h5>저장은 알아서 해요</h5><p>45초마다, 그리고 화면을 벗어날 때 저장합니다. <span class="n">[설정]의</span> 「지금 저장하기」로 바로 저장할 수도 있습니다.</p></li>
+<li><h5>비밀번호를 잊었을 때</h5><p>게임 모음 페이지의 「놀이대장에게 메시지 보내기」로 방 번호와 마을 이름을 알려 주시면 찾아 드립니다.</p></li>
+<li><h5>저장되는 것</h5><p>방 번호, 마을 이름, 숫자 네 자리, 마을의 모습만 저장합니다. 진짜 이름이나 연락처는 받지 않습니다.</p></li>
+<li><h5>느린 기기에서는</h5><p>게임이 알아서 그림 품질을 낮춥니다. <span class="n">[설정]의</span> 화질에서 직접 「낮음」을 골라도 됩니다.</p></li>
+<li><h5>소리가 나요</h5><p>효과음이 납니다. 교실에서는 <span class="n">[설정]에서</span> 소리를 끄게 해 주세요.</p></li>
+<li><h5>순서가 보여요</h5><p>마을 구경 목록은 소문이 좋은 순서로 나옵니다. 견주는 것이 부담스러운 반이라면 미리 「빨리 키우기보다 내 마음에 드는 마을」이 목표라고 말해 주세요.</p></li>
+<li><h5>친구가 없어도 돼요</h5><p>게임 속 이웃 마을 세 곳이 글과 주문서를 올립니다. 「연결 없이 혼자 하기」로 들어오면 그 기기에만 저장됩니다.</p></li>
+<li><h5>놀이 방법은 게임 안에도</h5><p><span class="n">[설정]의</span> 「놀이 방법」에 아이가 읽을 수 있는 짧은 안내가 있습니다.</p></li>
+</ul></div></section>
+
+<section class="std"><div class="w"><h4>배움과 이어지는 곳</h4><p class="lead">교과 진도에 맞춘 게임은 아닙니다. 다만 마을을 꾸리는 동안 아래 내용을 몸으로 겪게 됩니다.</p><ul>
+<li><b>희소성과 선택 [4사07-01]</b><p>나무와 돌, 주민의 손이 늘 모자라 무엇을 먼저 할지 골라야 합니다.</p></li>
+<li><b>교류와 상호 의존 [4사07-02]</b><p>터마다 흔한 것이 달라 남는 것을 이웃·친구 마을과 바꿉니다. 만든 물건일수록 값을 더 쳐줍니다.</p></li>
+<li><b>환경의 이용과 개발 [4사10-01]</b><p>숲터, 돌산터, 물가터에 따라 하는 일이 달라집니다. 벤 나무는 그루터기가 되었다가 다시 자라고, 묘목을 심어 숲을 늘릴 수 있습니다.</p></li>
+</ul><small>성취기준 번호는 2022 개정 사회과 교육과정(교육부 고시 제2022-33호)의 3~4학년군 번호입니다.</small></div></section>
+
+<footer><div class="w"><p>만든 사람 초등교사 놀이대장<br><small>글꼴: Jua, IBM Plex Sans KR(SIL OFL 1.1)</small></p><p><a href="../">게임 열기</a><a href="../../../">다른 게임 보기</a><a href="teacher_guide.webp" download>설명서를 그림으로 받기</a></p></div></footer>
+</body>
+</html>

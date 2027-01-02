@@ -113,6 +113,18 @@ window.ESCAPE_GAMES = [
     guideUrl: 'https://playland90.github.io/escapegamepage/play/gommun/guide/'
   },
   {
+    id: 'dotori', kind: 'sim', label: '1~6학년 사회 마을 경영', grades: [1, 2, 3, 4, 5, 6], subject: 'social', status: 'open',
+    title: '도토리 마을',
+    subtitle: '떠 있는 섬에 우리 마을을 가꿔요',
+    summary: '떠 있는 섬에 나만의 마을을 가꾸는 3D 마을 경영 게임입니다. 밭과 수로를 어디에 낼지, 어떤 건물을 먼저 지을지, 지붕은 무엇으로 올릴지, 주민에게 어떤 일을 맡길지를 모두 스스로 정합니다. 숲터, 돌산터, 물가터마다 흔한 것이 달라 남는 것을 이웃 마을이나 같은 반 친구 마을과 바꾸게 되고, 보낸 물건은 포장되어 수레로 배달됩니다. 계절과 날씨에 맞춰 농사를 짓고 주민의 소원을 들어주면 소문이 좋아져 새 주민이 이사 옵니다. 친구 마을을 구경하고 응원과 선물을 보낼 수 있습니다.',
+    units: ['마을 경영', '희소성과 선택', '교역과 교류', '터에 따른 생활 모습', '계절과 날씨'],
+    time: '10분부터',
+    access: '방 번호·마을 이름·숫자 가입',
+    teacherTip: '방 번호를 하나 정해 알려 주면 같은 방 번호끼리 교역하고 서로의 마을을 구경합니다. 학생은 마을 이름과 숫자 네 자리 비밀번호로 들어오며, 진짜 이름은 쓰지 않게 해 주세요. 다른 기기에서도 이어서 할 수 있습니다. 문제를 푸는 게임이 아니라 무엇을 먼저 지을지, 누구에게 어떤 일을 맡길지, 남는 것을 무엇과 바꿀지 스스로 정하는 게임이라 아침 활동 10분이나 자투리 시간에 어울립니다. 한 주에 한 번 「교역의 날」을 잡아 서로 필요한 것을 바꿔 보게 해 주세요. 마을 구경 목록은 소문이 좋은 순서로 나옵니다.',
+    playUrl: 'https://playland90.github.io/escapegamepage/play/dotori/',
+    guideUrl: 'https://playland90.github.io/escapegamepage/play/dotori/guide/'
+  },
+  {
     id: 'malkkot', kind: 'rpg', label: '1~6학년 낱말 RPG', grades: [1, 2, 3, 4, 5, 6], subject: 'korean', status: 'open',
     title: '말꽃의 나라',
     subtitle: '낱말을 익혀 영웅으로 자라라!',
